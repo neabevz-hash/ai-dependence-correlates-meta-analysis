@@ -1,0 +1,8 @@
+{
+  "file": "2026-12-14-update_opus.jsonl",
+  "sha256": "a513861f848ebd2ed9d3ea967be64fa3b85e4eff16adb30a3faf866b0ee7d9db",
+  "records": 1446,
+  "written_at_utc": "2026-12-14T19:23:44+00:00",
+  "model": "claude-opus-5-5",
+  "system_prompt_sha": "a90854b93adad579"
+}

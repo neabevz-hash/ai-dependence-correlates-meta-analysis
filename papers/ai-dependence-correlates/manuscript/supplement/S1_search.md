@@ -46,3 +46,49 @@ Distinct phrases after removing duplicates: 399 dependence and 126 over-reliance
 Run on 2026-10-17 10:43 UTC through OpenAlex (`search/citation_chase.py`); seeds: the 124 included reports and seven reviews; 131 found in OpenAlex.
 - Backward: 3,003 cited works, 168 already in the record set. Forward: 1,379 citing links, 622 already in the set.
 - New records: 3,523; with an AI term within 60 characters of a dependence term in the title or abstract: 33 (assessed at full text); included: 0.
+
+## Update search (14 December 2026; deviations.md D10)
+
+Started 2026-12-14T16:26:57Z. The queries of the first search, unchanged, plus Scopus, ERIC and phrases for attachment and emotional reliance (`search/search_update.py`; every query with its count in `search/runs/2026-12-14-update/search_log.json`).
+
+| Source | Interface and query form | Searched (UTC) | Records |
+| --- | --- | --- | --- |
+| PubMed | NCBI E-utilities; phrase pairs within three words in title or abstract ([tiab:~3]) | 2026-12-14 16:27 | 433 |
+| Europe PMC | REST API, searchPOST, TITLE_ABS phrases | 2026-12-14 16:35 | 366 |
+| OpenAlex | API, title_and_abstract.search, phrases joined by OR | 2026-12-14 16:36 | 4,259 |
+| OpenAlex, other languages | API, title_and_abstract.search, Chinese, Spanish, Portuguese, Turkish, Korean, Japanese, Russian and other phrases | 2026-12-14 16:36 | 105 |
+| Semantic Scholar | Graph API, bulk search, phrases joined by the OR operator (pipe) | 2026-12-14 16:39 | 2,646 |
+| Crossref | REST API, query.bibliographic, sorted by relevance (offset), records kept only with the phrase in title or abstract | 2026-12-14 16:43 | 1,395 |
+| DataCite | REST API, titles and descriptions | 2026-12-14 16:43 | 2,103 |
+| OpenAIRE Graph | API, research products of type publication, at most four OR operators per query | 2026-12-14 17:05 | 1,417 |
+| CORE | API v3, title or abstract, one query per phrase; early stop at a page of 100 with fewer than five phrase matches | 2026-12-14 17:01 | 411 |
+| Instrument citations | OpenAlex, works citing the development papers | 2026-12-14 17:01 | 840 |
+| PubMed, attachment terms | proximity pairs of AI terms with attachment and emotional-reliance words, with the measurement filter | 2026-12-14 17:01 | 13 |
+| Europe PMC, attachment terms | TITLE_ABS phrases, with the measurement filter | 2026-12-14 17:01 | 15 |
+| OpenAlex, attachment terms | title_and_abstract.search, with the measurement filter | 2026-12-14 17:02 | 111 |
+| Semantic Scholar, attachment terms | bulk search, with the measurement filter | 2026-12-14 17:02 | 54 |
+| Scopus | Scopus Search API, TITLE-ABS-KEY phrase groups (over-reliance, attachment and companion groups with the measurement filter); abstracts from OpenAlex by DOI | 2026-12-14 17:07 | 1,200 |
+| ERIC | ERIC API, the same phrase groups | 2026-12-14 17:03 | 84 |
+
+**Attachment and emotional-reliance phrases (133):** for each of AI; artificial intelligence; ChatGPT; generative AI; chatbot; chatbots; AI chatbot; AI chatbots; conversational agent; conversational agents; conversational AI; AI companion; AI companions; social chatbot; social chatbots; LLM; large language model; large language models; Replika: attachment to {a}; {a} attachment; emotional attachment to {a}; emotional reliance on {a}; emotional dependence on {a}; emotional dependency on {a}; {a} emotional dependence. Kept only with a measurement word in the title or abstract.
+
+- Records retrieved: 15,452; unique: 6,489; already screened in the first search: 4,924; removed as non-study records: 119; new records screened: 1,446 (IDs R7001...).
+- Recall on the seed set (Dagnino et al., 2026): 35 of 37.
+
+## Title and abstract screening, both searches (Methods 2.4)
+
+| Step | First search (16 October) | Update search (14 December) |
+| --- | --- | --- |
+| Records screened | 5,056 | 1,446 |
+| Blind calibration by R1 (random records) | 400 | — |
+| Kept by at least one AI pass, screened by R1 with labels shown | 822 | 289 |
+| Excluded by both passes, re-screened by R1 blind to the labels | 3,834 (252 to full text) | 1,157 (25 to full text) |
+| To full text | 1,078 | 268 |
+
+Rule O1 (deviations.md D11): the 16 records of both searches that R1 excluded and at least one additional coder would pass were also sought in full text.
+
+## Citation searching for the studies added in the revision (deviations.md D10)
+
+Run on 2026-12-18 13:12 UTC (`search/citation_chase.py --revision`); seeds: the reports eligible after the consensus that were not seeds in October, and the seven reviews; 108 found in OpenAlex.
+- Backward: 3,490 cited works, 231 already known. Forward: 669 citing links, 241 already known.
+- New records: 3,665; with the topic filter: 29 (sought in full text; IDs R9001...); included: 1 (R9026).

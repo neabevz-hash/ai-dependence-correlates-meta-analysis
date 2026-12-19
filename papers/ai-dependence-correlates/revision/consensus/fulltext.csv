@@ -1,0 +1,15 @@
+item,rec_id,r1,consensus,code,reason,changed,note
+ПТ-1,R0635,out -2,out,-2,E1_no_dependence_measure,no,Risk Score: 8 of 14 items on privacy and payment; not a dependence measure
+ПТ-2,R1278,in,out,-7,other_fabricated_data,yes,suspected fabricated data (Gemini image file name left in text; inconsistent tables); sample ST143 already removed at extraction
+ПТ-3,R1478,in,in,,,no,research anxiety = academic_stress (construct dictionary)
+ПТ-4,R2603,in,out,-7,other_baseline_not_identifiable,yes,14-week intervention; not stated whether r = .412 is baseline; scales not named
+ПТ-5,R2872,in,out,-4,no_eligible_correlate,yes,creative self-efficacy outside the construct dictionary (rule П2)
+ПТ-6,R4323,in,out,-4,no_eligible_correlate,yes,work self-efficacy outside the construct dictionary (rule П2)
+ПТ-7,R7104,out -7,out,-7,other_fabricated_data,no,suspected fabricated data (rule П1)
+ПТ-8,R7270,out -6,out,-6,E6_duplicate,no,identical preprint of R7269 (sample S189)
+ПТ-9,R7310,out -2,out,-2,E1_no_dependence_measure,no,EHARS measures attachment style toward AI not dependence
+ПТ-10,R7541,out -6,out,-6,E6_duplicate,no,same sample as R1414 (S148)
+ПТ-11,R7856,out -7,out,-7,other_fabricated_data,no,suspected fabricated data (rule П1)
+ПТ-12,R8265,out -7,out,-7,other_fabricated_data,no,suspected fabricated data (rule П1)
+П2,R2325,in,out,-4,no_eligible_correlate,yes,occupational self-efficacy only (S061); outside the construct dictionary (rule П2)
+П2,R2935,in,out,-4,no_eligible_correlate,yes,task-domain self-efficacy only (S086); outside the construct dictionary (rule П2)

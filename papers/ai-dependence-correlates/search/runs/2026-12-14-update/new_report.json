@@ -1,0 +1,25 @@
+{
+  "unique_in_update_run": 6489,
+  "already_seen_in_original_review": 4924,
+  "new_removed_by_automation": 119,
+  "new_to_screen": 1446,
+  "new_records_per_source": {
+    "openalex": 834,
+    "s2": 387,
+    "citations": 257,
+    "crossref": 248,
+    "scopus": 204,
+    "datacite": 153,
+    "openaire": 119,
+    "pubmed": 67,
+    "openalex_att": 66,
+    "europepmc": 62,
+    "openalex_non_en": 43,
+    "s2_att": 35,
+    "core": 22,
+    "eric": 17,
+    "pubmed_att": 10,
+    "europepmc_att": 9
+  },
+  "new_only_from_added_sources": 161
+}

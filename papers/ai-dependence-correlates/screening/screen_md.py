@@ -142,6 +142,13 @@ def double_excluded(lab: dict) -> bool:
     return all(lab[p]["codes"]["decision"] == "exclude" for p in PASSES)
 
 
+def calibration_sample(run: str) -> set[str]:
+    """IDs of the blind calibration sample; empty for the update search (D10: no new calibration, the October
+    safeguard applies from the start, so R1 screens every double exclusion blind)."""
+    meta = HERE / "calibration" / run / "sample_meta.json"
+    return set(json.loads(meta.read_text(encoding="utf-8"))["rec_ids_in_display_order"]) if meta.exists() else set()
+
+
 def make(a) -> None:
     if a.phase == "calibration":
         rows = list(csv.DictReader((HERE / "calibration" / a.run / "sample.csv").open(encoding="utf-8-sig")))
@@ -157,7 +164,7 @@ def make(a) -> None:
                   intro, blocks, a.force)
     elif a.phase == "rescreen":
         recs = screening_rows(a.run)
-        sample = set(json.loads((HERE / "calibration" / a.run / "sample_meta.json").read_text(encoding="utf-8"))["rec_ids_in_display_order"])
+        sample = calibration_sample(a.run)
         labels = load_labels(a.run)
         ids = sorted(i for i, lab in labels.items() if double_excluded(lab) and i not in sample)
         random.Random(20261018).shuffle(ids)
@@ -175,8 +182,9 @@ def make(a) -> None:
         # records where R1's blind label (full text or not) differs from the AI rule (full text unless both passes exclude).
         recs = screening_rows(a.run)
         labels = load_labels(a.run)
-        sample = set(json.loads((HERE / "calibration" / a.run / "sample_meta.json").read_text(encoding="utf-8"))["rec_ids_in_display_order"])
-        blind = {r["rec_id"]: r for r in csv.DictReader((HERE / "decisions" / f"calibration_{a.screener}.csv").open(encoding="utf-8-sig"))}
+        sample = calibration_sample(a.run)
+        cal = HERE / "decisions" / f"calibration_{a.screener}.csv"
+        blind = {r["rec_id"]: r for r in csv.DictReader(cal.open(encoding="utf-8-sig"))} if sample else {}
         ids = sorted(rid for rid in recs if rid not in sample and not double_excluded(labels[rid]))
         ids += sorted(rid for rid in sample
                       if (blind[rid]["decision"] != "exclude") != (not double_excluded(labels[rid])))

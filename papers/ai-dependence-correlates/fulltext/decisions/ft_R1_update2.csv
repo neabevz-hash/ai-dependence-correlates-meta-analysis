@@ -1,0 +1,29 @@
+﻿rec_id,k,file,code,decision,reason,note,ai_code
+R7037,1,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R7069,2,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R7127,3,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R7182,4,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R7288,5,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R7349,6,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R7627,7,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R7703,8,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R7717,9,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R8017,10,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R8035,11,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R8071,12,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R8117,13,ft_R1_22.md,=-4,not_eligible,no_eligible_correlate,,-4
+R8185,14,ft_R1_22.md,-7,not_eligible,other,"недостоверные/симулированные данные: учебная статья на сфабрикованных данных - сами авторы прямо указывают на с. 23 и 26, что «data in this practice article are simulated» и «uses fake data as a learning tool»",-4
+R7175,1,ft_R1_23.md,=-5,not_eligible,E4_no_zero_order,"(в табл. 4 приведены r только для хикикомори HQ-25 и жизнестойкости BRS, не входящих в список коррелятов; удовлетворённость жизнью оценена одиночным категориальным пунктом в ковариатах регрессии и не включена в матрицу корреляций)",-5
+R7192,2,ft_R1_23.md,=-5,not_eligible,E4_no_zero_order,,-5
+R7243,3,ft_R1_23.md,=+,eligible,,"(табл. 13, с. 43 / PDF 54, N=301: r=0.09 с подшкалой соц. тревоги LSAS, r=0.15* с соц. избеганием LSAS и r=0.08 с одиночеством UCLA)",+
+R7252,4,ft_R1_23.md,+,eligible,,"по тепловой карте корреляций Fig. 1 (p. 7 PDF, N=3134) считываются наблюдаемые Пирсона r для проблемного использования ИИ (адаптир. PPCS-6): с депрессией CES-D 8 r=0.08, с социальной тревожностью SIAS-6 r=0.22",?
+R7415,5,ft_R1_23.md,=-4,not_eligible,no_eligible_correlate,"(NTT и PTT адаптированы по TRI 2.0 Parasuraman & Colby для общей техноготовности/дискомфорта к технологиям, а не клинической тревоги или ИИ-тревоги; допустимых коррелятов в табл. 6 нет)",-4
+R7541,6,ft_R1_23.md,-6,not_eligible,E6_duplicate,"R1414 (та же многоцентровая выборка N=1546 магистрантов и докторантов 6 медицинских вузов Китая с идентичным отсевом 1600-54 [24+19+11], долей женщин 60.7% [n=938] и шкалой AIAS-R, уже включённая по R1414)",+
+R7625,7,ft_R1_23.md,=+,eligible,,"(с PHQ-4 total как мерой дистресса приведены наблюдаемые r=0.309 для LLM-D12 и r=0.337 для AIAS по правилу R8240, p<.001, N=497)",+
+R7665,8,ft_R1_23.md,=-5,not_eligible,E4_no_zero_order,,-5
+R7768,9,ft_R1_23.md,=+,eligible,,,+
+R7802,10,ft_R1_23.md,+,eligible,,"по правилу R8240 общая шкала привязанности к ИИ (второй порядок по Gambar 1, AIAS) принимается как эмоциональная зависимость (T3); на с. 47 (PDF p. 10, N=404) приведён Пирсон r=0.04 (p=.397) с одиночеством (UCLA-20), рассчитанный по факторным оценкам CFA (estimated factor scores)",?
+R7804,11,ft_R1_23.md,=-5,not_eligible,E4_no_zero_order,,-5
+R7915,12,ft_R1_23.md,+,eligible,,"по правилу R8240 и прецедентам R7399/R7572 эмоциональная привязанность к чат-боту принимается как эмоциональная зависимость (T3; примечание: использована адаптация бренд-шкалы Thomson et al., 2005); в табл. 2 (с. 36, N=327) приведены Пирсона r=0.039 с социальной тревожностью SIAS-6 и r=0.037 с одиночеством De Jong Gierveld",?
+R8003,13,ft_R1_23.md,=+,eligible,,,+
+R8094,14,ft_R1_23.md,=-4,not_eligible,no_eligible_correlate,,-4

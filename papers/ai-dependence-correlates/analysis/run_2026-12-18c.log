@@ -1,0 +1,76 @@
+effects 771 (usable 766, main 745), samples 220 -> papers/ai-dependence-correlates/analysis/results
+# A tibble: 30 × 9
+   analysis                     k_samples k_effects        r   ci.lb    ci.ub
+   <chr>                            <int>     <int>    <dbl>   <dbl>    <dbl>
+ 1 depression                          20        32  0.297    0.220   0.372  
+ 2 anxiety                             26        43  0.312    0.222   0.397  
+ 3 stress                               8        13  0.361    0.214   0.492  
+ 4 loneliness                          40        61  0.290    0.221   0.355  
+ 5 social_anxiety                      14        20  0.322    0.191   0.441  
+ 6 self_esteem                         10        18 -0.119   -0.232  -0.00215
+ 7 procrastination                     24        32  0.292    0.195   0.383  
+ 8 self_efficacy                       54       107 -0.107   -0.188  -0.0244 
+ 9 academic_stress                     42        58  0.384    0.321   0.444  
+10 ai_anxiety                          20        29  0.284    0.139   0.417  
+11 wellbeing                           17        40 -0.175   -0.314  -0.0290 
+12 extraversion                        13        21 -0.0420  -0.126   0.0424 
+13 self_control                        13        17 -0.216   -0.324  -0.102  
+14 conscientiousness                   12        20 -0.121   -0.249   0.0107 
+15 fomo                                12        20  0.429    0.306   0.539  
+16 neuroticism                         12        20  0.177    0.0403  0.307  
+17 openness                            12        20 -0.00219 -0.139   0.135  
+18 agreeableness                       11        19 -0.0207  -0.164   0.124  
+19 social_support                      11        46 -0.186   -0.352  -0.00989
+20 distress                            10        11  0.317    0.223   0.405  
+21 escapism_motive                     10        11  0.383   -0.0349  0.686  
+22 sleep_quality                        7        15 -0.323   -0.423  -0.216  
+23 attachment_anxiety                   6         9  0.430    0.212   0.607  
+24 impulsivity                          6         9  0.302    0.0602  0.510  
+25 problematic_social_media_use         6        14  0.418    0.347   0.484  
+26 problematic_smartphone_use           5        16  0.373    0.181   0.537  
+27 problematic_internet_use             4        11  0.419    0.230   0.577  
+28 attachment_avoidance                 3         8  0.112   -0.302   0.490  
+29 mindfulness                          3         3  0.0558  -0.426   0.513  
+30 boredom                              2         2 NA       NA      NA      
+     pi.lb    pi.ub note                       
+     <dbl>    <dbl> <chr>                      
+ 1 -0.0738  0.596   ""                         
+ 2 -0.174   0.676   ""                         
+ 3 -0.122   0.706   ""                         
+ 4 -0.165   0.642   ""                         
+ 5 -0.196   0.699   ""                         
+ 6 -0.457   0.250   ""                         
+ 7 -0.196   0.664   ""                         
+ 8 -0.615   0.464   ""                         
+ 9 -0.0638  0.703   ""                         
+10 -0.379   0.755   ""                         
+11 -0.666   0.421   ""                         
+12 -0.321   0.243   ""                         
+13 -0.569   0.205   ""                         
+14 -0.529   0.332   ""                         
+15 -0.0421  0.744   ""                         
+16 -0.297   0.581   ""                         
+17 -0.451   0.448   ""                         
+18 -0.469   0.436   ""                         
+19 -0.664   0.400   ""                         
+20  0.0302  0.555   ""                         
+21 -0.780   0.952   ""                         
+22 -0.588   0.00323 ""                         
+23 -0.170   0.797   ""                         
+24 -0.327   0.745   ""                         
+25  0.0832  0.668   ""                         
+26 -0.125   0.721   ""                         
+27 -0.0318  0.728   ""                         
+28 -0.614   0.735   ""                         
+29 -0.738   0.785   ""                         
+30 NA      NA       "k < 3 samples: not pooled"
+Предупреждения:
+1: В weightfunct(effect = ag$yi, v = ag$vi, steps = c(0.025, 1)) :
+  At least one of the p-value intervals contains three or fewer effect sizes, which may lead to estimation problems. Consider re-specifying the cutpoints.
+2: В weightfunct(effect = ag$yi, v = ag$vi, steps = c(0.025, 1)) :
+  At least one of the p-value intervals contains three or fewer effect sizes, which may lead to estimation problems. Consider re-specifying the cutpoints.
+3: В weightfunct(effect = ag$yi, v = ag$vi, steps = c(0.025, 1)) :
+  At least one of the p-value intervals contains three or fewer effect sizes, which may lead to estimation problems. Consider re-specifying the cutpoints.
+4: В weightfunct(effect = ag$yi, v = ag$vi, steps = c(0.025, 1)) :
+  At least one of the p-value intervals contains no effect sizes, leading to estimation problems. Consider re-specifying the cutpoints.
+revision analyses written to papers/ai-dependence-correlates/analysis/results/revision 

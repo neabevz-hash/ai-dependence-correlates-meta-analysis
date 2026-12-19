@@ -1,0 +1,762 @@
+effect_id,sample_id,value,status,flag
+E0001,S001,.22,only positive in text,False
+E0002,S002,-.107,only negative in text,False
+E0003,S003,-0.005,only negative in text,False
+E0004,S004,0.37,only positive in text,False
+E0005,S004,0.36,only positive in text,False
+E0006,S004,0.29,only positive in text,False
+E0007,S004,0.38,only positive in text,False
+E0008,S005,.203,only positive in text,False
+E0009,S005,.149,only positive in text,False
+E0010,S006,0.288,not found,False
+E0011,S007,0.073,only positive in text,False
+E0012,S007,0.099,only positive in text,False
+E0013,S008,.38,only positive in text,False
+E0014,S009,-.38,both,False
+E0015,S009,.41,only positive in text,False
+E0016,S010,0.524,only positive in text,False
+E0017,S011,.317,only positive in text,False
+E0018,S012,0.277,only positive in text,False
+E0019,S012,0.336,only positive in text,False
+E0020,S012,0.316,only positive in text,False
+E0021,S013,0.353,only positive in text,False
+E0022,S013,0.426,only positive in text,False
+E0023,S015,0.432,only positive in text,False
+E0024,S015,0.269,only positive in text,False
+E0025,S016,.204,only positive in text,False
+E0026,S016,.186,only positive in text,False
+E0027,S016,.148,only positive in text,False
+E0028,S016,.138,only positive in text,False
+E0029,S016,.193,only positive in text,False
+E0030,S017,0.228,only positive in text,False
+E0031,S017,0.064,only positive in text,False
+E0032,S017,0.246,only positive in text,False
+E0033,S017,0.302,only positive in text,False
+E0034,S017,0.283,only positive in text,False
+E0035,S017,0.237,only positive in text,False
+E0036,S017,0.249,only positive in text,False
+E0037,S017,0.279,only positive in text,False
+E0038,S017,0.030,only positive in text,False
+E0039,S017,0.032,only positive in text,False
+E0040,S017,0.045,only positive in text,False
+E0041,S017,-0.003,only negative in text,False
+E0042,S017,-0.016,only negative in text,False
+E0043,S017,-0.011,only negative in text,False
+E0044,S017,0.002,only positive in text,False
+E0045,S017,-0.038,only negative in text,False
+E0046,S018,0.515,only positive in text,False
+E0047,S018,0.530,only positive in text,False
+E0049,S019,0.105,only positive in text,False
+E0050,S019,0.185,only positive in text,False
+E0051,S020,-0.220,only negative in text,False
+E0052,S021,0.598,only positive in text,False
+E0053,S022,-.011,only negative in text,False
+E0054,S022,.122,only positive in text,False
+E0055,S022,-.042,only negative in text,False
+E0057,S024,0.527,only positive in text,False
+E0058,S025,−.339,both,False
+E0059,S026,−0.037,both,False
+E0060,S027,-0.025,only negative in text,False
+E0061,S027,0.015,only positive in text,False
+E0062,S027,-0.119,only negative in text,False
+E0063,S027,-0.202,only negative in text,False
+E0064,S027,-0.169,only negative in text,False
+E0065,S027,-0.136,only negative in text,False
+E0066,S027,-0.294,only negative in text,False
+E0067,S027,-0.240,only negative in text,False
+E0068,S027,-0.072,both,False
+E0069,S027,-0.243,only negative in text,False
+E0070,S027,-0.246,only negative in text,False
+E0071,S028,0.29,both,False
+E0072,S029,0.62,only positive in text,False
+E0073,S030,−0.42,only negative in text,False
+E0074,S030,−0.22,only negative in text,False
+E0075,S031,.03,only positive in text,False
+E0076,S032,0.58,only positive in text,False
+E0077,S032,0.49,only positive in text,False
+E0078,S033,0.36,only positive in text,False
+E0079,S033,0.35,both,False
+E0080,S033,0.32,only positive in text,False
+E0081,S034,-0.21,both,False
+E0082,S034,-0.21,both,False
+E0083,S035,-.169,only negative in text,False
+E0084,S036,-0.16,only negative in text,False
+E0085,S037,0.30,only positive in text,False
+E0086,S037,0.55,only positive in text,False
+E0087,S038,0.127,only positive in text,False
+E0088,S038,0.172,only positive in text,False
+E0089,S038,0.136,only positive in text,False
+E0090,S038,0.009,only positive in text,False
+E0091,S038,0.153,only positive in text,False
+E0092,S039,0.411,only positive in text,False
+E0093,S039,0.276,only positive in text,False
+E0094,S039,−0.346,only negative in text,False
+E0095,S040,0.36,only positive in text,False
+E0096,S040,0.44,only positive in text,False
+E0097,S040,0.41,only positive in text,False
+E0098,S040,-0.37,only negative in text,False
+E0099,S040,0.40,both,False
+E0100,S041,0.648,only positive in text,False
+E0101,S041,0.666,only positive in text,False
+E0102,S042,0.785,only positive in text,False
+E0103,S042,0.611,only positive in text,False
+E0104,S043,0.226,only positive in text,False
+E0105,S043,−0.058,only negative in text,False
+E0106,S044,0.338,only positive in text,False
+E0107,S044,−0.273,only negative in text,False
+E0108,S045,0.524,only positive in text,False
+E0109,S046,−0.082,both,False
+E0110,S046,0.312,only positive in text,False
+E0111,S047,0.435,only positive in text,False
+E0112,S047,0.302,only positive in text,False
+E0113,S048,0.194,only positive in text,False
+E0114,S049,−0.442,only negative in text,False
+E0115,S049,−0.468,only negative in text,False
+E0116,S050,.58,only positive in text,False
+E0117,S050,-.41,both,False
+E0118,S050,-.36,only negative in text,False
+E0119,S050,-.18,only negative in text,False
+E0120,S050,-.28,only negative in text,False
+E0121,S051,.38,only positive in text,False
+E0122,S052,0.36,only positive in text,False
+E0123,S053,−0.12,only negative in text,False
+E0124,S054,-0.473,both,False
+E0125,S054,0.350,only positive in text,False
+E0126,S054,0.531,only positive in text,False
+E0127,S054,0.484,only positive in text,False
+E0128,S056,.321,only positive in text,False
+E0129,S056,.326,only positive in text,False
+E0130,S056,−.093,only negative in text,False
+E0131,S057,.415,only positive in text,False
+E0132,S058,.51,only positive in text,False
+E0133,S058,.44,only positive in text,False
+E0134,S058,.42,only positive in text,False
+E0135,S058,.43,only positive in text,False
+E0136,S059,0.623,both,False
+E0137,S059,−0.479,only negative in text,False
+E0138,S059,0.691,only positive in text,False
+E0139,S059,−0.524,only negative in text,False
+E0140,S060,.55,only positive in text,False
+E0142,S062,0.244,only positive in text,False
+E0143,S062,−0.123,only negative in text,False
+E0144,S063,",57",not found,False
+E0145,S063,",51",not found,False
+E0146,S063,",43",not found,False
+E0147,S063,",55",not found,False
+E0148,S063,",50",only positive in text,False
+E0149,S063,",42",not found,False
+E0150,S063,",37",not found,False
+E0151,S063,",57",not found,False
+E0152,S064,"0,022",only positive in text,False
+E0153,S064,"0,018",not found,False
+E0154,S064,"0,021",not found,False
+E0155,S065,0.71,only positive in text,False
+E0156,S065,-0.61,only negative in text,False
+E0158,S067,0.390,only positive in text,False
+E0159,S067,0.499,only positive in text,False
+E0160,S068,−0.15,both,False
+E0161,S069,.062,both,False
+E0162,S070,0.368,only positive in text,False
+E0163,S070,0.368,only positive in text,False
+E0164,S070,0.392,only positive in text,False
+E0165,S070,0.392,only positive in text,False
+E0166,S071,0.26,both,False
+E0167,S071,-0.16,only negative in text,False
+E0168,S071,0.32,only positive in text,False
+E0169,S072,.47,only positive in text,False
+E0170,S073,0.166,only positive in text,False
+E0171,S074,.345,only positive in text,False
+E0172,S075,−0.146,only negative in text,False
+E0173,S075,0.051,only positive in text,False
+E0174,S075,0.187,only positive in text,False
+E0175,S075,−0.035,only negative in text,False
+E0176,S075,−0.213,only negative in text,False
+E0177,S076,-0.318,both,False
+E0178,S077,.39,only positive in text,False
+E0179,S077,.36,only positive in text,False
+E0180,S077,.39,only positive in text,False
+E0181,S077,−.15,both,False
+E0182,S078,.11,both,False
+E0183,S078,-.13,both,False
+E0184,S079,-0.235,only negative in text,False
+E0185,S079,-0.376,only negative in text,False
+E0186,S080,0.594,both,False
+E0187,S080,0.57,only positive in text,False
+E0188,S080,0.48,only positive in text,False
+E0189,S080,0.474,only positive in text,False
+E0190,S080,0.486,only positive in text,False
+E0191,S080,0.453,only positive in text,False
+E0192,S081,0.43,only positive in text,False
+E0193,S081,0.36,both,False
+E0194,S081,0.46,both,False
+E0195,S082,0.517,only positive in text,False
+E0196,S083,−0.422,only negative in text,False
+E0197,S083,0.411,only positive in text,False
+E0198,S084,0.146,only positive in text,False
+E0199,S085,−0.316,only negative in text,False
+E0200,S085,−0.318,only negative in text,False
+E0202,S087,-.34,only negative in text,False
+E0203,S087,.09,both,False
+E0204,S087,.09,both,False
+E0205,S087,.07,only positive in text,False
+E0206,S088,0.30,only positive in text,False
+E0207,S088,0.24,both,False
+E0208,S088,0.39,both,False
+E0209,S088,0.33,only positive in text,False
+E0210,S088,0.36,only positive in text,False
+E0211,S088,0.47,only positive in text,False
+E0212,S089,.237,only positive in text,False
+E0213,S090,0.179,only positive in text,False
+E0214,S090,0.178,only positive in text,False
+E0215,S090,0.237,only positive in text,False
+E0216,S090,0.199,only positive in text,False
+E0217,S090,0.178,only positive in text,False
+E0218,S091,-0.725,only negative in text,False
+E0219,S092,-0.40,only negative in text,False
+E0220,S092,-0.25,only negative in text,False
+E0221,S092,0.22,only positive in text,False
+E0222,S092,-0.06,both,False
+E0223,S092,0.04,both,False
+E0224,S092,0.04,both,False
+E0225,S093,0.302,only positive in text,False
+E0226,S093,-0.038,only negative in text,False
+E0227,S093,-0.044,only negative in text,False
+E0228,S093,0.015,only positive in text,False
+E0229,S094,0.56,not found,False
+E0230,S094,0.42,not found,False
+E0231,S094,0.51,not found,False
+E0232,S095,0.046,only positive in text,False
+E0233,S096,0.51,only positive in text,False
+E0234,S096,0.30,only positive in text,False
+E0235,S096,0.52,only positive in text,False
+E0236,S096,0.26,only positive in text,False
+E0237,S096,0.53,only positive in text,False
+E0238,S096,0.35,only positive in text,False
+E0239,S096,0.13,only positive in text,False
+E0240,S096,0.32,only positive in text,False
+E0241,S096,0.15,both,False
+E0242,S096,0.46,only positive in text,False
+E0243,S097,0.35,only positive in text,False
+E0244,S097,0.24,only positive in text,False
+E0245,S097,0.35,only positive in text,False
+E0246,S097,0.17,both,False
+E0247,S097,0.45,only positive in text,False
+E0248,S097,0.43,only positive in text,False
+E0249,S097,0.25,only positive in text,False
+E0250,S097,0.41,only positive in text,False
+E0251,S097,0.27,only positive in text,False
+E0252,S097,0.54,only positive in text,False
+E0253,S097,0.49,only positive in text,False
+E0254,S097,0.33,only positive in text,False
+E0255,S097,0.46,only positive in text,False
+E0256,S097,0.33,only positive in text,False
+E0257,S097,0.57,only positive in text,False
+E0258,S097,0.42,only positive in text,False
+E0259,S097,0.26,only positive in text,False
+E0260,S097,0.44,only positive in text,False
+E0261,S097,0.25,only positive in text,False
+E0262,S097,0.50,only positive in text,False
+E0263,S097,-0.05,both,False
+E0264,S097,0.06,only positive in text,False
+E0265,S097,-0.11,both,False
+E0266,S097,0.05,both,False
+E0267,S097,-0.15,both,False
+E0268,S099,−0.84,only negative in text,False
+E0269,S100,-0.299,only negative in text,False
+E0270,S101,.231,only positive in text,False
+E0271,S102,0.475,only positive in text,False
+E0272,S103,0.224,only positive in text,False
+E0273,S104,0.436,only positive in text,False
+E0274,S104,0.289,only positive in text,False
+E0275,S104,0.298,only positive in text,False
+E0277,S106,.228,only positive in text,False
+E0278,S106,-.080,only negative in text,False
+E0279,S106,-.163,only negative in text,False
+E0280,S106,-.059,only negative in text,False
+E0281,S106,-.091,only negative in text,False
+E0282,S106,.037,only positive in text,False
+E0283,S107,.301,only positive in text,False
+E0284,S107,-.174,only negative in text,False
+E0285,S107,-.156,only negative in text,False
+E0286,S108,"0,71",not found,False
+E0287,S109,.36,only positive in text,False
+E0288,S110,-0.128,both,False
+E0289,S111,-0.24,both,False
+E0290,S111,0.24,both,False
+E0291,S111,0.30,only positive in text,False
+E0294,S114,−0.46,both,False
+E0295,S114,−0.32,both,False
+E0296,S114,−0.28,both,False
+E0297,S114,−0.29,both,False
+E0298,S114,−0.28,both,False
+E0299,S114,−0.35,both,False
+E0300,S114,−0.25,both,False
+E0301,S114,−0.17,both,False
+E0302,S114,−0.25,both,False
+E0303,S114,−0.22,both,False
+E0304,S114,−0.32,both,False
+E0305,S114,−0.24,both,False
+E0306,S114,−0.23,both,False
+E0307,S114,−0.20,both,False
+E0308,S114,−0.14,both,False
+E0309,S114,−0.19,both,False
+E0310,S114,−0.10,both,False
+E0311,S114,−0.13,both,False
+E0312,S114,−0.13,both,False
+E0313,S114,−0.14,both,False
+E0314,S114,−0.15,both,False
+E0315,S114,−0.12,both,False
+E0316,S114,−0.09,both,False
+E0317,S114,−0.06,both,False
+E0318,S114,−0.11,both,False
+E0319,S114,0.528,only positive in text,False
+E0320,S116,−0.453,only negative in text,False
+E0321,S116,0.447,only positive in text,False
+E0322,S116,0.450,only positive in text,False
+E0323,S117,0.18,only positive in text,False
+E0324,S117,0.21,only positive in text,False
+E0325,S117,0.49,only positive in text,False
+E0326,S117,0.24,only positive in text,False
+E0327,S117,0.26,only positive in text,False
+E0328,S117,0.65,only positive in text,False
+E0329,S118,0.3649,only positive in text,False
+E0330,S119,-0.340,only negative in text,False
+E0331,S120,.546,only positive in text,False
+E0332,S122,-0.116,only negative in text,False
+E0333,S122,0.242,only positive in text,False
+E0334,S124,0.221,only positive in text,False
+E0335,S125,.310,only positive in text,False
+E0336,S125,.243,only positive in text,False
+E0337,S126,-.19,both,False
+E0338,S126,-.22,both,False
+E0339,S126,-.21,both,False
+E0340,S126,.16,both,False
+E0341,S126,-.32,both,False
+E0347,S126,-.07,both,False
+E0348,S126,-.16,both,False
+E0349,S126,-.15,both,False
+E0350,S126,.17,both,False
+E0351,S126,-.16,both,False
+E0352,S127,.21,both,False
+E0353,S127,.12,both,False
+E0354,S127,-.09,both,False
+E0355,S127,-.03,both,False
+E0356,S127,.14,both,False
+E0357,S127,.23,both,False
+E0358,S127,.08,both,False
+E0359,S127,.21,both,False
+E0360,S127,.16,both,False
+E0361,S127,−.09,both,False
+E0362,S127,−.03,both,False
+E0363,S127,.15,both,False
+E0364,S127,.25,both,False
+E0365,S127,.06,both,False
+E0366,S127,.23,both,False
+E0367,S127,.24,both,False
+E0368,S127,.12,both,False
+E0369,S127,.07,both,False
+E0370,S127,.22,both,False
+E0371,S127,.08,both,False
+E0372,S127,-.12,both,False
+E0373,S127,-.15,both,False
+E0374,S127,.02,both,False
+E0375,S127,-.07,both,False
+E0376,S127,-.09,both,False
+E0377,S127,.06,both,False
+E0378,S127,.15,both,False
+E0379,S127,.18,both,False
+E0380,S127,.06,both,False
+E0381,S127,.13,both,False
+E0382,S127,.16,both,False
+E0383,S127,.34,both,False
+E0384,S127,.07,both,False
+E0385,S127,-.03,both,False
+E0386,S127,.14,both,False
+E0387,S128,0.56,only positive in text,False
+E0388,S128,0.40,only positive in text,False
+E0389,S128,0.40,only positive in text,False
+E0390,S129,"-,19",only negative in text,False
+E0391,S130,-.08,only negative in text,False
+E0392,S130,-.09,only negative in text,False
+E0393,S130,-.04,only negative in text,False
+E0394,S130,.03,both,False
+E0395,S130,.02,only positive in text,False
+E0396,S130,.05,only positive in text,False
+E0397,S130,-.04,only negative in text,False
+E0398,S130,-.04,only negative in text,False
+E0399,S130,-.03,both,False
+E0400,S130,-.16,both,False
+E0401,S130,-.17,only negative in text,False
+E0402,S130,-.10,only negative in text,False
+E0403,S131,0.091,only positive in text,False
+E0404,S131,-0.100,both,False
+E0405,S132,.176,only positive in text,False
+E0406,S132,.206,only positive in text,False
+E0407,S132,.082,only positive in text,False
+E0408,S132,-.017,both,False
+E0409,S132,.198,only positive in text,False
+E0410,S132,.702,only positive in text,False
+E0411,S133,.318,only positive in text,False
+E0412,S134,0.26,both,False
+E0413,S135,0.211,only positive in text,False
+E0414,S135,0.105,only positive in text,False
+E0415,S135,0.195,only positive in text,False
+E0416,S135,0.241,only positive in text,False
+E0417,S135,0.234,only positive in text,False
+E0418,S135,0.331,only positive in text,False
+E0419,S135,0.219,only positive in text,False
+E0420,S135,0.314,only positive in text,False
+E0421,S135,0.331,only positive in text,False
+E0422,S135,0.344,only positive in text,False
+E0423,S135,0.511,only positive in text,False
+E0424,S135,0.422,only positive in text,False
+E0425,S135,0.491,only positive in text,False
+E0426,S135,0.445,only positive in text,False
+E0427,S135,0.442,only positive in text,False
+E0428,S135,0.186,only positive in text,False
+E0429,S135,0.073,only positive in text,False
+E0430,S135,0.190,only positive in text,False
+E0431,S135,0.212,only positive in text,False
+E0432,S135,0.194,only positive in text,False
+E0433,S135,0.141,only positive in text,False
+E0434,S135,0.046,only positive in text,False
+E0435,S135,0.144,only positive in text,False
+E0436,S135,0.168,only positive in text,False
+E0437,S135,0.167,only positive in text,False
+E0438,S136,0.678,only positive in text,False
+E0439,S136,0.627,only positive in text,False
+E0440,S137,.322,only positive in text,False
+E0443,S138,-0.248,only negative in text,False
+E0444,S139,0.438,only positive in text,False
+E0445,S140,.47,only positive in text,False
+E0446,S140,.41,only positive in text,False
+E0447,S141,0.106,only positive in text,False
+E0448,S142,−.321,only negative in text,False
+E0449,S142,−.112,only negative in text,False
+E0450,S143,.00,only positive in text,False
+E0451,S143,-.04,only negative in text,False
+E0452,S143,.13,only positive in text,False
+E0453,S143,.10,only positive in text,False
+E0454,S143,.24,only positive in text,False
+E0455,S143,.20,only positive in text,False
+E0456,S143,.23,only positive in text,False
+E0457,S143,.19,only positive in text,False
+E0458,S144,0.5403,only positive in text,False
+E0459,S145,0.671,only positive in text,False
+E0460,S146,0.32,only positive in text,False
+E0461,S146,−0.30,only negative in text,False
+E0462,S147,.16,only positive in text,False
+E0465,S149,0.291,both,False
+E0466,S149,0.287,only positive in text,False
+E0467,S149,0.053,only positive in text,False
+E0468,S150,−0.24,only negative in text,False
+E0469,S151,-0.19,both,False
+E0470,S151,-0.22,only negative in text,False
+E0471,S151,-0.11,only negative in text,False
+E0472,S151,-0.17,both,False
+E0473,S152,0.21,only positive in text,False
+E0474,S152,0.19,both,False
+E0475,S152,0.17,both,False
+E0476,S152,0.20,both,False
+E0477,S152,0.16,both,False
+E0478,S152,0.21,only positive in text,False
+E0479,S152,0.09,only positive in text,False
+E0480,S152,0.13,only positive in text,False
+E0481,S153,0.36,only positive in text,False
+E0482,S154,−0.425,only negative in text,False
+E0483,S155,.070,only positive in text,False
+E0484,S155,.325,only positive in text,False
+E0485,S155,.088,only positive in text,False
+E0486,S155,-.104,only negative in text,False
+E0487,S155,.044,only positive in text,False
+E0488,S155,-.005,both,False
+E0489,S155,.065,only positive in text,False
+E0490,S156,0.061,only positive in text,False
+E0491,S156,0.437,only positive in text,False
+E0493,S158,0.407,only positive in text,False
+E0494,S158,0.312,only positive in text,False
+E0495,S158,0.495,only positive in text,False
+E0496,S158,0.303,only positive in text,False
+E0497,S158,0.232,only positive in text,False
+E0498,S159,0.116,only positive in text,False
+E0499,S159,0.216,only positive in text,False
+E0500,S160,.362,only positive in text,False
+E0501,S160,-.328,only negative in text,False
+E0502,S160,.483,only positive in text,False
+E0503,S161,0.47,only positive in text,False
+E0504,S161,-0.41,not found,False
+E0505,S162,0.396,only positive in text,False
+E0506,S162,0.387,only positive in text,False
+E0507,S162,0.365,only positive in text,False
+E0508,S162,0.413,both,False
+E0509,S163,−0.332,only negative in text,False
+E0510,S164,.06,only positive in text,False
+E0511,S164,.06,only positive in text,False
+E0512,S164,.07,only positive in text,False
+E0513,S164,.02,both,False
+E0514,S164,.06,only positive in text,False
+E0515,S164,.07,only positive in text,False
+E0516,S164,.07,only positive in text,False
+E0517,S164,.08,both,False
+E0518,S164,.04,both,False
+E0519,S164,.09,both,False
+E0520,S164,.09,both,False
+E0521,S164,.11,both,False
+E0522,S164,.10,both,False
+E0523,S164,.04,both,False
+E0524,S164,.07,only positive in text,False
+E0525,S164,−.02,both,False
+E0526,S164,−.02,both,False
+E0527,S164,.00,both,False
+E0528,S164,−.04,both,False
+E0529,S164,−.00,both,False
+E0530,S165,0.574,not found,False
+E0531,S165,0.436,not found,False
+E0532,S166,0.51,both,False
+E0533,S166,0.43,only positive in text,False
+E0534,S166,0.43,only positive in text,False
+E0535,S166,0.44,only positive in text,False
+E0536,S167,-0.072,only negative in text,False
+E0537,S168,0.020,only positive in text,False
+E0538,S168,0.154,only positive in text,False
+E0539,S168,0.214,only positive in text,False
+E0540,S168,0.176,only positive in text,False
+E0541,S168,0.168,only positive in text,False
+E0542,S168,−0.023,both,False
+E0543,S168,0.119,only positive in text,False
+E0544,S168,0.238,only positive in text,False
+E0545,S168,0.123,only positive in text,False
+E0546,S168,0.112,only positive in text,False
+E0548,S170,0.711,only negative in text,True
+E0549,S170,0.480,only positive in text,False
+E0550,S171,−.20,both,False
+E0551,S171,−.16,both,False
+E0552,S171,.22,only positive in text,False
+E0553,S171,.28,both,False
+E0554,S171,−.04,both,False
+E0555,S171,−.03,both,False
+E0556,S171,−.06,both,False
+E0557,S171,−.02,both,False
+E0558,S172,.35,only positive in text,False
+E0559,S173,0.70,only positive in text,False
+E0560,S174,0.639,only positive in text,False
+E0561,S174,0.589,only positive in text,False
+E0562,S174,0.675,only positive in text,False
+E0563,S174,0.771,only positive in text,False
+E0564,S174,0.653,only positive in text,False
+E0565,S174,0.724,only positive in text,False
+E0566,S174,0.734,only positive in text,False
+E0567,S175,−0.02,only negative in text,False
+E0568,S175,0.01,only positive in text,False
+E0569,S176,.40,only positive in text,False
+E0570,S176,.39,only positive in text,False
+E0571,S176,.25,only positive in text,False
+E0572,S177,.43,only positive in text,False
+E0573,S178,0.856,only positive in text,False
+E0574,S179,0.56,only positive in text,False
+E0575,S180,0.516,only positive in text,False
+E0576,S180,0.482,only positive in text,False
+E0577,S181,−.04,both,False
+E0578,S181,−.20,only negative in text,False
+E0579,S182,.30,only positive in text,False
+E0580,S182,.32,only positive in text,False
+E0581,S182,.38,only positive in text,False
+E0582,S182,.39,only positive in text,False
+E0583,S183,0.517,only positive in text,False
+E0584,S183,-0.432,only negative in text,False
+E0585,S184,−0.38,only negative in text,False
+E0586,S184,−0.38,only negative in text,False
+E0587,S184,−0.36,only negative in text,False
+E0588,S184,−0.505,only negative in text,False
+E0589,S184,0.46,only positive in text,False
+E0590,S184,−0.23,both,False
+E0591,S184,−0.25,both,False
+E0592,S184,−0.24,both,False
+E0593,S184,−0.23,both,False
+E0594,S184,−0.314,only negative in text,False
+E0595,S185,0.396,only positive in text,False
+E0596,S186,0.39,only positive in text,False
+E0597,S186,0.41,both,False
+E0598,S186,-0.08,both,False
+E0599,S187,.09,only positive in text,False
+E0600,S187,.15,only positive in text,False
+E0601,S187,.08,only positive in text,False
+E0602,S188,0.08,not found,False
+E0603,S188,0.22,not found,False
+E0604,S189,.233,only positive in text,False
+E0605,S189,.287,only positive in text,False
+E0606,S189,.312,only positive in text,False
+E0607,S189,.375,only positive in text,False
+E0608,S190,.41,only positive in text,False
+E0609,S190,.39,only positive in text,False
+E0610,S190,.37,both,False
+E0611,S191,0.532,only positive in text,False
+E0612,S192,"0,281",not found,False
+E0613,S193,.01,both,False
+E0614,S194,.02,both,False
+E0615,S194,.00,only positive in text,False
+E0616,S194,−.06,both,False
+E0617,S194,.10,both,False
+E0618,S194,.12,only positive in text,False
+E0619,S194,.16,both,False
+E0620,S194,.22,both,False
+E0621,S194,−.01,both,False
+E0622,S194,.29,both,False
+E0623,S194,.28,both,False
+E0624,S194,.40,only positive in text,False
+E0625,S194,.18,both,False
+E0626,S194,.19,both,False
+E0627,S194,.22,both,False
+E0628,S194,.27,both,False
+E0629,S194,.07,both,False
+E0630,S194,.04,both,False
+E0631,S194,.07,both,False
+E0632,S194,.13,both,False
+E0633,S194,−.07,both,False
+E0634,S194,−.04,both,False
+E0635,S194,−.04,both,False
+E0636,S194,−.08,both,False
+E0637,S194,.01,both,False
+E0638,S194,−.05,both,False
+E0639,S194,−.13,both,False
+E0640,S194,−.14,both,False
+E0641,S194,.10,both,False
+E0642,S194,−.13,both,False
+E0643,S194,−.19,both,False
+E0644,S194,−.25,both,False
+E0645,S194,.03,both,False
+E0646,S194,−.17,both,False
+E0647,S194,−.19,both,False
+E0648,S194,−.16,both,False
+E0649,S194,−.15,both,False
+E0650,S195,0.225,only positive in text,False
+E0651,S196,0.296,only positive in text,False
+E0652,S197,0.487,only positive in text,False
+E0653,S197,0.448,only positive in text,False
+E0654,S198,0.513,only positive in text,False
+E0655,S199,.31,only positive in text,False
+E0656,S199,.34,only positive in text,False
+E0657,S199,0.27,not found,False
+E0658,S199,0.22,not found,False
+E0659,S199,0.38,not found,False
+E0660,S199,-0.08,not found,False
+E0661,S199,-0.05,only positive in text,True
+E0662,S199,-0.16,not found,False
+E0663,S199,0.33,not found,False
+E0664,S199,0.04,not found,False
+E0665,S200,-.105,only negative in text,False
+E0666,S201,−0.194,only negative in text,False
+E0667,S201,0.445,only positive in text,False
+E0668,S202,0.315,only positive in text,False
+E0669,S202,0.332,only positive in text,False
+E0670,S203,0.193,only positive in text,False
+E0671,S203,0.219,only positive in text,False
+E0672,S203,0.212,only positive in text,False
+E0673,S203,0.200,only positive in text,False
+E0674,S203,0.370,only positive in text,False
+E0675,S203,0.374,only positive in text,False
+E0676,S203,−0.175,only negative in text,False
+E0677,S204,0.287,only positive in text,False
+E0678,S204,0.254,only positive in text,False
+E0679,S204,0.205,only positive in text,False
+E0680,S204,0.192,only positive in text,False
+E0681,S204,0.463,only positive in text,False
+E0682,S204,0.388,only positive in text,False
+E0683,S204,−0.263,only negative in text,False
+E0684,S205,.309,only positive in text,False
+E0685,S205,.337,only positive in text,False
+E0686,S206,−.219,only negative in text,False
+E0687,S207,−0.325,only negative in text,False
+E0688,S208,0.501,only positive in text,False
+E0689,S209,.04,only positive in text,False
+E0690,S210,-.03,both,False
+E0691,S210,.00,both,False
+E0692,S210,-.06,both,False
+E0693,S210,-.02,both,False
+E0694,S210,.00,both,False
+E0695,S210,.05,both,False
+E0696,S210,-.03,both,False
+E0697,S210,-.02,both,False
+E0698,S210,-.13,both,False
+E0699,S210,-.09,both,False
+E0700,S210,-.14,only negative in text,False
+E0701,S210,-.09,both,False
+E0702,S211,.285,only positive in text,False
+E0703,S212,.29,only positive in text,False
+E0704,S212,.06,both,False
+E0705,S212,.43,both,False
+E0706,S213,.039,only positive in text,False
+E0707,S213,.037,only positive in text,False
+E0708,S214,0.28,only positive in text,False
+E0709,S214,0.33,only positive in text,False
+E0710,S215,0.41,both,False
+E0711,S215,0.48,only positive in text,False
+E0712,S216,-0.170,only negative in text,False
+E0713,S217,0.23,only positive in text,False
+E0714,S217,0.23,only positive in text,False
+E0715,S217,0.19,only positive in text,False
+E0716,S217,0.18,only positive in text,False
+E0717,S217,0.16,only positive in text,False
+E0718,S218,−.20,only negative in text,False
+E0719,S218,-0.12,only negative in text,False
+E0720,S218,-0.18,not found,False
+E0721,S218,-0.16,not found,False
+E0722,S219,0.66,only positive in text,False
+E0723,S219,−0.19,only negative in text,False
+E0724,S219,0.77,only positive in text,False
+E0725,S219,0.74,only positive in text,False
+E0726,S219,−0.21,both,False
+E0727,S219,0.72,only positive in text,False
+E0728,S220,-0.462,both,False
+E0729,S220,0.470,only positive in text,False
+E0730,S220,-0.482,only negative in text,False
+E0731,S220,0.504,only positive in text,False
+E0732,S221,−0.405,both,False
+E0733,S222,0.069,only positive in text,False
+E0734,S222,0.179,only positive in text,False
+E0735,S222,0.264,only positive in text,False
+E0736,S223,0.783,only positive in text,False
+E0737,S223,0.615,only positive in text,False
+E0738,S224,0.434,only positive in text,False
+E0739,S225,.155,only positive in text,False
+E0740,S225,0.185,only positive in text,False
+E0741,S226,0.218,only positive in text,False
+E0742,S227,.33,only positive in text,False
+E0743,S227,.39,both,False
+E0744,S228,0.426,only positive in text,False
+E0745,S229,0.52,only positive in text,False
+E0746,S229,0.25,both,False
+E0747,S229,−0.03,only negative in text,False
+E0748,S230,.32,only positive in text,False
+E0749,S230,-.23,not found,False
+E0750,S230,-.14,only positive in text,True
+E0751,S230,-.18,only positive in text,True
+E0752,S230,-.18,only positive in text,True
+E0753,S231,-.01,both,False
+E0754,S231,.03,both,False
+E0755,S231,-.03,both,False
+E0756,S231,.07,both,False
+E0757,S231,-.03,both,False
+E0758,S232,.05,both,False
+E0759,S232,.15,both,False
+E0760,S232,.33,both,False
+E0761,S232,.12,both,False
+E0762,S232,.04,both,False
+E0763,S232,-.05,both,False
+E0764,S232,.21,both,False
+E0765,S232,.01,both,False
+E0766,S232,.14,only positive in text,False
+E0767,S232,.37,both,False
+E0768,S232,.12,both,False
+E0769,S232,.07,both,False
+E0770,S232,−.06,both,False
+E0771,S232,.24,only positive in text,False
+E0772,S232,.16,only positive in text,False
+E0773,S232,.09,both,False
+E0774,S232,.23,both,False
+E0775,S232,.21,both,False
+E0776,S232,−.05,both,False
+E0777,S232,.09,both,False
+E0778,S232,.26,only positive in text,False
+E0779,S233,-.367,only negative in text,False
+E0780,S233,-.380,only negative in text,False

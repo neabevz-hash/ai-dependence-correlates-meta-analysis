@@ -1,0 +1,282 @@
+{
+  "effects": {
+    "quotes_checked": 413,
+    "found_verbatim": 395,
+    "too_short_to_check": 0,
+    "share_found": 0.9564
+  },
+  "key_fields": {
+    "quotes_checked": 424,
+    "found_verbatim": 404,
+    "too_short_to_check": 4,
+    "share_found": 0.9528
+  },
+  "not_found": [
+    {
+      "job": "R2373",
+      "sample": "Eskişehir Osmangazi University medical students, Türkiye, n=238",
+      "item": "ai_system",
+      "quote": "problematic use of artificial intelligence (AI) chatbots among medical students; Bireylerin ChatGPT kullanımına ilişkin problemli kullanım düzeylerini [individuals' problematic use levels of ChatGPT]",
+      "not_found": "problematicuseofartificialintelligenceaichatbotsamongmedicalstudentsbireylerinchatgptkullanımınailişkinproblemlikullanımdüzeylerini"
+    },
+    {
+      "job": "R0653",
+      "sample": "Turkish adults/professionals, online survey, Turkey (N=421; correlation n=275)",
+      "item": "ai_system",
+      "quote": "Which artificial intelligence application are you using? Chatbots (ChatGPT, Google Gemini, Claude, etc.) 189 44,9; Image generation tools (DALLE, Midjourney, Stable Diffusion, etc.) 109 25,9",
+      "not_found": "whichartificialintelligenceapplicationareyouusingchatbotschatgptgooglegeminiclaudeetc189449imagegenerationtoolsdallemidjourneystablediffusionetc109259"
+    },
+    {
+      "job": "R0692",
+      "sample": "Undergraduate nursing students, Faculty of Nursing, Mansoura University, Egypt (",
+      "item": "E1",
+      "quote": "reliance was significantly and negatively associated with both ASE (r = 0.248, p < 0.001) and SDL (r = −0.197, p < 0.001)",
+      "not_found": "reliancewassignificantlyandnegativelyassociatedwithbothaser0248p0001andsdlr0197p0001"
+    },
+    {
+      "job": "R0692",
+      "sample": "Undergraduate nursing students, Faculty of Nursing, Mansoura University, Egypt (",
+      "item": "sampling",
+      "quote": "The link was distributed through commonly used digital platforms, including university email and official WhatsApp or Telegram groups.",
+      "not_found": "thelinkwasdistributedthroughcommonlyuseddigitalplatformsincludinguniversityemailandofficialwhatsapportelegramgroups"
+    },
+    {
+      "job": "R0692",
+      "sample": "Undergraduate nursing students, Faculty of Nursing, Mansoura University, Egypt (",
+      "item": "ai_system",
+      "quote": "prior experience using ChatGPT for learning purposes ... A filter question on ChatGPT usage was included",
+      "not_found": "afilterquestiononchatgptusagewasincluded"
+    },
+    {
+      "job": "R2209",
+      "sample": "MBBS students, Jinnah Sindh Medical University, Karachi, PAK, n=310",
+      "item": "n_analysed",
+      "quote": "Of the 350 students approached, 310 met the eligibility criteria ... completed the questionnaire in full, and were included in the final analysis.",
+      "not_found": "ofthe350studentsapproached310mettheeligibilitycriteria"
+    },
+    {
+      "job": "R2209",
+      "sample": "MBBS students, Jinnah Sindh Medical University, Karachi, PAK, n=310",
+      "item": "ai_system",
+      "quote": "ChatGPT was the most used AI tool (94.19%), followed by other tools (Table 1). ... Meta AI 193 (62.26) ... Gemini 118 (38.06) ... Quillbot 88 (28.39)",
+      "not_found": "metaai1936226"
+    },
+    {
+      "job": "R2692",
+      "sample": "Chinese college students (junior college, undergraduate, graduate), Credamo onli",
+      "item": "ai_system",
+      "quote": "GAI tools [e.g., ChatGPT, Deepseek, Gemini, Kimi, Midjourney, and etc.] function as interactive cognitive partners that support tasks like learning, writing, problem-solving, and creative production.",
+      "not_found": "gaitoolsfunctionasinteractivecognitivepartnersthatsupporttaskslikelearningwritingproblemsolvingandcreativeproduction"
+    },
+    {
+      "job": "R7243",
+      "sample": "Turkish adult ChatGPT users, online convenience sample, Turkey, n=301",
+      "item": "ai_system",
+      "quote": "daha önce ChatGPT kullanmış olmak [having used ChatGPT before]; Problemli ChatGPT Kullanımı Ölçeği",
+      "not_found": "dahaöncechatgptkullanmışolmakproblemlichatgptkullanımıölçeği"
+    },
+    {
+      "job": "R7164",
+      "sample": "Chinese university students, four regions, Wenjuanxing survey (n = 1,012)",
+      "item": "E1",
+      "quote": "9 | 3.62 | 0.81 | −0.38** | −0.38** | −0.36** | 0.46** (1, Writing essentials)",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R7164",
+      "sample": "Chinese university students, four regions, Wenjuanxing survey (n = 1,012)",
+      "item": "E2",
+      "quote": "9 | 3.62 | 0.81 | −0.38** | −0.38** | −0.36** (2, Relational-reflective)",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R7164",
+      "sample": "Chinese university students, four regions, Wenjuanxing survey (n = 1,012)",
+      "item": "E3",
+      "quote": "9 | 3.62 | 0.81 | −0.38** | −0.38** | −0.36** (3, Creative identity)",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R7164",
+      "sample": "Chinese university students, four regions, Wenjuanxing survey (n = 1,012)",
+      "item": "E5",
+      "quote": "9 | 3.62 | 0.81 | −0.38** | −0.38** | −0.36** | 0.46** | −0.23** (4, Academic anxiety)",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R7164",
+      "sample": "Chinese university students, four regions, Wenjuanxing survey (n = 1,012)",
+      "item": "E7",
+      "quote": "9 | ... | 0.46** | −0.23** | −0.25** | −0.24** | −0.23** | – (5, Care)",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R7164",
+      "sample": "Chinese university students, four regions, Wenjuanxing survey (n = 1,012)",
+      "item": "E8",
+      "quote": "9 | ... | 0.46** | −0.23** | −0.25** | −0.24** | −0.23** (6, Understanding)",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R7164",
+      "sample": "Chinese university students, four regions, Wenjuanxing survey (n = 1,012)",
+      "item": "E9",
+      "quote": "9 | ... | 0.46** | −0.23** | −0.25** | −0.24** | −0.23** (7, Respect)",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R7164",
+      "sample": "Chinese university students, four regions, Wenjuanxing survey (n = 1,012)",
+      "item": "E10",
+      "quote": "9 | ... | −0.23** | −0.25** | −0.24** | −0.23** | – (8, Encouragement)",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R8049",
+      "sample": "LSWS2026 Japanese national web survey of adults, JPN, N = 11,939 (AI users n = 8",
+      "item": "ai_system",
+      "quote": "the frequency of text chat and voice conversation in the past year (items 10a and 10b; all respondents), and emotional dependence on one’s own AI (items 11a to 11e; a five-point scale with the added option “I have never used AI”)",
+      "not_found": "thefrequencyoftextchatandvoiceconversationinthepastyearitems10aand10ballrespondentsandemotionaldependenceononesownaiitems11ato11eafivepointscalewiththeaddedopti"
+    },
+    {
+      "job": "R8226",
+      "sample": "Undergraduate thesis students, Gujranwala, Pakistan (n=120)",
+      "item": "E2",
+      "quote": "Step 1 ... Academic self-efficacy .25 .07 .31 .000 .12, .39; R² .10**",
+      "not_found": "academicselfefficacy2507310001239r210"
+    },
+    {
+      "job": "R0384",
+      "sample": "Indonesian emerging adults (18-29) using AI chat apps, online survey, n=110",
+      "item": "population",
+      "quote": "Kriteria pemilihan subyek dalam penelitian ini adalah dewasa muda yang berusia 18–29 tahun [selection criterion: young adults aged 18–29]",
+      "not_found": "kriteriapemilihansubyekdalampenelitianiniadalahdewasamudayangberusia1829tahun"
+    },
+    {
+      "job": "R0384",
+      "sample": "Indonesian emerging adults (18-29) using AI chat apps, online survey, n=110",
+      "item": "ai_system",
+      "quote": "menggunakan aplikasi kecerdasan buatan berupa chat AI [use AI apps in the form of chat AI]; telah menggunakan aplikasi AI seperti ChatGPT setidaknya dua kali [have used AI apps such as ChatGPT at least twice]",
+      "not_found": "menggunakanaplikasikecerdasanbuatanberupachataitelahmenggunakanaplikasiaisepertichatgptsetidaknyaduakali"
+    },
+    {
+      "job": "R7578",
+      "sample": "Saudi public university (Eastern Province) undergraduates, SAU, n=305",
+      "item": "sampling",
+      "quote": "recruited via convenience sampling. Recruitment took place electronically, through university Email lists and student social networks.",
+      "not_found": "recruitedviaconveniencesamplingrecruitmenttookplaceelectronicallythroughuniversityemaillistsandstudentsocialnetworks"
+    },
+    {
+      "job": "R7507",
+      "sample": "Young adult AI chatbot users, Türkiye (online WhatsApp survey), n=271",
+      "item": "population",
+      "quote": "18–30 yaş aralığında olmak ... Çalışıyorum 83 30,6 | Öğrenciyim 120 44,3 | Hem çalışıyorum hem öğrenciyim 43 15,9 | Hiçbiri 25 9,2 [aged 18–30; employed 30.6%, students 44.3%, both 15.9%, neither 9.2%]",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R8106",
+      "sample": "Chinese university students, Credamo online pool, CHN, n=965 (964 for AI depende",
+      "item": "E2",
+      "quote": "Dependence correlated .39 with threat and .45 with anxiety at the latent level (HTMT = .43 and .50).",
+      "not_found": "dependencecorrelated39withthreatand45withanxietyatthelatentlevelhtmt43and50"
+    },
+    {
+      "job": "R8106",
+      "sample": "Chinese university students, Credamo online pool, CHN, n=965 (964 for AI depende",
+      "item": "population",
+      "quote": "Eligible participants were students currently enrolled in higher vocational (sub-degree), undergraduate, or postgraduate programs.",
+      "not_found": "eligibleparticipantswerestudentscurrentlyenrolledinhighervocationalsubdegreeundergraduateorpostgraduateprograms"
+    },
+    {
+      "job": "R8106",
+      "sample": "Chinese university students, Credamo online pool, CHN, n=965 (964 for AI depende",
+      "item": "sampling",
+      "quote": "Data were collected in October 2026 through the participant pool of Credamo, a Chinese online survey platform.",
+      "not_found": "datawerecollectedinoctober2026throughtheparticipantpoolofcredamoachineseonlinesurveyplatform"
+    },
+    {
+      "job": "R8106",
+      "sample": "Chinese university students, Credamo online pool, CHN, n=965 (964 for AI depende",
+      "item": "ai_system",
+      "quote": "how often during the previous 30 days participants had used generative AI for learning or practical tasks",
+      "not_found": "howoftenduringtheprevious30daysparticipantshadusedgenerativeaiforlearningorpracticaltasks"
+    },
+    {
+      "job": "R7998",
+      "sample": "Undergraduate students, four regions of northern Peru (Lambayeque, La Libertad, ",
+      "item": "E2",
+      "quote": "WEL | −0.31 | −0.07 | −0.13 | −0.17 | −0.27 | −0.19 | −0.21 | −0.19 | −0.31 | −0.28 (ATT = 6th column)",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R7998",
+      "sample": "Undergraduate students, four regions of northern Peru (Lambayeque, La Libertad, ",
+      "item": "E4",
+      "quote": "LON | 0.43 | 0.60 | 0.66 | 0.73 | 0.79 | 0.66 | 0.74 | 0.67 | — (CTL = 7th column)",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R7998",
+      "sample": "Undergraduate students, four regions of northern Peru (Lambayeque, La Libertad, ",
+      "item": "E5",
+      "quote": "WEL | −0.31 | −0.07 | −0.13 | −0.17 | −0.27 | −0.19 | −0.21 | −0.19 | −0.31 | −0.28 (CTL = 7th column)",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R0585",
+      "sample": "Four universities, Heilongjiang Province, CHN, college students (n = 986)",
+      "item": "ai_system",
+      "quote": "The Generative Artificial Intelligence Dependence Scale (GAIDS) ... Higher ratings indicate a greater reliance on generative AI.",
+      "not_found": "higherratingsindicateagreaterrelianceongenerativeai"
+    },
+    {
+      "job": "R0087",
+      "sample": "Pakistani CS undergraduates, 4 HEIs, spring 2026 crisis-hybrid survey (N=299)",
+      "item": "E1",
+      "quote": "Dep row: 0.40 0.38 0.40 0.48 0.40 0.19 0.52 0.40 0.56 0.66 1.00 (columns PU PEOU SI BI Anx_L Intr Extr FoMO Proc Off Dep)",
+      "not_found": "deprow040038040048040019052040056066100"
+    },
+    {
+      "job": "R0087",
+      "sample": "Pakistani CS undergraduates, 4 HEIs, spring 2026 crisis-hybrid survey (N=299)",
+      "item": "E2",
+      "quote": "Dep row: 0.40 0.38 0.40 0.48 0.40 0.19 0.52 0.40 0.56 0.66 1.00 (FoMO column = 0.40)",
+      "not_found": "deprow040038040048040019052040056066100fomocolumn040"
+    },
+    {
+      "job": "R0087",
+      "sample": "Pakistani CS undergraduates, 4 HEIs, spring 2026 crisis-hybrid survey (N=299)",
+      "item": "E3",
+      "quote": "Dep row: 0.40 0.38 0.40 0.48 0.40 0.19 0.52 0.40 0.56 0.66 1.00 (Anx_L column = 0.40)",
+      "not_found": "deprow040038040048040019052040056066100anxlcolumn040"
+    },
+    {
+      "job": "R7579",
+      "sample": "Doctoral students, China (online, Wenjuanxing), n=284",
+      "item": "ai_system",
+      "quote": "Frequency of Generative AI Use ... “Without generative AI, I would find some academic tasks difficult to complete”",
+      "not_found": "withoutgenerativeaiiwouldfindsomeacademictasksdifficulttocomplete"
+    },
+    {
+      "job": "R7953",
+      "sample": "Grade 10 students, Valencia National High School, Bukidnon, Philippines (n = 345",
+      "item": "ai_system",
+      "quote": "learners mostly treat AI tools as helpful study aids and stress relievers; Interacting with AI (e.g., via chat prompts) is a pleasant experience",
+      "not_found": "learnersmostlytreataitoolsashelpfulstudyaidsandstressrelieversinteractingwithaiegviachatpromptsisapleasantexperience"
+    },
+    {
+      "job": "R3301",
+      "sample": "Young adults at two universities (Xi'an and Haikou), China, 7-day diary, n=192",
+      "item": "E2",
+      "quote": "PUCAI | 3.84 | 0.29 | 2.26 | 0.74 | 0.07** | 1 ... within-person correlations are listed in the lower half of the table",
+      "not_found": "table row: cells not found together"
+    },
+    {
+      "job": "R7929",
+      "sample": "Chinese university students, three-wave panel, CHN, n=1,068",
+      "item": "ai_system",
+      "quote": "Generative artificial intelligence (AI) can support university learning ... Used generative AI in the past month | 1,032 | 96.6",
+      "not_found": "table row: cells not found together"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+correlate_construct,sample_id,study_id,exposure_type,n_effects,r_mean,families,parts,n
+academic_stress,S090,ST090,T2,1,0.19900000000000004,ADHOC_R2984_2,"Factor Б: Когнітивна атрофія та втрата автономності (Cognitive atrophy and loss of autonomy; items 4, 5, 8)",242
+academic_stress,S090,ST090,T4,1,0.178,ADHOC_R2984_2,total,242
+academic_stress,S168,ST164,T1,1,0.15400000000000003,ADHOC_R2759_1,"Single item: addiction (""I am addicted to generative AI chatbot when it comes to studies"")",560
+academic_stress,S168,ST164,T2,1,0.119,ADHOC_R2759_1,"Single item: dependency (""I rely on generative AI chatbot for my studies"")",560
+academic_stress,S197,ST193,T1,1,0.448,ADHOC_R7553_2,total,473
+academic_stress,S197,ST193,T4,1,0.48699999999999993,ADHOC_R7553_1,total,473
+academic_stress,S214,ST209,T1,1,0.28,PUCAI,total,271
+academic_stress,S214,ST209,T4,1,0.33,DAI,total,271
+academic_stress,S215,ST209,T1,1,0.41,PUCAI,total,207
+academic_stress,S215,ST209,T4,1,0.48,DAI,total,207
+academic_stress,S217,ST211,T1,1,0.16,AIDEP22,Loss of control (6 items),345
+academic_stress,S217,ST211,T2,2,0.18500478902846793,AIDEP22,Cognitive dependence (5 items); Functional dependence (6 items),345
+academic_stress,S217,ST211,T4,2,0.22999999999999998,AIDEP22,Emotional dependence (5 items); total,345
+agreeableness,S135,ST131,T1,4,0.4556769886523297,ADHOC_R3484_2; GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),986
+agreeableness,S135,ST131,T4,1,0.49100000000000005,GAIDS,Negative consequences (4 items),986
+ai_anxiety,S017,ST017,T2,1,0.24600000000000002,ADHOC_R0691_1,Practical/Applied Dependency (PAD; Q6–Q10),521
+ai_anxiety,S017,ST017,T4,3,0.19990002156404318,ADHOC_R0691_1,"Cognitive/Affective Reliance (CAR; Q1, Q11, Q13–Q15); Direct Interaction Reliance (DIR; Q2, Q3, Q4, Q5, Q12); total",521
+anxiety,S143,ST139,T3,1,0.24,ADHOC_R0993_1,Emotional dependence (5 items),381
+anxiety,S143,ST139,T4,1,0.2,ADHOC_R0993_1,Social anxiety (4 items),381
+anxiety,S168,ST164,T1,1,0.16800000000000004,ADHOC_R2759_1,"Single item: addiction (""I am addicted to generative AI chatbot when it comes to studies"")",560
+anxiety,S168,ST164,T2,1,0.11199999999999999,ADHOC_R2759_1,"Single item: dependency (""I rely on generative AI chatbot for my studies"")",560
+anxiety,S174,ST170,T1,2,0.711213559586637,ADHOC_R3404_1,"Time management and performance (TM&P, 3 items); Withdrawal and health problems (W&HP, 4 items)",750
+anxiety,S174,ST170,T3,1,0.724,ADHOC_R3404_1,"Social comfort (SC, 3 items)",750
+anxiety,S182,ST178,T2,1,0.37999999999999995,LLMD12,Instrumental Dependency (ID1–ID6),665
+anxiety,S182,ST178,T3,1,0.39,LLMD12,Relationship Dependency (RD1–RD6),665
+attachment_anxiety,S171,ST167,T2,1,0.22,ADHOC_R3175_1,Overreliant (items 5-11),171
+attachment_anxiety,S171,ST167,T4,1,0.28,ADHOC_R3175_1,Irresponsible (items 12-17; item 13 reversed),171
+attachment_avoidance,S171,ST167,T2,2,0.05000501303514791,ADHOC_R3175_1,Overreliant (items 5-11),171
+attachment_avoidance,S171,ST167,T4,2,0.025000625406524018,ADHOC_R3175_1,Irresponsible (items 12-17; item 13 reversed),171
+conscientiousness,S135,ST131,T1,4,0.16669851556337217,ADHOC_R3484_2; GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),986
+conscientiousness,S135,ST131,T4,1,0.18999999999999997,GAIDS,Negative consequences (4 items),986
+depression,S143,ST139,T3,1,0.22999999999999998,ADHOC_R0993_1,Emotional dependence (5 items),381
+depression,S143,ST139,T4,1,0.18999999999999997,ADHOC_R0993_1,Social anxiety (4 items),381
+depression,S168,ST164,T1,1,0.17599999999999993,ADHOC_R2759_1,"Single item: addiction (""I am addicted to generative AI chatbot when it comes to studies"")",560
+depression,S168,ST164,T2,1,0.12300000000000001,ADHOC_R2759_1,"Single item: dependency (""I rely on generative AI chatbot for my studies"")",560
+depression,S174,ST170,T1,2,0.6220378878559941,ADHOC_R3404_1,"Time management and performance (TM&P, 3 items); Withdrawal and health problems (W&HP, 4 items)",750
+depression,S174,ST170,T3,1,0.734,ADHOC_R3404_1,"Social comfort (SC, 3 items)",750
+depression,S182,ST178,T2,1,0.30000000000000004,LLMD12,Instrumental Dependency (ID1–ID6),665
+depression,S182,ST178,T3,1,0.32000000000000006,LLMD12,Relationship Dependency (RD1–RD6),665
+distress,S205,ST200,T3,1,0.33699999999999997,AIAS,total,497
+distress,S205,ST200,T4,1,0.30899999999999994,LLMD12,total,497
+escapism_motive,S219,ST213,T1,1,0.72,ADHOC_R7998_1,total,600
+escapism_motive,S219,ST213,T3,1,0.77,ADHOC_R7998_2,total,600
+extraversion,S135,ST131,T1,4,0.13078778804552307,ADHOC_R3484_2; GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),986
+extraversion,S135,ST131,T4,1,0.14400000000000002,GAIDS,Negative consequences (4 items),986
+fomo,S017,ST017,T2,1,0.045,ADHOC_R0691_1,Practical/Applied Dependency (PAD; Q6–Q10),521
+fomo,S017,ST017,T4,3,0.01967077069510087,ADHOC_R0691_1,"Cognitive/Affective Reliance (CAR; Q1, Q11, Q13–Q15); Direct Interaction Reliance (DIR; Q2, Q3, Q4, Q5, Q12); total",521
+fomo,S127,ST123,T1,3,0.18708425037909143,GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),266
+fomo,S127,ST123,T4,1,0.24,GAIDS,Negative consequences (4 items),266
+loneliness,S088,ST088,T1,1,0.36000000000000004,PCUS,total,600
+loneliness,S088,ST088,T4,1,0.24,AICD,total,600
+loneliness,S090,ST090,T1,1,0.178,ADHOC_R2984_2,"Factor В: Втрата контролю та дезадаптивний копінг (Loss of control and maladaptive coping; items 3, 10, 11)",242
+loneliness,S090,ST090,T3,1,0.237,ADHOC_R2984_2,"Factor А: Штучна інтимність та антропоморфізація (Artificial intimacy and anthropomorphisation; items 1, 2, 7, 9)",242
+loneliness,S090,ST090,T4,1,0.179,ADHOC_R2984_2,total,242
+loneliness,S127,ST123,T1,3,0.11684326248183348,GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),266
+loneliness,S127,ST123,T4,1,0.17999999999999997,GAIDS,Negative consequences (4 items),266
+loneliness,S143,ST139,T3,1,0.13000000000000003,ADHOC_R0993_1,Emotional dependence (5 items),381
+loneliness,S143,ST139,T4,1,0.1,ADHOC_R0993_1,Social anxiety (4 items),381
+loneliness,S168,ST164,T1,1,0.21400000000000002,ADHOC_R2759_1,"Single item: addiction (""I am addicted to generative AI chatbot when it comes to studies"")",560
+loneliness,S168,ST164,T2,1,0.23800000000000002,ADHOC_R2759_1,"Single item: dependency (""I rely on generative AI chatbot for my studies"")",560
+loneliness,S219,ST213,T1,1,0.74,ADHOC_R7998_1,total,600
+loneliness,S219,ST213,T3,1,0.66,ADHOC_R7998_2,total,600
+neuroticism,S135,ST131,T1,4,0.30704759311601776,ADHOC_R3484_2; GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),986
+neuroticism,S135,ST131,T4,1,0.314,GAIDS,Negative consequences (4 items),986
+openness,S135,ST131,T1,4,0.1983022328959352,ADHOC_R3484_2; GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),986
+openness,S135,ST131,T4,1,0.195,GAIDS,Negative consequences (4 items),986
+problematic_internet_use,S058,ST058,T1,3,0.46076792302109953,GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),411
+problematic_internet_use,S058,ST058,T4,1,0.42,GAIDS,Negative consequences (4 items),411
+problematic_internet_use,S063,ST063,T1,1,0.51,ADHOC_R2518_1,Davranışsal Kontrolsüzlük / Behavioural Dyscontrol (10 items),307
+problematic_internet_use,S063,ST063,T2,1,0.5500000000000002,ADHOC_R2518_1,Bilişsel Zayıflama / Cognitive Impairment (5 items),307
+problematic_internet_use,S063,ST063,T4,2,0.5032954367894464,ADHOC_R2518_1,Duygusal Bağlanma / Emotional Attachment (6 items); total,307
+problematic_internet_use,S088,ST088,T1,1,0.47,PCUS,total,600
+problematic_internet_use,S088,ST088,T4,1,0.39,AICD,total,600
+problematic_social_media_use,S063,ST063,T1,1,0.42,ADHOC_R2518_1,Davranışsal Kontrolsüzlük / Behavioural Dyscontrol (10 items),307
+problematic_social_media_use,S063,ST063,T2,1,0.57,ADHOC_R2518_1,Bilişsel Zayıflama / Cognitive Impairment (5 items),307
+problematic_social_media_use,S063,ST063,T4,2,0.43728149435145613,ADHOC_R2518_1,Duygusal Bağlanma / Emotional Attachment (6 items); total,307
+problematic_social_media_use,S088,ST088,T1,1,0.33,PCUS,total,600
+problematic_social_media_use,S088,ST088,T4,1,0.30000000000000004,AICD,total,600
+procrastination,S127,ST123,T1,3,0.090044456954509,GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),266
+procrastination,S127,ST123,T4,1,0.22,GAIDS,Negative consequences (4 items),266
+self_efficacy,S087,ST087,T2,3,0.08334058904691849,ADHOC_R2954_2,Academic Self-Efficacy Anxiety; Lack of Academic Confidence without AI; total,544
+self_efficacy,S087,ST087,T4,1,-0.34,DAI,total,544
+self_efficacy,S114,ST111,T1,5,-0.17878496356042192,AIDEP22,Loss of control (6 items),400
+self_efficacy,S114,ST111,T2,10,-0.1840819831629378,AIDEP22,Cognitive dependence (5 items); Functional dependence (6 items),400
+self_efficacy,S114,ST111,T4,10,-0.2534189317023528,AIDEP22,Emotional dependence (5 items); total,400
+self_efficacy,S127,ST123,T1,4,-0.01751334023840314,GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),266
+self_efficacy,S127,ST123,T4,1,-0.09,GAIDS,Negative consequences (4 items),266
+self_efficacy,S130,ST126,T1,9,-0.060345718053946965,GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),1104
+self_efficacy,S130,ST126,T4,3,-0.036667457747134743,GAIDS,Negative consequences (4 items),1104
+self_efficacy,S168,ST164,T1,1,0.02,ADHOC_R2759_1,"Single item: addiction (""I am addicted to generative AI chatbot when it comes to studies"")",560
+self_efficacy,S168,ST164,T2,1,-0.023,ADHOC_R2759_1,"Single item: dependency (""I rely on generative AI chatbot for my studies"")",560
+self_esteem,S127,ST123,T1,4,-0.07015126707196581,GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),266
+self_esteem,S127,ST123,T4,1,-0.15000000000000002,GAIDS,Negative consequences (4 items),266
+self_esteem,S143,ST139,T3,1,0,ADHOC_R0993_1,Emotional dependence (5 items),381
+self_esteem,S143,ST139,T4,1,-0.04000000000000001,ADHOC_R0993_1,Social anxiety (4 items),381
+self_esteem,S171,ST167,T2,1,-0.2,ADHOC_R3175_1,Overreliant (items 5-11),171
+self_esteem,S171,ST167,T4,1,-0.16,ADHOC_R3175_1,Irresponsible (items 12-17; item 13 reversed),171
+sleep_quality,S016,ST016,T1,4,-0.18283090119098006,ADHOC_R0579_1,Functional Impairment; Mood Modification; Salience; total,868
+sleep_quality,S016,ST016,T4,1,-0.138,ADHOC_R0579_1,Excessive Dependency,868
+social_anxiety,S017,ST017,T2,1,0.0019999999999999996,ADHOC_R0691_1,Practical/Applied Dependency (PAD; Q6–Q10),521
+social_anxiety,S017,ST017,T4,3,-0.021669978980703605,ADHOC_R0691_1,"Cognitive/Affective Reliance (CAR; Q1, Q11, Q13–Q15); Direct Interaction Reliance (DIR; Q2, Q3, Q4, Q5, Q12); total",521
+social_support,S164,ST160,T1,4,0.05505203636217723,AIDEP22,Loss of control (6 items),294
+social_support,S164,ST160,T2,8,0.03881116576809621,AIDEP22,Cognitive dependence (5 items); Functional dependence (6 items),294
+social_support,S164,ST160,T4,8,0.052583881264556084,AIDEP22,Emotional dependence (5 items); total,294
+stress,S015,ST015,T2,1,0.43199999999999994,CAID,Instrumental Dependence (ID),236
+stress,S015,ST015,T3,1,0.269,CAID,Emotional Dependence (ED),236
+wellbeing,S017,ST017,T2,1,0.249,ADHOC_R0691_1,Practical/Applied Dependency (PAD; Q6–Q10),521
+wellbeing,S017,ST017,T4,3,0.2664546209893387,ADHOC_R0691_1,"Cognitive/Affective Reliance (CAR; Q1, Q11, Q13–Q15); Direct Interaction Reliance (DIR; Q2, Q3, Q4, Q5, Q12); total",521
+wellbeing,S127,ST123,T1,6,0.1667990005512913,GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'); total; Withdrawal (4 items),266
+wellbeing,S127,ST123,T4,2,0.06559452543697207,GAIDS,Negative consequences (4 items),266
+wellbeing,S219,ST213,T1,1,-0.21,ADHOC_R7998_1,total,600
+wellbeing,S219,ST213,T3,1,-0.18999999999999997,ADHOC_R7998_2,total,600

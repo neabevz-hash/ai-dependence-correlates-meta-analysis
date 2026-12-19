@@ -1,0 +1,1 @@
+New records of the update search (R7001...), as records_unique.jsonl so that fulltext/fetch_oa.py and ft_screen.py can use them with --run 2026-12-14-update-new (the IDs of search/runs/2026-12-14-update/records_unique.jsonl restart at R0001 and must not be used for full texts).

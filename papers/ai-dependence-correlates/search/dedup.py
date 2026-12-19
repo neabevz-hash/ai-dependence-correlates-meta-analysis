@@ -39,6 +39,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SOURCE_ORDER = ["pubmed", "europepmc", "openalex", "openalex_non_en", "s2", "crossref", "citations", "scielo", "bvs",
+                "pubmed_att", "europepmc_att", "openalex_att", "s2_att", "scopus", "eric",   # update search, D10
                 "datacite", "openaire", "core", "scholar", "hand"]
 POINTER_SOURCES = {"datacite", "openaire", "core", "scholar", "hand"}
 NON_STUDY = re.compile(

@@ -48,7 +48,15 @@ SAMPLES = {
 }
 
 # Facts the extractor cannot see in the text.
+AIAS_NOTE = ("AI Attachment Scale (Kasturiratna & Hartanto): extract the total score and the Emotional Closeness and Social "
+             "Substitution subscales; do not extract the Normative Regard subscale (an attitude, not reliance; R1's decision "
+             "of 2026-12-16). Prefer observed zero-order correlations (supplements) to latent ones (deviations.md D4).")
 JOB_NOTES: dict[str, str] = {
+    "R7269": AIAS_NOTE,
+    "R7625": AIAS_NOTE,
+    "R7802": AIAS_NOTE,
+    "R7855": AIAS_NOTE,
+    "R8240": AIAS_NOTE,
     "R3484": "This is the PsyArXiv preprint (v2) of Goh, Hartanto & Majeed (2025), Computers in Human Behavior Reports 20, "
              "100845 (record R3485, not retrieved: publisher page blocked). Treat the preprint as the report of the study.",
 }
@@ -101,6 +109,24 @@ def main():
     for i, members in enumerate(order, 1):
         for k in members:
             study_of[k] = f"ST{i:03d}"
+    # Psychiatry Research revision (D10, D12): studies of the first round keep their IDs (study_map_2026-10-18.csv);
+    # studies made only of new reports are numbered after them, in report order.
+    frozen = {r["rec_id"]: r["study_id"] for r in csv.DictReader((HERE / "study_map_2026-10-18.csv").open(encoding="utf-8"))}
+    if frozen:
+        nxt = max(int(s[2:]) for s in frozen.values()) + 1
+        renum = {}
+        for members in sorted(order, key=lambda m: first_main(m)):
+            olds = {frozen[k] for k in members if k in frozen}
+            if len(olds) > 1:
+                raise SystemExit(f"a revision link joins two first-round studies: {members}")
+            if olds:
+                sid = olds.pop()
+            else:
+                sid = f"ST{nxt:03d}"
+                nxt += 1
+            for k in members:
+                renum[k] = sid
+        study_of = renum
 
     possible_of: dict[str, list[str]] = {}
     for members, why in POSSIBLE:
@@ -145,7 +171,7 @@ def main():
         w.writeheader()
         w.writerows(rows)
     (HERE / "jobs.json").write_text(json.dumps(jobs, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-    n_studies = len(order)
+    n_studies = len(set(study_of.values()))
     print(f"{len(eligible)} reports -> {n_studies} studies, {len(jobs)} extraction jobs "
           f"({sum(1 for j in jobs if j['attached'])} with attached reports, "
           f"{sum(1 for j in jobs if j['listed_only'])} with reports listed only)")

@@ -3,8 +3,8 @@ DAI,total,T4,T4,agree
 AICD,total,T4,T4,agree
 BERGEN_ADAPTED,total,T1,T1,agree
 GAIDS,total,T1,T1,agree
-GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'),T2,T2,agree
-GAIDS,Negative consequences (4 items),T1,T1,agree
+GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'),T1,T2,R1+R2+R3 consensus (Т-25)
+GAIDS,Negative consequences (4 items),T4,T1,R1+R2+R3 consensus (Т-26)
 GAIDS,Withdrawal (4 items),T1,T1,agree
 PCUS,total,T1,T1,agree
 PCUS,Salience,T1,T1,agree
@@ -12,28 +12,26 @@ PCUS,Conflict,T1,T1,agree
 PCUS,Withdrawal,T1,T1,agree
 PCUS,Problematic consequences,T1,T1,agree
 PUCAI,total,T1,T1,agree
-ACOSTA5,total,T4,T4,agree
+ACOSTA5,total,T2,T4,R1+R2+R3 consensus (Т-1)
 IAT_ADAPTED,total,T4,T4,agree
 IAT_ADAPTED,"Y_FunctionalDep: Cognitive Integration and Habit (ADS-R, 9 items)",T2,T2,agree
-IAT_ADAPTED,"Y_AutonomyLoss: Autonomy Erosion and Life Proxy (ADS-R, 6 items)",T2,T2,agree
+IAT_ADAPTED,"Y_AutonomyLoss: Autonomy Erosion and Life Proxy (ADS-R, 6 items)",T4,T2,R1+R2+R3 consensus (Т-27)
 ZHANG5,total,T4,T4,agree
 AIDEP22,total,T4,T4,agree
-AIDEP22,Emotional dependence (5 items),T1,T1,agree
+AIDEP22,Emotional dependence (5 items),T4,T1,R1+R2+R3 consensus (Т-22)
 AIDEP22,Functional dependence (6 items),T2,T2,agree
 AIDEP22,Cognitive dependence (5 items),T2,T2,agree
 AIDEP22,Loss of control (6 items),T1,T1,agree
 HUANG5,total,T1,T1,agree
 SIRVENT,total,T3,T3,agree
-AIDQ,total,T2,T2,agree
-CAIDS,total,T4,T4,agree
+AIDQ,total,T4,T2,R1+R2+R3 consensus (Т-23)
+CAIDS,total,T1,T4,R1+R2+R3 consensus (Т-24)
 CAIDS,Uncontrollability (CAIDS-20),T1,T1,agree
 CAIDS,Withdrawal symptoms (CAIDS-20),T1,T1,agree
 CAIDS,Mood modification (CAIDS-20),T1,T1,agree
 CAIDS,Negative impact (CAIDS-20),T1,T1,agree
-CAIDS,Functional dependence (12-item revision),T2,T2,agree
-CAIDS,Emotional dependence (12-item revision),T3,T3,agree
 TANG3,total,T2,T2,agree
-YE_CHATGPT,total,T2,T2,agree
+YE_CHATGPT,total,T4,T2,R1+R2+R3 consensus (Т-28)
 CAID,total,T4,T4,agree
 CAID,Instrumental Dependence (ID),T2,T2,agree
 CAID,Emotional Dependence (ED),T3,T3,agree
@@ -45,15 +43,15 @@ LLMD12,total,T4,T4,agree
 LLMD12,Instrumental Dependency (ID1–ID6),T2,T2,agree
 LLMD12,Relationship Dependency (RD1–RD6),T3,T3,agree
 ADHOC_R0027_1,total,T3,T3,agree
-ADHOC_R0247_1,total,T4,T2,R1
-ADHOC_R0344_1,total,T4,T4,agree
+ADHOC_R0247_1,total,T2,T2,R1+R2+R3 consensus (Т-2)
+ADHOC_R0344_1,total,T3,T4,R1+R2+R3 consensus (Т-3)
 ADHOC_R0345_1,total,T4,T4,agree
 ADHOC_R0345_1,Dependencia Funcional (Functional Dependence),T2,T2,agree
 ADHOC_R0345_1,Dependencia Emocional (Emotional Dependence),T3,T3,agree
-ADHOC_R0345_1,Dependencia Cognitiva (Cognitive Dependence),T2,T2,agree
+ADHOC_R0345_1,Dependencia Cognitiva (Cognitive Dependence),T4,T2,R1+R2+R3 consensus (Т-4)
 ADHOC_R0416_1,total,T2,T2,agree
 ADHOC_R0417_1,total,T4,T4,agree
-ADHOC_R0490_1,total,T4,T4,agree
+ADHOC_R0490_1,total,T3,T4,R1+R2+R3 consensus (Т-5)
 ADHOC_R0579_1,total,T1,T1,agree
 ADHOC_R0579_1,Salience,T1,T1,agree
 ADHOC_R0579_1,Mood Modification,T1,T1,agree
@@ -87,7 +85,7 @@ ADHOC_R1953_1,total,T4,T4,agree
 ADHOC_R1991_1,total,T2,T2,agree
 ADHOC_R1991_1,Difficulty completing academic tasks without AI (4 items),T2,T2,agree
 ADHOC_R1991_1,Uncritical acceptance of AI output (3 items),T2,T2,agree
-ADHOC_R2320_1,total,T1,T1,agree
+ADHOC_R2320_1,total,T4,T1,R1+R2+R3 consensus (Т-8)
 ADHOC_R2325_1,total,T2,T2,agree
 ADHOC_R2518_1,total,T4,T4,agree
 ADHOC_R2518_1,Davranışsal Kontrolsüzlük / Behavioural Dyscontrol (10 items),T1,T1,agree
@@ -102,7 +100,7 @@ ADHOC_R2887_1,total,T4,T4,agree
 ADHOC_R2887_1,Loss of control (LPA core subdimension),T1,T1,agree
 ADHOC_R2887_1,Compulsive use (LPA core subdimension),T1,T1,agree
 ADHOC_R2887_1,Academic avoidance (LPA core subdimension),T4,T4,agree
-ADHOC_R2934_1,total,T2,T2,agree
+ADHOC_R2934_1,total,T4,T2,R1+R2+R3 consensus (Т-10)
 ADHOC_R2954_2,total,T2,T2,agree
 ADHOC_R2954_2,Academic Self-Efficacy Anxiety,T2,T2,agree
 ADHOC_R2954_2,Lack of Academic Confidence without AI,T2,T2,agree
@@ -119,7 +117,7 @@ ADHOC_R3627_1,total,T2,T2,agree
 ADHOC_R3627_1,Affective Dependency,T4,T4,agree
 ADHOC_R3627_1,Behavioural Dependency,T2,T2,agree
 ADHOC_R3627_1,Cognitive Dependency,T2,T2,agree
-ADHOC_R3792_1,total,T4,T4,agree
+ADHOC_R3792_1,total,T1,T4,R1+R2+R3 consensus (Т-13)
 ADHOC_R4232_1,total,T1,T1,agree
 ADHOC_R4232_2,total,T1,T1,agree
 ADHOC_R4232_2,Preoccupation,T1,T1,agree
@@ -137,7 +135,104 @@ ADHOC_R4677_1,total,T4,T4,agree
 ADHOC_R4748_1,total,T4,T4,agree
 ADHOC_R4825_1,total,T4,T4,agree
 ADHOC_R4868_1,total,T4,T4,agree
-ADHOC_R4882_1,total,T1,T1,agree
-ADHOC_R4962_1,total,T1,T1,agree
+ADHOC_R4882_1,total,T4,T1,R1+R2+R3 consensus (Т-14)
+ADHOC_R4962_1,total,T4,T1,R1+R2+R3 consensus (Т-15)
 ADHOC_R1053_1,total,T1,T1,agree
 ADHOC_R3484_2,total,T1,T1,agree
+AIAS,total,T3,T4,R1
+AIAS,Emotional Closeness (EC),T3,T3,agree
+AIAS,Social Substitution (SS),T3,T3,agree
+AIAS,Normative Regard (NR; called 'Moral appreciation' in one report),T4,T4,agree
+ADHOC_R0087_1,total,T2,T2,agree
+ADHOC_R0455_1,total,T2,T2,agree
+ADHOC_R0455_1,Instrumental dependence (7 items),T2,T2,agree
+ADHOC_R0455_1,Psychological dependence (6 items),T2,T2,agree
+ADHOC_R0455_1,Cognitive dependence (7 items),T2,T2,agree
+ADHOC_R0692_1,total,T4,T4,agree
+ADHOC_R0692_1,Dependency in task performance (13 items),T2,T2,agree
+ADHOC_R0692_1,Perceived concerns and ethical issues (10 items),T4,T4,agree
+ADHOC_R0692_1,Perceived social influence (3 items),T4,T4,agree
+ADHOC_R0692_1,Perceived privacy and security (3 items),T4,T4,agree
+ADHOC_R0727_1,total,T3,T3,R1+R2+R3 consensus (Т-6)
+ADHOC_R0727_2,total,T3,T4,R1+R2+R3 consensus (Т-7)
+ADHOC_R0929_1,total,T2,T2,agree
+ADHOC_R0993_1,total,T4,T4,agree
+ADHOC_R0993_1,Emotional dependence (5 items),T3,T3,agree
+ADHOC_R0993_1,Social anxiety (4 items),T4,T4,agree
+ADHOC_R1012_1,total,T4,T4,agree
+ADHOC_R1414_1,total,T1,T1,agree
+ADHOC_R1414_1,Functional impairment,T1,T1,agree
+ADHOC_R1414_1,Compulsive use,T1,T1,agree
+ADHOC_R1414_1,Tolerance,T1,T1,agree
+ADHOC_R1414_1,Overdependence,T2,T2,agree
+ADHOC_R1414_1,Withdrawal response,T1,T1,agree
+ADHOC_R1862_1,total,T2,T2,agree
+ADHOC_R1862_1,Excessive trust in AI (ETAI),T2,T2,agree
+ADHOC_R1862_1,Knowledge-retrieval dependence on AI (KRDAI),T2,T2,agree
+ADHOC_R1862_1,Knowledge-generation dependence on AI (KGDAI),T2,T2,agree
+ADHOC_R1996_1,total,T2,T2,agree
+ADHOC_R2643_1,total,T1,T1,R1+R2+R3 consensus (Т-9)
+ADHOC_R2727_1,total,T1,T1,agree
+ADHOC_R2759_1,total,T4,T4,agree
+ADHOC_R2759_1,"Single item: addiction (""I am addicted to generative AI chatbot when it comes to studies"")",T1,T1,agree
+ADHOC_R2759_1,"Single item: dependency (""I rely on generative AI chatbot for my studies"")",T2,T2,agree
+ADHOC_R2872_1,total,T1,T1,agree
+ADHOC_R2872_1,Withdrawal,T1,T1,agree
+ADHOC_R2872_1,Tolerance,T1,T1,agree
+ADHOC_R3175_1,total,T4,T4,agree
+ADHOC_R3175_1,Constructive (items 1-4),T4,T2,R1+R2+R3 consensus (Т-11)
+ADHOC_R3175_1,Overreliant (items 5-11),T2,T2,agree
+ADHOC_R3175_1,Irresponsible (items 12-17; item 13 reversed),T4,T2,R1+R2+R3 consensus (Т-12)
+ADHOC_R3240_1,total,T2,T2,agree
+ADHOC_R3240_1,"Reading AI (RAI, 10 items)",T2,T2,agree
+ADHOC_R3240_1,"Writing AI (WAI, 11 items)",T2,T2,agree
+ADHOC_R3240_1,"Numeric AI (NAI, 12 items)",T2,T2,agree
+ADHOC_R3404_1,total,T1,T1,agree
+ADHOC_R3404_1,"Withdrawal and health problems (W&HP, 4 items)",T1,T1,agree
+ADHOC_R3404_1,"Time management and performance (TM&P, 3 items)",T1,T1,agree
+ADHOC_R3404_1,"Social comfort (SC, 3 items)",T3,T3,agree
+ADHOC_R4536_1,total,T1,T1,agree
+ADHOC_R4558_1,total,T1,T1,agree
+ADHOC_R7141_1,total,T4,T4,agree
+ADHOC_R7164_1,total,T4,T4,agree
+ADHOC_R7188_1,total,T3,T3,agree
+ADHOC_R7224_1,total,T4,T4,agree
+ADHOC_R7252_1,total,T1,T1,agree
+ADHOC_R7334_1,total,T2,T2,agree
+ADHOC_R7334_1,Academic Self-efficacy Anxiety (items 1–10),T2,T4,R1+R2+R3 consensus (Т-16)
+ADHOC_R7334_1,Lack of Academic Confidence without AI (items 11–18),T2,T2,agree
+ADHOC_R7399_1,total,T3,T4,R1+R2+R3 consensus (Т-17)
+ADHOC_R7523_1,total,T2,T2,agree
+ADHOC_R7523_1,Uncritical Reliance,T2,T2,agree
+ADHOC_R7523_1,Shallow Processing,T2,T2,agree
+ADHOC_R7523_1,Illusory Competence,T2,T2,agree
+ADHOC_R7540_1,total,T4,T4,agree
+ADHOC_R7553_1,total,T4,T4,agree
+ADHOC_R7553_2,total,T1,T1,agree
+ADHOC_R7572_1,total,T3,T4,R1+R2+R3 consensus (Т-18)
+ADHOC_R7606_1,total,T1,T1,agree
+ADHOC_R7781_1,total,T4,T4,agree
+ADHOC_R7781_1,Habitual and compulsive use,T1,T1,agree
+ADHOC_R7781_1,Cognitive offloading,T2,T2,agree
+ADHOC_R7781_1,Academic independence erosion,T2,T2,agree
+ADHOC_R7781_1,Functional salience,T2,T1,R1+R2+R3 consensus (Т-19)
+ADHOC_R7915_1,total,T3,T3,agree
+ADHOC_R7915_1,Affection,T3,T3,agree
+ADHOC_R7915_1,Connection,T3,T3,agree
+ADHOC_R7915_1,Passion,T3,T3,agree
+ADHOC_R7998_1,total,T1,T1,agree
+ADHOC_R7998_2,total,T3,T3,agree
+ADHOC_R7998_3,total,T4,T4,agree
+ADHOC_R8018_1,total,T2,T2,agree
+ADHOC_R8070_1,total,T2,T2,R1+R2+R3 consensus (Т-20)
+ADHOC_R8073_1,total,T4,T4,agree
+ADHOC_R8073_1,Cognitive and behavioral dependence (6 items),T4,T4,agree
+ADHOC_R8073_1,Functional dependence (6 items),T2,T2,agree
+ADHOC_R8073_1,Emotional dependence (5 items),T3,T3,agree
+ADHOC_R8166_1,total,T2,T2,R1+R2+R3 consensus (Т-21)
+ADHOC_R0598_1,total,T4,,R1
+ADHOC_R1165_1,total,T4,,R1
+ADHOC_R9026_1,total,T2,,R1
+CAIDS12,total,T4,,R1+R2+R3 consensus (Т-24)
+CAIDS12,Functional dependence (12-item revision),T2,,R1+R2+R3 consensus (Т-24)
+CAIDS12,Emotional dependence (12-item revision),T3,,R1+R2+R3 consensus (Т-24)

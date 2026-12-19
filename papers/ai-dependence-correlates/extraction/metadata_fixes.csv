@@ -1,0 +1,14 @@
+sample_id,field,old,new,note
+S233,first_author,Review,Shahzad,Zenodo record lists the journal as creator; first author from the report (R8303 p. 391)
+S098,first_author,"Dr. Syeda Razia Bukhari, Sana Batool, Iqra Shahab, Rabia Jalil, Amna Arshad, Syeda Qareena Zahra, Sabahat Karim, Nimra Jamil, Naser Khan",Bukhari,first author surname only
+S109,first_author,"Muhammad Qasim Arif,Nimra Munawar,Eza Rabab",Arif,first author surname only
+S089,first_author,Аникин,Anikin,romanised (Crossref gives Cyrillic only)
+S090,first_author,Чорномидз,Chornomydz,romanised as in Crossref
+S229,first_author,高,Gao,romanised as in Crossref
+S005,first_author,AYNACI,Aynacı,case as in Crossref
+S018,first_author,FAN,Fan,case
+S192,first_author,KUŞCU,Kuşcu,case as in Crossref
+S225,first_author,YIN,Yin,case
+S022,first_author,Galindo‐Domínguez,Galindo-Domínguez,hyphen U+2010 to ASCII
+S101,first_author,Galindo‐Domínguez,Galindo-Domínguez,hyphen U+2010 to ASCII
+S190,first_author,González‐Cabrera,González-Cabrera,hyphen U+2010 to ASCII

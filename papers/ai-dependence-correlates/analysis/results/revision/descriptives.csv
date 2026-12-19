@@ -1,0 +1,29 @@
+item,value
+samples,220
+participants (sum of n),160779
+n median,414
+n IQR,274-659.75
+n range,44-19484
+region: Americas,"k = 17, N = 9248"
+region: Europe,"k = 11, N = 8090"
+region: MENA_Turkiye,"k = 35, N = 15663"
+region: South Asia,"k = 25, N = 7282"
+region: Southeast Asia,"k = 24, N = 12545"
+region: mainland_China,"k = 81, N = 88810"
+region: multi,"k = 9, N = 5106"
+region: not reported,"k = 10, N = 2577"
+region: other,"k = 1, N = 400"
+region: other_East_Asia,"k = 7, N = 11058"
+country: JPN,3
+country: KOR,4
+country: MUL,9
+data collected (first year): 2022,1
+data collected (first year): 2023,4
+data collected (first year): 2024,18
+data collected (first year): 2025,60
+data collected (first year): 2026,42
+data collected (first year): not reported,95
+published: 2023,1
+published: 2024,7
+published: 2025,37
+published: 2026,175

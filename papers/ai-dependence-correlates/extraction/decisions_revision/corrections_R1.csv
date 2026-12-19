@@ -1,0 +1,107 @@
+sample_key,target,field,ai_value,r1_value,key_field
+ST124-1,E1,n,296-299,296,yes
+ST124-1,E2,n,296-299,296,yes
+ST124-1,E3,n,296-299,296,yes
+ST125-1,rob_6,rating,yes,unclear,no
+ST125-1,sample,attention_checks,yes,NR,no
+ST127-1,rob_6,rating,yes,unclear,no
+ST127-1,sample,attention_checks,yes,NR,no
+ST131-1,E5,exposure_family,DAI,ADHOC_R3484_2,yes
+ST131-1,E10,exposure_family,DAI,ADHOC_R3484_2,yes
+ST131-1,E15,exposure_family,DAI,ADHOC_R3484_2,yes
+ST131-1,E20,exposure_family,DAI,ADHOC_R3484_2,yes
+ST131-1,E25,exposure_family,DAI,ADHOC_R3484_2,yes
+ST132-1,E1,exposure_family,DAI,ADHOC_R0598_1,yes
+ST132-1,E2,exposure_family,DAI,ADHOC_R0598_1,yes
+ST132-1,rob_3,rating,unclear,no,no
+ST134-1,E1,value,0.248,-0.248,yes
+ST134-1,E1,quote,"reliance was significantly and negatively associated with both ASE (r = 0.248, p < 0.001) and SDL (r = −0.197, p < 0.001)","reliance was significantly and negatively associated with both ASE (r = –0.248, p < 0.001) and SDL (r = −0.197, p < 0.001)",no
+ST134-1,E1,note,"Printed without minus sign, but the text describes the association as negative (likely r = -0.248; minus sign probably lost). Check Supporting Table S1. Value identical to the path B for ROC→ASE in Table 1.","alpha AI NR, alpha correlate 0.919, minus sign restored from R0692.pdf p.6 Sec 5.3 & Abstract (-0.248)",no
+ST137-1,E1,exposure_family,ZHANG5,BERGEN_ADAPTED,yes
+ST141-1,E1,exposure_family,CAPINDING,ADHOC_R1165_1,yes
+ST145-1,E1,value,-9.365,-0.505,yes
+ST145-1,E1,note,UNSTANDARDISED unadjusted OLS slope per 5-point increase in self-efficacy (not a standardized beta). Conversion to r requires per-point b (-9.365/5) × SD_SE (4.55) / SD_AID (16.86) (Table 1). Spearman rho was computed (Fig. 2) but not printed. Self-efficacy alpha not reported.,"Standardized beta (-0.5055) computed from 5-pt OLS slope (-9.365) and Table 1 SDs (4.55/16.86), ad hoc SE overlap on item g2 (2.1% model attenuation)",no
+ST145-1,new,*,,"exposure_family=ADHOC_R1414_1; exposure_part=total; exposure_alpha=0.930; correlate_construct=academic_stress; correlate_instrument=Study-adapted 5-item academic stress questionnaire (companion preprint R7541); correlate_alpha=0.859; direction_note=as named; stat_type=converted_d; value=1.3716; ci_or_se=781, 765; n=1546; wave=1; location=R7541 p.12 Results; quote=AI-dependent (n=781) 18.50+-4.03 vs non-dependent (n=765) 13.10+-3.84, P<0.001; note=Linked duplicate preprint R7541 on identical N=1546 sample (60.7% female, 781 vs 765 split, ethics 2026SQ532)",yes
+ST146-1,E4,*,effect,deleted,yes
+ST146-1,E5,*,effect,deleted,yes
+ST146-1,E6,*,effect,deleted,yes
+ST154-1,rob_6,rating,yes,unclear,no
+ST154-1,sample,attention_checks,yes,NR,no
+ST155-1,rob_6,rating,yes,unclear,no
+ST155-1,sample,attention_checks,yes,NR,no
+ST157-1,E2,*,effect,deleted,yes
+ST157-1,E4,*,effect,deleted,yes
+ST158-1,sample,sampling,census,NR,yes
+ST159-1,E1,exposure_family,LLMD12,ADHOC_R1478_1,yes
+ST159-1,sample,pub_status,preprint,journal,no
+ST161-1,E1,value,.33,0.574,yes
+ST161-1,E2,value,.19,0.436,yes
+ST163-1,rob_6,rating,yes,unclear,no
+ST163-1,sample,attention_checks,yes,NR,no
+ST167-1,E2,*,effect,deleted,yes
+ST167-1,E5,*,effect,deleted,yes
+ST167-1,E8,*,effect,deleted,yes
+ST167-1,E11,*,effect,deleted,yes
+ST167-1,rob_4,rating,yes,no,no
+ST168-1,rob_4,rating,yes,unclear,no
+ST169-1,sample,n_analysed,"192 (1,344 daily data points)",192,yes
+ST169-1,E1,stat_type,pearson,latent,yes
+ST169-1,E2,*,effect,deleted,yes
+ST170-1,rob_6,rating,yes,unclear,no
+ST170-1,sample,attention_checks,yes,NR,no
+ST173-1,rob_1,rating,yes,unclear,no
+ST174-1,E2,*,effect,deleted,yes
+ST178-1,E5,*,effect,deleted,yes
+ST178-1,E6,*,effect,deleted,yes
+ST179-1,rob_6,rating,yes,unclear,no
+ST179-1,sample,attention_checks,yes,NR,no
+ST180-1,E6,*,effect,deleted,yes
+ST182-1,new,*,,"exposure_family=ADHOC_R7224_1; exposure_part=total; exposure_alpha=0.89; correlate_construct=self_control; correlate_instrument=Self-regulated learning (3 items adapted from OSLQ, Barnard et al., 2009, GenAI-reworded); correlate_alpha=0.82; direction_note=as named; stat_type=pearson; value=-0.08; ci_or_se=NA; n=1045; wave=1; location=Table 4 (row 9, col 4); quote=9. Self-regulated learning / 5.48 / 1.03 / 0.06 / -0.09 / 0.14 / -0.08; note=Mapped to self_control consistent with S044 MSLQ Metacognitive Self-Regulation, ST177-1 OSLQ, ST223-1 SRL, ST226-1 SRL-O (GenAI-reworded, sensitivity check recommended). Teacher support for AI use kept excluded as normative-climate/facilitating conditions",yes
+ST184-1,new,*,,"exposure_family=ADHOC_R7252_1; exposure_part=total; exposure_alpha=.94 (omega=.96); correlate_construct=depression; correlate_instrument=CES-D 8; correlate_alpha=.85 (omega=.88); direction_note=as named; stat_type=pearson; value=0.08; ci_or_se=NA; n=3134; wave=1; location=Page 6, Figure 1; quote=Figure 1 corrplot cell (Problematic_AI_Use x Depression) = 0.08; note=Value read directly from printed number in PDF Figure 1 (printed p. 6 / PDF p. 7)",yes
+ST184-1,new,*,,"exposure_family=ADHOC_R7252_1; exposure_part=total; exposure_alpha=.94 (omega=.96); correlate_construct=social_anxiety; correlate_instrument=SIAS-6; correlate_alpha=.88 (omega=.90); direction_note=as named; stat_type=pearson; value=0.22; ci_or_se=NA; n=3134; wave=1; location=Page 6, Figure 1; quote=Figure 1 corrplot cell (Social_Anxiety x Problematic_AI_Use) = 0.22; note=Value read directly from printed number in PDF Figure 1 (printed p. 6 / PDF p. 7)",yes
+ST185-1,E3,*,effect,deleted,yes
+ST185-1,E6,*,effect,deleted,yes
+ST186-1,sample,n_analysed,"NR for the correlation (no n given); AIlessphobia scale completed by n = 796 (Table II) of 824 who passed the AI-for-homework screening; total sample 1,905",796,yes
+ST186-1,new,*,,"exposure_family=ADHOC_R7334_1; exposure_part=total; exposure_alpha=.95; correlate_construct=problematic_smartphone_use; correlate_instrument=Nomophobia Questionnaire Short-Form (NMPQ-SF, 10 items); correlate_alpha=.90; direction_note=as named; stat_type=spearman; value=.41; ci_or_se=NA; n=796; wave=1; location=Page 4, Results III.C; quote=the correlation between total scores on the NMPQ-SF and the total score on the AIlessphobia adapted scale was .41 (p < .001); note=Nomophobia mapped to problematic_smartphone_use per S038 precedent (Methods II.D specifies Spearman despite text printing r, pairwise n=796 per Table II)",yes
+ST186-1,new,*,,"exposure_family=ADHOC_R7334_1; exposure_part=Academic Self-efficacy Anxiety (items 1–10); exposure_alpha=.93; correlate_construct=problematic_smartphone_use; correlate_instrument=Nomophobia Questionnaire Short-Form (NMPQ-SF, 10 items); correlate_alpha=.90; direction_note=as named; stat_type=spearman; value=.39; ci_or_se=NA; n=796; wave=1; location=Page 4, Results III.C; quote=Factors 1 and 2 also correlated positively and significantly with the NMPQ-SF (r = .39, p < .001, and r = .37, p < .001, respectively); note=Nomophobia mapped to problematic_smartphone_use per S038 precedent (Spearman per Methods II.D, n=796 per Table II)",yes
+ST186-1,new,*,,"exposure_family=ADHOC_R7334_1; exposure_part=Lack of Academic Confidence without AI (items 11–18); exposure_alpha=.89; correlate_construct=problematic_smartphone_use; correlate_instrument=Nomophobia Questionnaire Short-Form (NMPQ-SF, 10 items); correlate_alpha=.90; direction_note=as named; stat_type=spearman; value=.37; ci_or_se=NA; n=796; wave=1; location=Page 4, Results III.C; quote=Factors 1 and 2 also correlated positively and significantly with the NMPQ-SF (r = .39, p < .001, and r = .37, p < .001, respectively); note=Nomophobia mapped to problematic_smartphone_use per S038 precedent (Spearman per Methods II.D, n=796 per Table II)",yes
+ST188-1,E2,*,effect,deleted,yes
+ST195-1,new,*,,"exposure_family=ADHOC_R7572_1; exposure_part=total; exposure_alpha=0.86; correlate_construct=anxiety; correlate_instrument=Beck Anxiety Inventory (BAI), Chinese version; correlate_alpha=0.93; direction_note=as named; stat_type=pearson; value=0.27; ci_or_se=NA; n=7029; wave=1; location=Page 5, Fig. 1A; quote=Fig. 1A cell (Emotional attachment x Anxiety symptoms BAI) = 0.27***; note=Value read directly from printed number in PDF Fig. 1A heatmap (row 7, col 5)",yes
+ST195-1,new,*,,"exposure_family=ADHOC_R7572_1; exposure_part=total; exposure_alpha=0.86; correlate_construct=sleep_quality; correlate_instrument=Pittsburgh Sleep Quality Index (PSQI), Chinese version; correlate_alpha=0.83; direction_note=reversed (higher PSQI = poorer sleep quality); stat_type=pearson; value=0.22; ci_or_se=NA; n=7029; wave=1; location=Page 5, Fig. 1A; quote=Fig. 1A cell (Emotional attachment x Sleep quality PSQI) = 0.22***; note=Value read directly from printed number in PDF Fig. 1A heatmap (row 9, col 5). Table 1 notes higher PSQI = poorer sleep quality",yes
+ST195-1,new,*,,"exposure_family=ADHOC_R7572_1; exposure_part=total; exposure_alpha=0.86; correlate_construct=problematic_smartphone_use; correlate_instrument=Mobile Phone Addiction Index (MPAI), Chinese 17-item; correlate_alpha=0.90; direction_note=as named; stat_type=pearson; value=0.38; ci_or_se=NA; n=7029; wave=1; location=Page 5, Fig. 1A; quote=Fig. 1A cell (Emotional attachment x Smartphone addiction MPAI) = 0.38***; note=Value read directly from printed number in PDF Fig. 1A heatmap (row 12, col 5)",yes
+ST195-1,new,*,,"exposure_family=ADHOC_R7572_1; exposure_part=total; exposure_alpha=0.86; correlate_construct=extraversion; correlate_instrument=Big Five Inventory-Short (BFI-S) Extraversion (3 items); correlate_alpha=NR (0.74-0.82 range); direction_note=as named; stat_type=pearson; value=-0.08; ci_or_se=NA; n=7029; wave=1; location=Page 5, Fig. 1A; quote=Fig. 1A cell (Emotional attachment x Extraversion) = -0.08***; note=Value read directly from printed number in PDF Fig. 1A heatmap (row 13, col 5)",yes
+ST195-1,new,*,,"exposure_family=ADHOC_R7572_1; exposure_part=total; exposure_alpha=0.86; correlate_construct=agreeableness; correlate_instrument=Big Five Inventory-Short (BFI-S) Agreeableness (3 items); correlate_alpha=NR (0.74-0.82 range); direction_note=as named; stat_type=pearson; value=-0.05; ci_or_se=NA; n=7029; wave=1; location=Page 5, Fig. 1A; quote=Fig. 1A cell (Emotional attachment x Agreeableness) = -0.05***; note=Value read directly from printed number in PDF Fig. 1A heatmap (row 14, col 5)",yes
+ST195-1,new,*,,"exposure_family=ADHOC_R7572_1; exposure_part=total; exposure_alpha=0.86; correlate_construct=conscientiousness; correlate_instrument=Big Five Inventory-Short (BFI-S) Conscientiousness (3 items); correlate_alpha=NR (0.74-0.82 range); direction_note=as named; stat_type=pearson; value=-0.16; ci_or_se=NA; n=7029; wave=1; location=Page 5, Fig. 1A; quote=Fig. 1A cell (Emotional attachment x Conscientiousness) = -0.16***; note=Value read directly from printed number in PDF Fig. 1A heatmap (row 15, col 5)",yes
+ST195-1,new,*,,"exposure_family=ADHOC_R7572_1; exposure_part=total; exposure_alpha=0.86; correlate_construct=neuroticism; correlate_instrument=Big Five Inventory-Short (BFI-S) Neuroticism (3 items); correlate_alpha=NR (0.74-0.82 range); direction_note=as named; stat_type=pearson; value=0.33; ci_or_se=NA; n=7029; wave=1; location=Page 5, Fig. 1A; quote=Fig. 1A cell (Emotional attachment x Neuroticism) = 0.33***; note=Value read directly from printed number in PDF Fig. 1A heatmap (row 16, col 5)",yes
+ST195-1,new,*,,"exposure_family=ADHOC_R7572_1; exposure_part=total; exposure_alpha=0.86; correlate_construct=openness; correlate_instrument=Big Five Inventory-Short (BFI-S) Openness (3 items); correlate_alpha=NR (0.74-0.82 range); direction_note=as named; stat_type=pearson; value=0.04; ci_or_se=NA; n=7029; wave=1; location=Page 5, Fig. 1A; quote=Fig. 1A cell (Emotional attachment x Openness) = 0.04**; note=Value read directly from printed number in PDF Fig. 1A heatmap (row 17, col 5)",yes
+ST197-1,rob_2,rating,yes,unclear,no
+ST203-1,rob_6,rating,yes,unclear,no
+ST203-1,sample,attention_checks,yes,NR,no
+ST204-1,rob_4,rating,yes,unclear,no
+ST207-1,E1,wave,3,1,no
+ST207-1,new,*,,"exposure_family=PCUS; exposure_part=total; exposure_alpha=.87; correlate_construct=escapism_motive; correlate_instrument=Motivation for AI Use scale (Huang et al., 2024), escape motivation subscale (T1); correlate_alpha=.94; direction_note=as named; stat_type=pearson; value=.43; ci_or_se=NR; n=114; wave=lagged: T1-T2; location=Page 12, Table 3; quote=2. Escape motivation (T1) 1.70 0.93 .94 .43; note=Escape motivation measured at T1 and PCUS measured at T2 (no T1 PCUS exists)",yes
+ST208-1,E1,correlate_alpha,.81 (sample unclear),NR,no
+ST208-1,E2,correlate_alpha,.87 (sample unclear),NR,no
+ST209-1,rob_6,rating,yes,unclear,no
+ST209-1,sample,attention_checks,yes,NR,no
+ST212-1,new,*,,"exposure_family=DAI; exposure_part=total; exposure_alpha=NR; correlate_construct=self_efficacy; correlate_instrument=Academic Self-Efficacy Scale (researcher-adapted), Capability to meet institutional demands; correlate_alpha=NR; direction_note=as named; stat_type=spearman; value=-0.12; ci_or_se=NR; n=322; wave=1; location=Page 15, Table 23 (image-only table); quote=Overall AI dependency x Capability to meet institutional demands rho = -.12 (p = .033); note=Recovered from image-only Table 23 on PDF p.15, self-efficacy subscale mapped per S114 precedent",yes
+ST212-1,new,*,,"exposure_family=DAI; exposure_part=total; exposure_alpha=NR; correlate_construct=self_efficacy; correlate_instrument=Academic Self-Efficacy Scale (researcher-adapted), Academic performance expectations; correlate_alpha=NR; direction_note=as named; stat_type=spearman; value=-0.18; ci_or_se=NR; n=322; wave=1; location=Page 15, Table 23 (image-only table); quote=Overall AI dependency x Academic performance expectations rho = -.18 (p = .002); note=Recovered from image-only Table 23 on PDF p.15, self-efficacy subscale mapped per S114 precedent",yes
+ST212-1,new,*,,"exposure_family=DAI; exposure_part=total; exposure_alpha=NR; correlate_construct=self_efficacy; correlate_instrument=Academic Self-Efficacy Scale (researcher-adapted), Self-regulated learning and effort regulation; correlate_alpha=NR; direction_note=as named; stat_type=spearman; value=-0.16; ci_or_se=NR; n=322; wave=1; location=Page 15, Table 23 (image-only table); quote=Overall AI dependency x Self-regulated learning and effort regulation rho = -.16 (p = .003); note=Recovered from image-only Table 23 on PDF p.15, part of Academic Self-Efficacy Scale mapped per S114 precedent",yes
+ST214-1,E1,exposure_family,DAI,HUANG5,yes
+ST214-1,E2,exposure_family,DAI,HUANG5,yes
+ST214-1,E3,exposure_family,DAI,HUANG5,yes
+ST214-1,E4,exposure_family,DAI,HUANG5,yes
+ST219-1,new,*,,"exposure_family=ADHOC_R8073_1; exposure_part=total; exposure_alpha=0.904; correlate_construct=social_support; correlate_instrument=Mentor Support Scale (Overall et al., Chinese adaptation by Zhu Lili, 15 items); correlate_alpha=0.970; direction_note=as named; stat_type=pearson; value=0.185; ci_or_se=NA; n=283; wave=1; location=Page 15, Table 4; quote=Gen AI dependence / Mentor support .185**; note=Mapped to social_support consistent with S022/S030 Teacher Support precedents and ST138-1/ST180-1 (includes n=27 non-users in Table 4)",yes
+ST223-1,E4,*,effect,deleted,yes
+ST224-1,E1,value,2,.32,yes
+ST224-1,E1,quote,AI Dependency | 05 | 2** | 23* | .14 | .18 | 18 | -,AI Dependency / -.05 / .32** / -.23* / -.14 / -.18 / -.18 / -,no
+ST224-1,E2,*,effect,deleted,yes
+ST224-1,E3,value,23,-.23,yes
+ST224-1,E3,quote,AI Dependency | 05 | 2** | 23* | .14 | .18 | 18 | -,AI Dependency / -.05 / .32** / -.23* / -.14 / -.18 / -.18 / -,no
+ST224-1,E4,value,.14,-.14,yes
+ST224-1,E4,quote,AI Dependency | 05 | 2** | 23* | .14 | .18 | 18 | -,AI Dependency / -.05 / .32** / -.23* / -.14 / -.18 / -.18 / -,no
+ST224-1,E5,value,.18,-.18,yes
+ST224-1,E5,quote,AI Dependency | 05 | 2** | 23* | .14 | .18 | 18 | -,AI Dependency / -.05 / .32** / -.23* / -.14 / -.18 / -.18 / -,no
+ST224-1,E6,value,18,-.18,yes
+ST224-1,E6,quote,AI Dependency | 05 | 2** | 23* | .14 | .18 | 18 | -,AI Dependency / -.05 / .32** / -.23* / -.14 / -.18 / -.18 / -,no
+ST226-1,new,*,,"exposure_family=DAI; exposure_part=total; exposure_alpha=.905; correlate_construct=self_control; correlate_instrument=Self-Regulation for Learning Online questionnaire (SRL-O, Planning/time management + Metacognition, 10 items); correlate_alpha=.931; direction_note=as named; stat_type=latent; value=-.380; ci_or_se=NR; n=380; wave=1; location=Table 7, p. 18; quote=1. Generative AI over-reliance .852 / 2. Academic self-efficacy -.367 .818 / 3. Self-regulated learning -.380 .463 .786; note=Mapped to self_control consistent with S044, ST177-1, ST182-1, ST223-1. Integrity flag: mismatching Zenodo DOIs p.1 vs p.2, 2026 citations in 2025 issue, and leftover Appendix A template note p.29 (Table 5-10 math internally consistent)",yes

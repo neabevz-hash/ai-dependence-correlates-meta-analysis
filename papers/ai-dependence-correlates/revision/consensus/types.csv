@@ -1,0 +1,29 @@
+item,family,part,r1,consensus
+Т-1,ACOSTA5,total,T4,T2
+Т-2,ADHOC_R0247_1,total,T4,T2
+Т-3,ADHOC_R0344_1,total,T4,T3
+Т-4,ADHOC_R0345_1,Dependencia Cognitiva (Cognitive Dependence),T2,T4
+Т-5,ADHOC_R0490_1,total,T4,T3
+Т-6,ADHOC_R0727_1,total,T4,T3
+Т-7,ADHOC_R0727_2,total,T4,T3
+Т-8,ADHOC_R2320_1,total,T1,T4
+Т-9,ADHOC_R2643_1,total,T4,T1
+Т-10,ADHOC_R2934_1,total,T2,T4
+Т-11,ADHOC_R3175_1,Constructive (items 1-4),T2,T4
+Т-12,ADHOC_R3175_1,Irresponsible (items 12-17; item 13 reversed),T2,T4
+Т-13,ADHOC_R3792_1,total,T4,T1
+Т-14,ADHOC_R4882_1,total,T1,T4
+Т-15,ADHOC_R4962_1,total,T1,T4
+Т-16,ADHOC_R7334_1,Academic Self-efficacy Anxiety (items 1–10),T4,T2
+Т-17,ADHOC_R7399_1,total,T4,T3
+Т-18,ADHOC_R7572_1,total,T4,T3
+Т-19,ADHOC_R7781_1,Functional salience,T1,T2
+Т-20,ADHOC_R8070_1,total,T4,T2
+Т-21,ADHOC_R8166_1,total,T4,T2
+Т-22,AIDEP22,Emotional dependence (5 items),T1,T4
+Т-23,AIDQ,total,T2,T4
+Т-24,CAIDS,total,T4,T1
+Т-25,GAIDS,Cognitive preoccupation (3 items; one report calls it 'cognitive distress'),T2,T1
+Т-26,GAIDS,Negative consequences (4 items),T1,T4
+Т-27,IAT_ADAPTED,"Y_AutonomyLoss: Autonomy Erosion and Life Proxy (ADS-R, 6 items)",T2,T4
+Т-28,YE_CHATGPT,total,T2,T4

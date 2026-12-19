@@ -107,6 +107,14 @@ def families_text(reports: list[str]) -> str:
     parts = defaultdict(list)
     for r in csv.DictReader((HERE / "instruments.csv").open(encoding="utf-8")):
         parts[r["family"]].append(r["part"])
+    # revision (2026-12-16): families R1 has not typed yet take their part names from the type drafts (names only;
+    # the types enter later, in finalize.py, from R1's decisions)
+    for f in sorted((HERE / "llm").glob("types_*.jsonl")):
+        for line in f.open(encoding="utf-8"):
+            if line.strip():
+                d = json.loads(line)
+                if d["conv_id"] not in parts:
+                    parts[d["conv_id"]] = ["total", *[s["name"] for s in d["codes"]["subscales"]]]
     used = defaultdict(list)
     for m in csv.DictReader((HERE / "instrument_mentions.csv").open(encoding="utf-8")):
         if m["rec_id"] in reports:
@@ -135,6 +143,7 @@ def main():
     ap.add_argument("--run", required=True)
     ap.add_argument("--name", required=True)
     ap.add_argument("--only", nargs="*", help="job ids (main rec_ids) to process")
+    ap.add_argument("--timeout", type=int, default=2400)
     ap.add_argument("--limit", type=int)
     ap.add_argument("--concurrency", type=int, default=3)
     a = ap.parse_args()
@@ -176,7 +185,7 @@ def main():
         items.append({"conv_id": j["job_id"], "prompt": preamble + "\n" + body})
 
     # A job with many subscales and correlates can need a long answer (misophonia: 28.6k output tokens for two samples).
-    judge = Judge(system_prompt=system, schema=schema, model="claude-opus-5-5", effort="high", timeout=2400,
+    judge = Judge(system_prompt=system, schema=schema, model="claude-opus-5-5", effort="high", timeout=a.timeout,
                   extra_env={"CLAUDE_CODE_MAX_OUTPUT_TOKENS": "64000"})
     out = HERE / "draft" / f"{a.name}.jsonl"
     asyncio.run(judge_all(items, lambda it: it["prompt"], judge, out, concurrency=a.concurrency, seed=SEED,

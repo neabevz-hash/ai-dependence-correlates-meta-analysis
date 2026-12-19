@@ -1,0 +1,4 @@
+﻿rec_id,k,file,code,decision,reason,note,ai_code
+R0497,1,ft_R1_24.md,=-5,not_eligible,E4_no_zero_order,,-5
+R1180,2,ft_R1_24.md,=+,eligible,,"(табл. 2, N=448: с благополучием WEMWBS-7 r=-0.30** и с тревожностью по поводу ИИ AIAS Wang & Wang r=0.32**)",+
+R1346,3,ft_R1_24.md,=+,eligible,,"(табл. 2, с. 1853, N=410 взрослых пользователей на Prolific со ср. возрастом 41.27: PGAIU × прокрастинация отхода ко сну BPS r=0.16**; выборка не дублирует студенческие выборки Kırcaburun в ft_R1_19/20)",+

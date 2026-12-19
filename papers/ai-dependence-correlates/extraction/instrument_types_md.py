@@ -22,6 +22,7 @@ from collections import defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+PAPER = HERE.parent
 OUT = HERE / "decisions" / "instrument_types_R1.md"
 TYPE_RU = {"T1": "аддиктивная", "T2": "функциональная", "T3": "эмоциональная", "T4": "смешанная или неясно"}
 HEADER_RE = re.compile(r"^###\s+(\d+)\s*·\s*([A-Z0-9_]+)\s*$")
@@ -145,6 +146,26 @@ def parse(a) -> None:
                 rows.append({"family": cur, "part": s["name"], "type": subs[s["name"]], "draft": s["type"],
                              "decided_by": "agree" if subs[s["name"]] == s["type"] else "R1"})
             cur = None
+    # families typed outside the Markdown files (no AI draft): R1's decisions from verification and chat
+    manual = OUT.parent / "instrument_types_R1_manual.csv"
+    if manual.exists():
+        done = {(r["family"], r["part"]) for r in rows}
+        for r in csv.DictReader(manual.open(encoding="utf-8")):
+            if (r["family"], r["part"]) not in done:
+                rows.append({"family": r["family"], "part": r["part"], "type": r["type"], "draft": "", "decided_by": r["decided_by"]})
+    # R1-R2-R3 consensus after the discussion of disagreements (D11): revision/consensus/types*.csv
+    cons = PAPER / "revision" / "consensus"
+    if (cons / "types.csv").exists():
+        idx = {(r["family"], r["part"]): r for r in rows}
+        for r in csv.DictReader((cons / "types.csv").open(encoding="utf-8")):
+            row = idx[(r["family"], r["part"])]
+            assert row["type"] == r["r1"], (r, row)
+            row["type"], row["decided_by"] = r["consensus"], f"R1+R2+R3 consensus ({r['item']})"
+        for r in csv.DictReader((cons / "types_extra.csv").open(encoding="utf-8")):
+            if r["action"] == "move":
+                rows = [x for x in rows if not (x["family"] != r["family"] and x["part"] == r["part"])]
+            rows.append({"family": r["family"], "part": r["part"], "type": r["type"], "draft": "",
+                         "decided_by": f"R1+R2+R3 consensus ({r['item']})"})
     if a.out:
         with Path(a.out).open("w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=["family", "part", "type", "draft", "decided_by"], lineterminator="\n")

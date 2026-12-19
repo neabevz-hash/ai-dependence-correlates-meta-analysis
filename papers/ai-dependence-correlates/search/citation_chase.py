@@ -11,6 +11,12 @@ Seeds without a DOI are found by exact title in OpenAlex where possible; the log
 Template: papers/misophonia-prevalence/search/citation_chase.py; here the topic filter is the AI x dependence pattern
 (an AI term within 60 characters of a dependence term, or a companion term with a dependence term).
 Run: .venv/Scripts/python.exe -I papers/ai-dependence-correlates/search/citation_chase.py --run 2026-10-16
+
+Revision (2026-12-18, audit B9; protocol §9 asks for the citations of every included study): --revision takes as seeds
+the reports eligible after the R1-R2-R3 consensus that were not seeds in October (extraction/common.eligible_reports),
+plus the seven reviews again (new citing works since October); every record of the first search, the October chase
+and the update search counts as known. Then chase_records.py --first-id 9001 gives the hits IDs R9001...
+Run: ... citation_chase.py --run 2026-10-16 --revision --date 2026-12-18
 """
 from __future__ import annotations
 
@@ -91,15 +97,23 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True, help="the main search run (records_unique.jsonl)")
     ap.add_argument("--date", default=date.today().isoformat())
+    ap.add_argument("--revision", action="store_true", help="seeds: reports added in the revision (see docstring)")
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     recs = [json.loads(l) for l in (HERE / "runs" / a.run / "records_unique.jsonl").open(encoding="utf-8")]
+    if a.revision:
+        for extra in ("2026-10-17-citations", "2026-12-14-update-new"):
+            recs += [json.loads(l) for l in (HERE / "runs" / extra / "records_unique.jsonl").open(encoding="utf-8")]
     known_doi = {doi_key(d) for r in recs for d in (r.get("all_dois") or r.get("doi") or "").split(";") if d}
     known_w = {p for r in recs for p in (r.get("source_ids") or "").split(";") if p.startswith("W")}
     known_t = {norm_title(r["title"]) for r in recs if r.get("title")}
     byid = {r["rec_id"]: r for r in recs}
     elig = [r["rec_id"] for r in csv.DictReader((PAPER / "fulltext" / "decisions" / "ft_R1.csv").open(encoding="utf-8-sig"))
             if r["decision"] == "eligible"]
+    if a.revision:
+        sys.path.insert(0, str(PAPER / "extraction"))
+        from common import eligible_reports  # noqa: E402
+        elig = [k for k in dict.fromkeys(eligible_reports()) if k not in set(elig)]
 
     seeds, not_found = {}, []
     for k in elig:

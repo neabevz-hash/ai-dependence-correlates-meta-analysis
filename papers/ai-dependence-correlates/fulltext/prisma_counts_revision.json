@@ -1,0 +1,109 @@
+{
+  "searches": {
+    "original": "2026-10-16",
+    "update": "2026-12-14"
+  },
+  "records_identified": 26831,
+  "records_identified_original": 11379,
+  "records_identified_update": 15452,
+  "records_per_source_original": {
+    "pubmed": 346,
+    "europepmc": 281,
+    "openalex": 3925,
+    "openalex_non_en": 69,
+    "s2": 2113,
+    "crossref": 1168,
+    "citations": 400,
+    "datacite": 1632,
+    "openaire": 1001,
+    "core": 444
+  },
+  "records_per_source_update": {
+    "pubmed": 433,
+    "europepmc": 366,
+    "openalex": 4259,
+    "openalex_non_en": 105,
+    "s2": 2646,
+    "crossref": 1395,
+    "citations": 840,
+    "pubmed_att": 13,
+    "europepmc_att": 15,
+    "openalex_att": 111,
+    "s2_att": 54,
+    "scopus": 1200,
+    "eric": 84,
+    "datacite": 2103,
+    "openaire": 1417,
+    "core": 411
+  },
+  "duplicates_removed": 15082,
+  "already_screened_in_original_search": 4924,
+  "removed_by_automation": 323,
+  "records_screened_title_abstract": 6502,
+  "records_screened_original": 5056,
+  "records_screened_update": 1446,
+  "records_excluded_title_abstract": 5140,
+  "reports_sought_for_retrieval": 1362,
+  "reports_sought_detail": {
+    "original_search": 1078,
+    "update_search": 268,
+    "passed_by_a_second_coder_rule_O1": 16
+  },
+  "reports_not_retrieved": 603,
+  "reports_awaiting_decision": 0,
+  "reports_assessed_for_eligibility": 759,
+  "reports_excluded_full_text": {
+    "no_eligible_correlate": 231,
+    "E5_design": 117,
+    "E1_no_dependence_measure": 93,
+    "E4_no_zero_order": 67,
+    "other": 7,
+    "suspected_fabricated_data": 7,
+    "E3_out_of_scope": 6
+  },
+  "reports_of_included_studies": 231,
+  "reports_linked_same_sample_not_extracted": 5,
+  "studies_included": 221,
+  "samples_included": 229,
+  "samples_with_effects": 222,
+  "samples_in_meta_analysis": 220,
+  "effects": 771,
+  "other_methods_citation_searching": {
+    "new_works_not_in_main_set": 3523,
+    "without_exposure_concept_in_title_abstract": 3490,
+    "reports_sought": 33,
+    "reports_not_retrieved": 11,
+    "reports_assessed": 22,
+    "reports_excluded": {
+      "E5_design": 11,
+      "E1_no_dependence_measure": 10,
+      "no_eligible_correlate": 1
+    },
+    "reports_included": 0
+  },
+  "other_methods_citation_searching_revision": {
+    "date": "2026-12-18",
+    "reports_sought": 29,
+    "reports_not_retrieved": 14,
+    "reports_assessed": 15,
+    "reports_awaiting_decision": 0,
+    "reports_excluded": {
+      "E1_no_dependence_measure": 6,
+      "E5_design": 5,
+      "suspected_fabricated_data": 1,
+      "no_eligible_correlate": 2
+    },
+    "reports_included": 1
+  },
+  "other_methods_reviewer_suggested": {
+    "reports": [
+      "R7524"
+    ],
+    "reports_assessed": 1,
+    "reports_excluded": {
+      "E4_no_zero_order": 1
+    },
+    "reports_included": 0
+  },
+  "reports_of_included_studies_total": 232
+}

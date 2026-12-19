@@ -1,96 +1,94 @@
 correlate,moderator,k_samples,F,df_num,df_denom,p,note
-depression,population,8,NA,NA,NA,NA,k < 10
-depression,region,7,NA,NA,NA,NA,k < 10
-depression,ai_type,8,NA,NA,NA,NA,k < 10
-depression,age,6,NA,NA,NA,NA,k < 10
-depression,pct_female,8,NA,NA,NA,NA,k < 10
-depression,design,8,NA,NA,NA,NA,k < 10
-depression,peer_reviewed,8,NA,NA,NA,NA,k < 10
-depression,year,8,NA,NA,NA,NA,k < 10
-depression,rob_1,8,NA,NA,NA,NA,k < 10
-depression,rob_3,8,NA,NA,NA,NA,k < 10
-depression,rob_6,8,NA,NA,NA,NA,k < 10
-depression,latent,8,NA,NA,NA,NA,k < 10
-depression,converted,8,NA,NA,NA,NA,k < 10
-depression,lagged,8,NA,NA,NA,NA,k < 10
-anxiety,population,11,11.941260679559681,2,1.9397259515590743,0.08121345744427888,adolescents / mixed / university_students
-anxiety,region,12,0.6392293993318559,2,1.0705417159273751,0.6566334766444079,Americas / mainland_China / South_Southeast_Asia
-anxiety,ai_type,10,6.926502531396069,1,6.4305921616999795,0.03653218622648744,ai_unspecified / general_chatbot
-anxiety,age,9,NA,NA,NA,NA,k < 10
-anxiety,pct_female,12,2.713238847844522,1,2.891591700797257,0.20146320637883153,slope (z per unit) -0.0139
-anxiety,design,12,NA,NA,NA,NA,fewer than two levels with 2+ samples
-anxiety,peer_reviewed,12,NA,NA,NA,NA,fewer than two levels with 2+ samples
-anxiety,rob_1,12,0.0017398500037761808,1,5.945775672797383,0.968094053193272,no / unclear
-anxiety,rob_3,11,1.0475602532970736,1,1.452182366478962,0.44638146533476697,no / yes
-anxiety,rob_6,12,5.548881667085814,1,3.317081630388499,0.09147066662948462,unclear / yes
-anxiety,latent,12,NA,NA,NA,NA,fewer than two levels with 2+ samples
-anxiety,converted,12,NA,NA,NA,NA,fewer than two levels with 2+ samples
-anxiety,lagged,12,NA,NA,NA,NA,fewer than two levels with 2+ samples
-stress,population,5,NA,NA,NA,NA,k < 10
-stress,region,4,NA,NA,NA,NA,k < 10
-stress,ai_type,5,NA,NA,NA,NA,k < 10
-stress,age,3,NA,NA,NA,NA,k < 10
-stress,pct_female,5,NA,NA,NA,NA,k < 10
-stress,design,5,NA,NA,NA,NA,k < 10
-stress,peer_reviewed,5,NA,NA,NA,NA,k < 10
-stress,year,5,NA,NA,NA,NA,k < 10
-stress,rob_1,5,NA,NA,NA,NA,k < 10
-stress,rob_3,5,NA,NA,NA,NA,k < 10
-stress,rob_6,5,NA,NA,NA,NA,k < 10
-stress,latent,5,NA,NA,NA,NA,k < 10
-stress,converted,5,NA,NA,NA,NA,k < 10
-stress,lagged,5,NA,NA,NA,NA,k < 10
-loneliness,population,16,0.24084677281995057,2,2.4543096193353855,0.8025904987979837,general_adults / mixed / university_students
-loneliness,region,14,0.29993913368399355,3,1.5860958093466242,0.8288652644220216,Americas / Europe / mainland_China / MENA_Turkiye
-loneliness,ai_type,16,0.0022510518832361717,1,7.410973653587586,0.9634117961824464,ai_companion / general_chatbot
-loneliness,age,13,0.06708283333402307,1,2.3197702969797005,0.8168435178007725,slope (z per unit) -0.0018
-loneliness,pct_female,17,0.0313708281780317,1,7.7352185301894325,0.8639651987797465,slope (z per unit) 0.0005
-loneliness,design,18,NA,NA,NA,NA,fewer than two levels with 2+ samples
-loneliness,peer_reviewed,18,0.2137043084767094,1,4.7628554796369365,0.6642244386157334,FALSE / TRUE
-loneliness,rob_1,17,1.2407730782017417,1,1.2704676927253686,0.432958088851666,no / unclear
-loneliness,rob_3,18,1.7506610250272832,2,0.8656438676688989,0.49635819414973625,no / unclear / yes
-loneliness,rob_6,18,4.1287703213741855e-5,1,12.39695399831389,0.9949754342841232,unclear / yes
-loneliness,latent,18,6.264798687338014,1,1.100550526683651,0.2232362786426923,FALSE / TRUE
-loneliness,converted,18,NA,NA,NA,NA,fewer than two levels with 2+ samples
-loneliness,lagged,18,NA,NA,NA,NA,fewer than two levels with 2+ samples
-social_anxiety,population,7,NA,NA,NA,NA,k < 10
-social_anxiety,region,7,NA,NA,NA,NA,k < 10
-social_anxiety,ai_type,7,NA,NA,NA,NA,k < 10
-social_anxiety,age,3,NA,NA,NA,NA,k < 10
-social_anxiety,pct_female,7,NA,NA,NA,NA,k < 10
-social_anxiety,design,7,NA,NA,NA,NA,k < 10
-social_anxiety,peer_reviewed,7,NA,NA,NA,NA,k < 10
-social_anxiety,year,7,NA,NA,NA,NA,k < 10
-social_anxiety,rob_1,7,NA,NA,NA,NA,k < 10
-social_anxiety,rob_3,7,NA,NA,NA,NA,k < 10
-social_anxiety,rob_6,7,NA,NA,NA,NA,k < 10
-social_anxiety,latent,7,NA,NA,NA,NA,k < 10
-social_anxiety,converted,7,NA,NA,NA,NA,k < 10
-social_anxiety,lagged,7,NA,NA,NA,NA,k < 10
-self_esteem,population,6,NA,NA,NA,NA,k < 10
-self_esteem,region,5,NA,NA,NA,NA,k < 10
-self_esteem,ai_type,6,NA,NA,NA,NA,k < 10
-self_esteem,age,5,NA,NA,NA,NA,k < 10
-self_esteem,pct_female,6,NA,NA,NA,NA,k < 10
-self_esteem,design,6,NA,NA,NA,NA,k < 10
-self_esteem,peer_reviewed,6,NA,NA,NA,NA,k < 10
-self_esteem,year,6,NA,NA,NA,NA,k < 10
-self_esteem,rob_1,6,NA,NA,NA,NA,k < 10
-self_esteem,rob_3,6,NA,NA,NA,NA,k < 10
-self_esteem,rob_6,6,NA,NA,NA,NA,k < 10
-self_esteem,latent,6,NA,NA,NA,NA,k < 10
-self_esteem,converted,6,NA,NA,NA,NA,k < 10
-self_esteem,lagged,6,NA,NA,NA,NA,k < 10
-procrastination,population,13,NA,NA,NA,NA,fewer than two levels with 2+ samples
-procrastination,region,12,4.500963962593763,3,2.217792386543646,0.16941738233267845,Americas / Europe / mainland_China / South_Southeast_Asia
-procrastination,ai_type,11,0.07035646194891645,1,6.325233392000564,0.7992525930621164,ai_unspecified / general_chatbot
-procrastination,age,5,NA,NA,NA,NA,k < 10
-procrastination,pct_female,11,4.1233129940612985,1,3.440808114942299,0.12348433938059945,slope (z per unit) 0.0086
-procrastination,design,13,NA,NA,NA,NA,fewer than two levels with 2+ samples
-procrastination,peer_reviewed,13,NA,NA,NA,NA,fewer than two levels with 2+ samples
-procrastination,rob_1,13,NA,NA,NA,NA,fewer than two levels with 2+ samples
-procrastination,rob_3,13,8.869172125039436,1,1.3156858426503701,0.155691164234537,no / yes
-procrastination,rob_6,13,0.0803655445130592,1,10.626123193460032,0.7822494850560409,unclear / yes
-procrastination,latent,13,0.03488793627270852,1,1.0257765190436772,0.8818538387327609,FALSE / TRUE
-procrastination,converted,13,NA,NA,NA,NA,fewer than two levels with 2+ samples
-procrastination,lagged,13,NA,NA,NA,NA,fewer than two levels with 2+ samples
+depression,population,19,2.1434240288139907,3,1.397242253079952,0.39483100903629875,adolescents / general_adults / mixed / university_students
+depression,region,17,0.574504077709885,4,1.4564530399029056,0.7254412853102564,Americas / Europe / mainland_China / MENA_Turkiye / other_East_Asia
+depression,ai_type,19,0.14536367066937028,2,1.5490211184461282,0.8752723355207059,ai_companion / ai_unspecified / general_chatbot
+depression,age,16,3.322335317497077,1,2.120973796878621,0.20266171669091593,slope (z per unit) -0.0063
+depression,pct_female,20,2.463587385879248,1,7.519434454585806,0.15755144409160465,slope (z per unit) -0.0084
+depression,design,20,NA,NA,NA,NA,fewer than two levels with 2+ samples
+depression,peer_reviewed,20,NA,NA,NA,NA,fewer than two levels with 2+ samples
+depression,rob_1,20,0.6862611050628037,1,4.4908564557694595,0.4492061820225006,no / unclear
+depression,rob_3,19,3.031363759414131,1,4.7150214942684,0.14568004280371816,no / yes
+depression,rob_6,20,1.5679884601963876,1,12.117614636423218,0.23412909526972364,unclear / yes
+depression,latent,20,NA,NA,NA,NA,fewer than two levels with 2+ samples
+depression,converted,20,NA,NA,NA,NA,fewer than two levels with 2+ samples
+depression,lagged,20,NA,NA,NA,NA,fewer than two levels with 2+ samples
+anxiety,population,25,2.7357436343043386,3,5.400033171195937,0.14563903610853007,adolescents / general_adults / mixed / university_students
+anxiety,region,23,1.712653994867773,4,1.205892365356335,0.4813034928633775,Americas / Europe / mainland_China / other_East_Asia / South_Southeast_Asia
+anxiety,ai_type,24,0.0034570320488533407,1,13.900436673435259,0.9539510734810246,ai_unspecified / general_chatbot
+anxiety,age,21,0.6479797992999607,1,3.5758087337738798,0.4709320543305991,slope (z per unit) -0.0031
+anxiety,pct_female,26,10.579954427303917,1,8.152057979740706,0.011360731342528206,slope (z per unit) -0.0153
+anxiety,design,26,4.148978528504535,1,1.1712530583355942,0.26090930461425327,cross-sectional or other / first wave of a panel
+anxiety,peer_reviewed,26,NA,NA,NA,NA,fewer than two levels with 2+ samples
+anxiety,rob_1,26,0.0710668885650273,1,4.145238997868239,0.8025284086596537,no / unclear
+anxiety,rob_3,25,0.01834680441823929,1,4.2054181079792015,0.8984937976458138,no / yes
+anxiety,rob_6,26,0.12653841104850824,1,22.124264424072585,0.725417817099641,unclear / yes
+anxiety,latent,26,0.44042508257769997,1,1.620847188725829,0.5886583636651102,FALSE / TRUE
+anxiety,converted,26,NA,NA,NA,NA,fewer than two levels with 2+ samples
+anxiety,lagged,26,NA,NA,NA,NA,fewer than two levels with 2+ samples
+stress,population,8,NA,NA,NA,NA,k < 10
+stress,region,7,NA,NA,NA,NA,k < 10
+stress,ai_type,8,NA,NA,NA,NA,k < 10
+stress,age,4,NA,NA,NA,NA,k < 10
+stress,pct_female,8,NA,NA,NA,NA,k < 10
+stress,design,8,NA,NA,NA,NA,k < 10
+stress,peer_reviewed,8,NA,NA,NA,NA,k < 10
+stress,year,8,NA,NA,NA,NA,k < 10
+stress,rob_1,8,NA,NA,NA,NA,k < 10
+stress,rob_3,8,NA,NA,NA,NA,k < 10
+stress,rob_6,8,NA,NA,NA,NA,k < 10
+stress,latent,8,NA,NA,NA,NA,k < 10
+stress,converted,8,NA,NA,NA,NA,k < 10
+stress,lagged,8,NA,NA,NA,NA,k < 10
+loneliness,population,37,2.5208910287153787,2,5.271844271408133,0.17051539870175123,general_adults / mixed / university_students
+loneliness,region,35,1.0024426787800844,5,5.335560001801909,0.49506410342634893,Americas / Europe / mainland_China / MENA_Turkiye / other_East_Asia / South_Southeast_Asia
+loneliness,ai_type,39,1.1854092643943752,2,7.264320677936803,0.35848283610799325,ai_companion / ai_unspecified / general_chatbot
+loneliness,age,25,8.477373039877768e-6,1,2.9887229784960505,0.9978603183544835,slope (z per unit) 0.0000
+loneliness,pct_female,35,0.06886994618395485,1,8.986472069073569,0.7989062261149271,slope (z per unit) 0.0010
+loneliness,design,40,0.6536922422972576,1,1.1000241090483533,0.5569508667869432,cross-sectional or other / first wave of a panel
+loneliness,peer_reviewed,40,0.16545312899539166,1,10.607100010475511,0.6922714795053937,FALSE / TRUE
+loneliness,rob_1,39,2.6137212136943786,1,3.7145891816268226,0.1866737096752535,no / unclear
+loneliness,rob_3,40,3.389088015160506,2,2.093192433741676,0.22059428415569168,no / unclear / yes
+loneliness,rob_6,40,0.49825583136835133,1,35.206378768790124,0.48491247202999876,unclear / yes
+loneliness,latent,40,0.20084120983931433,1,1.9567675161691174,0.6987650359917534,FALSE / TRUE
+loneliness,converted,40,NA,NA,NA,NA,fewer than two levels with 2+ samples
+loneliness,lagged,40,NA,NA,NA,NA,fewer than two levels with 2+ samples
+social_anxiety,population,14,0.06703004673626867,1,11.993771799892741,0.8001010747330912,general_adults / university_students
+social_anxiety,region,12,3.9909064554444353,2,2.008416123156308,0.1996854430633622,Americas / mainland_China / MENA_Turkiye
+social_anxiety,ai_type,13,0.8905025991357224,1,1.38797007274592,0.48013668738215454,ai_unspecified / general_chatbot
+social_anxiety,age,8,NA,NA,NA,NA,k < 10
+social_anxiety,pct_female,13,2.008494362623861,1,3.4118730065033103,0.2409243729539868,slope (z per unit) -0.0069
+social_anxiety,design,14,NA,NA,NA,NA,fewer than two levels with 2+ samples
+social_anxiety,peer_reviewed,14,0.01779849372373514,1,5.56131890293421,0.8985636108951789,FALSE / TRUE
+social_anxiety,rob_1,14,NA,NA,NA,NA,fewer than two levels with 2+ samples
+social_anxiety,rob_3,14,4.051310676261739,1,1.3640575939268595,0.23771811687372368,no / yes
+social_anxiety,rob_6,14,0.5940706636313894,1,11.993269837522814,0.45576557556680886,unclear / yes
+social_anxiety,latent,14,0.9618696655996412,1,1.186035913896418,0.48477735286603474,FALSE / TRUE
+social_anxiety,converted,14,NA,NA,NA,NA,fewer than two levels with 2+ samples
+social_anxiety,lagged,14,NA,NA,NA,NA,fewer than two levels with 2+ samples
+self_esteem,population,10,0.7630835636104273,1,7.981251292960287,0.4078789259704271,general_adults / university_students
+self_esteem,region,9,NA,NA,NA,NA,k < 10
+self_esteem,ai_type,9,0.0027721202020996646,1,3.9557636112866885,0.9605614354133842,ai_unspecified / general_chatbot
+self_esteem,age,8,NA,NA,NA,NA,k < 10
+self_esteem,pct_female,8,NA,NA,NA,NA,k < 10
+self_esteem,design,10,NA,NA,NA,NA,fewer than two levels with 2+ samples
+self_esteem,peer_reviewed,10,0.33975005815599607,1,1.5788669928744345,0.6322225693145735,FALSE / TRUE
+self_esteem,rob_1,10,NA,NA,NA,NA,fewer than two levels with 2+ samples
+self_esteem,rob_3,10,NA,NA,NA,NA,fewer than two levels with 2+ samples
+self_esteem,rob_6,10,1.8537580494431602,1,7.976437038569482,0.21055728252042819,unclear / yes
+self_esteem,latent,10,0.6488693124564493,1,1.3725401661933962,0.536298722314103,FALSE / TRUE
+self_esteem,converted,10,NA,NA,NA,NA,fewer than two levels with 2+ samples
+self_esteem,lagged,10,NA,NA,NA,NA,fewer than two levels with 2+ samples
+procrastination,population,22,15.281545975779466,1,1.224869403656114,0.12309055662071818,general_adults / university_students
+procrastination,region,20,3.4182982552192613,3,3.098450333523976,0.16531992529017953,Americas / Europe / mainland_China / South_Southeast_Asia
+procrastination,ai_type,23,0.07622110462073911,2,2.3049599595311236,0.9288514110287529,ai_unspecified / general_chatbot / mixed
+procrastination,age,10,5.790440455638658,1,1.8467191591007328,0.14817671934130364,slope (z per unit) -0.0112
+procrastination,pct_female,21,0.08953994451812866,1,5.931545855653722,0.7749700739636548,slope (z per unit) 0.0016
+procrastination,design,24,NA,NA,NA,NA,fewer than two levels with 2+ samples
+procrastination,peer_reviewed,24,1.6182165820600019,1,4.264602302289297,0.2682827292752912,FALSE / TRUE
+procrastination,year,24,0.08272693308706812,1,2.8642021116400946,0.7931815036366505,slope (z per unit) -0.0321
+procrastination,rob_1,23,0.6768637656489477,1,1.185144856055869,0.5435542247840397,no / unclear
+procrastination,rob_3,24,10.217622731938821,1,4.0257206321745045,0.03271283206991219,no / yes
+procrastination,rob_6,24,2.397080946157531,1,21.221081861179485,0.1363469085778052,unclear / yes
+procrastination,latent,24,0.3507617857942182,1,1.4958569354542577,0.6306348529969961,FALSE / TRUE
+procrastination,converted,24,NA,NA,NA,NA,fewer than two levels with 2+ samples
+procrastination,lagged,24,NA,NA,NA,NA,fewer than two levels with 2+ samples

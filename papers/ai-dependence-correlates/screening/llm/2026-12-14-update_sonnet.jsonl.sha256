@@ -1,0 +1,8 @@
+{
+  "file": "2026-12-14-update_sonnet.jsonl",
+  "sha256": "34ee42d7c8ee06726ec295a80e2df73ce5a1c62a7a752f332824515e02c3a883",
+  "records": 1446,
+  "written_at_utc": "2026-12-14T19:22:31+00:00",
+  "model": "claude-sonnet-5-5",
+  "system_prompt_sha": "a90854b93adad579"
+}

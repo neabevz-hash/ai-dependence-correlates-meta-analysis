@@ -492,7 +492,8 @@ def openaire() -> tuple[list[dict], dict]:
         query = " OR ".join(q(p) for p in ch)
         cursor, n, found = "*", 0, None
         while cursor:
-            d = get("https://api.openaire.eu/graph/v1/researchProducts",
+            # v1 answers 405 since late 2026; v2 has the same parameters and response (checked 2026-12-14, D10)
+            d = get("https://api.openaire.eu/graph/v2/researchProducts",
                     {"search": query, "type": "publication", "pageSize": 100, "cursor": cursor}).json()
             head = d.get("header") or {}
             found = head.get("numFound", found)

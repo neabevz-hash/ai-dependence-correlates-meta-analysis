@@ -8,6 +8,7 @@ folder, so that fetch_oa.py, ft_screen.py and ft_md.py process them like the mai
 Template: papers/misophonia-prevalence/search/chase_records.py.
 
 Run: .venv/Scripts/python.exe -I papers/ai-dependence-correlates/search/chase_records.py --run 2026-10-17-citations
+Revision chase (audit B9): ... chase_records.py --run 2026-12-18-citations --first-id 9001
 """
 from __future__ import annotations
 
@@ -22,6 +23,7 @@ FIRST_ID = 6001
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
+    ap.add_argument("--first-id", type=int, default=FIRST_ID, help="9001 for the revision chase (2026-12-18-citations)")
     a = ap.parse_args()
     run = HERE / "runs" / a.run
     hits = [r for r in (json.loads(l) for l in (run / "records_new.jsonl").open(encoding="utf-8")) if r.get("mentions_term")]
@@ -29,7 +31,7 @@ def main():
     out = []
     for i, h in enumerate(hits):
         out.append({
-            "rec_id": f"R{FIRST_ID + i}", "title": h["title"], "abstract": h.get("abstract", ""), "year": h.get("year"),
+            "rec_id": f"R{a.first_id + i}", "title": h["title"], "abstract": h.get("abstract", ""), "year": h.get("year"),
             "first_author": h.get("first_author", ""), "venue": h.get("venue", ""), "doi": h.get("doi", ""),
             "all_dois": h.get("doi", ""), "pmid": h.get("pmid", ""), "types": f"openalex:{h.get('type', '')}",
             "language": h.get("language", ""), "sources": h["source"], "n_sources": 1,

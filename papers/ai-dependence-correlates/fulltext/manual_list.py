@@ -37,7 +37,8 @@ def main():
     recs = {json.loads(l)["rec_id"]: json.loads(l) for l in
             (PAPER / "search" / "runs" / a.run / "records_unique.jsonl").open(encoding="utf-8")}
     final = {r["rec_id"]: r for r in csv.DictReader((PAPER / "screening" / "decisions" / "tiab_final.csv").open(encoding="utf-8-sig"))}
-    log = [r for r in csv.DictReader((HERE / "retrieval_log.csv").open(encoding="utf-8-sig")) if r["status"] != "retrieved"]
+    log = [r for r in csv.DictReader((HERE / "retrieval_log.csv").open(encoding="utf-8-sig"))
+           if r["status"] != "retrieved" and r["rec_id"] in recs]   # the citation-chase records (R6...) have their own run
     rows, closed, no_doi, osf = [], 0, 0, 0
     for r in log:
         rec, doi = recs[r["rec_id"]], r["doi"]
@@ -72,7 +73,7 @@ def main():
              "под именем из таблицы (например, `R0123.pdf`). Сколько сделаете — столько и войдёт; остальные пойдут в PRISMA "
              "как «reports not retrieved». Потом напишите — я подхвачу файлы.", "",
              f"Не попали в список: закрытые статьи без открытой версии — {closed}; записи без DOI — {no_doi}; "
-             f"препринты и регистрации на OSF — {osf} (OSF закрыт до 19 октября, их скачает скрипт).", "",
+             f"препринты и регистрации на OSF — {osf} (их скачивает скрипт).", "",
              "| # | Ваша метка | Файл | Год | Название | Ссылка |", "| --- | --- | --- | --- | --- | --- |"]
     for i, x in enumerate(rows, 1):
         title = x["title"].replace("|", "/")[:110]

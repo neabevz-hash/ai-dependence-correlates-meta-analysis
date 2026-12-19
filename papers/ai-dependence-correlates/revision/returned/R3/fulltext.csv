@@ -1,0 +1,776 @@
+rec_id,code,note,pos,packet,file,pilot
+R0217,-5,"есть GenAI dependency и academic self-efficacy, но приведены только PLS-SEM пути с модерацией/медиацией без нулевых корреляций и матрицы Fornell-Larcker",1,part1,2_fulltext_01.md,True
+R2168,-4,"есть шкалы зависимости от чат-ботов (SAS, CIUS, IAT) и матрица Fornell-Larcker, но нет наших коррелятов (только потребности SDT при использовании ботов и восприятие риска)",2,part1,2_fulltext_01.md,True
+R4800,-2,"только частота использования ИИ в лабораторных работах и восприятие влияния на понимание ИТ, без шкалы зависимости и наших коррелятов",3,part1,2_fulltext_01.md,True
+R2904,-4,"есть AIDep-22 и нулевые корреляции, но измерены только тревога будущего трудоустройства и карьерно-поисковая самоэффективность (нет общей тревожности и общей/учебной самоэффективности)",4,part1,2_fulltext_01.md,False
+R2541,-2,"фактически измерены только социально-психологическая адаптация и социальный интеллект по полу, без количественной меры зависимости от ИИ",5,part1,2_fulltext_01.md,False
+R3364,-1,теоретическое эссе без эмпирических измерений,6,part1,2_fulltext_01.md,False
+R1518,+,"N=1142, 12-пунктовая шкала зависимости от ИИ (CAIDS) и нулевые r в Табл. 2 с учебной самоэффективностью и самоконтролем",7,part1,2_fulltext_01.md,False
+R2002,-1,теоретическая статья без эмпирических данных,8,part1,2_fulltext_01.md,False
+R3454,+,"N=242, AI Dependency Scale (ADS) и нулевое r в Табл. 2 с AI Anxiety Scale (тревога перед ИИ)",9,part1,2_fulltext_01.md,False
+R0425,-2,"нет меры зависимости от ИИ (только поведение использования ChatGPT, AI self-efficacy, успеваемость и NLP-готовность)",10,part1,2_fulltext_01.md,False
+R1143,-2,"нет меры зависимости от ИИ (модель TAM: использование ИИ, лёгкость, полезность, качество информации, self-efficacy)",11,part1,2_fulltext_01.md,False
+R0954,+,"N=436, AICDS-8 и нулевые r в Табл. 2 с Большой пятёркой (TIPI) и самоконтролем (SCS)",12,part1,2_fulltext_01.md,False
+R2787,-7,"поправка (Corrigendum к разделу о финансировании), не оригинальное исследование",13,part1,2_fulltext_01.md,False
+R2905,-1,теоретическая работа о механизмах и управлении зависимостью от ИИ-компаньонов без эмпирических данных,14,part1,2_fulltext_01.md,False
+R4403,-4,"есть шкала media dependency от чат-бота, но нет наших коррелятов (эмоциональная поддержка от самого чат-бота, не от людей; нет и матрицы нулевых корреляций)",15,part1,2_fulltext_01.md,False
+R1008,-4,"есть шкала зависимости от GenAI (Goh et al., 2025), но измерена только связь с креативностью (нет наших коррелятов)",16,part1,2_fulltext_01.md,False
+R0420,-4,"есть AI Dependency in 3Rs (Capinding, 2024), но коррелирует только с критическим мышлением (нет наших коррелятов)",17,part1,2_fulltext_01.md,False
+R3703,+,"в Исследовании 3 (N=200) есть AI dependence (Morales-García) и нулевые r в Табл. 14 с депрессией, прокрастинацией и FoMO",18,part1,2_fulltext_01.md,False
+R0398,-4,"есть AI Dependency Scale, но измерены только критическое мышление и решение задач (нет наших коррелятов)",19,part1,2_fulltext_01.md,False
+R0325,-4,"есть LLM-D12 в 3 странах, но единственный внешний конструкт - трудоголизм (workaholism), наших коррелятов нет",20,part1,2_fulltext_01.md,False
+R3868,-4,"есть шкала AI Dependence, но коррелирует только с навыками самостоятельного решения задач (нет наших коррелятов)",21,part1,2_fulltext_01.md,False
+R4254,-4,"зависимость от ИИ использована как категория/отбор, коррелируют только когнитивная нагрузка (NASA-TLX) и усталость (Chalder); наших коррелятов нет",22,part1,2_fulltext_01.md,False
+R2543,-1,"только глава 1 (введение проекта с пилотным открытым опросом n=10), без количественных измерений и данных",23,part1,2_fulltext_01.md,False
+R4363,+,"N=526, LLM-D12 и нулевые r на тепловой карте Fig. 2 (стр. 17) с интернет-аддикцией и страхом перед ИИ (ATAI Fear)",24,part1,2_fulltext_01.md,False
+R0635,+,"N=170, 14-пунктовый Risk Score проблемного использования чат-ботов (7 пунктов опора/замещение общения, 7 приватность) и нулевые r на тепловой карте Fig. 4 (стр. 12) с одиночеством и социальной тревожностью",25,part1,2_fulltext_01.md,False
+R4536,+,"N=466, эмоциональная зависимость от ChatGPT (9 п.) и тревожная привязанность (AAP); латентная/Fornell-Larcker r=0.56 в Table A4 (стр. 11)",26,part1,2_fulltext_02.md,False
+R3239,-4,"есть авторская шкала Dependency Level on AI и матрица ρ (Table 3), но нет наших коррелятов (измерена только AI-специфичная уверенность, ясность Я-концепции, мотивация и когнитивная вовлечённость)",27,part1,2_fulltext_02.md,False
+R0490,+,"N=328, AI Attachment Scale (15 п., используется как мера эмоциональной зависимости/социальной компенсации) и нулевые r в Table 1 (стр. 79) с одиночеством (ULS-6) и депрессией (PHQ-9)",28,part1,2_fulltext_02.md,False
+R0386,-1,"исследовательский протокол (proposed study), сбор данных не проведён",29,part1,2_fulltext_02.md,False
+R2839,-2,"разработка прототипа UI и оценка юзабилити (N=12), без шкалы зависимости и без наших коррелятов",30,part1,2_fulltext_02.md,False
+R1287,-4,"психометрическая разработка и EFA/CFA 28-пунктовой Multidimensional AI Addiction Scale (N=525), внешние психологические корреляты не измерялись",31,part1,2_fulltext_02.md,False
+R0493,+,"N=1258, AI Dependence Scale (Huang et al., 5 п.), в тексте описаны нулевые r Пирсона в Fig. 1 с Большой пятёркой, GSES, депрессией (PHQ-9), соц. тревожностью и мотивами бегства (картинка Fig. 1 отсутствует в .txt)",32,part1,2_fulltext_02.md,False
+R4558,+,"N=2602, Compulsive ChatGPT usage (4 п.) и нулевые r в Table 1 (стр. 6) с общей тревожностью (STAI-5) и нарушением сна (PROMIS-6)",33,part1,2_fulltext_02.md,False
+R1474,+,"N=229, Generative AI dependence (7 п.) и нулевые/латентные r в Table 4 (стр. 10) с учебной самоэффективностью (ASE) и учебным стрессом (PAS)",34,part1,2_fulltext_02.md,False
+R1700,-1,пререгистрация OSF без собранных и проанализированных данных,35,part1,2_fulltext_02.md,False
+R6025,-2,"полевой/лабораторный эксперимент с использованием ChatGPT (N=94), без шкалы зависимости и без наших коррелятов",36,part1,2_fulltext_02.md,False
+R1431,+,"N=400, PUCAI (6 п.) и нулевые r Пирсона в Table 3 (стр. 5) с одиночеством (ULS-8), соц. тревожностью (IAS) и самоконтролем (SCS)",37,part1,2_fulltext_02.md,False
+R0185,-2,"описательный опрос в % о времени экрана и опоре на ИИ (N=70), без шкалы зависимости и наших коррелятов",38,part1,2_fulltext_02.md,False
+R4124,+,"N=76, PCUS (11 п.) и нулевая ρ Спирмена в Table 7 (стр. 8) с учебной/общей самоэффективностью (ASES)",39,part1,2_fulltext_02.md,False
+R4825,+,"N=44, однопунктовая мера GPT Dependence и нулевая r Пирсона в Table 6 (стр. 205) с прокрастинацией (однопунктовая, вызванная ChatGPT)",40,part1,2_fulltext_02.md,False
+R4226,-4,"есть Generative AI Addiction (3 п.) и матрица Fornell-Larcker (Table 3), но нет наших коррелятов (только SDT-потребности, Flow и привязанность к ChatGPT)",41,part1,2_fulltext_02.md,False
+R1996,+,"N=508 (Китай и Таиланд), Compulsive AI-Use Pathway (4 п., по пунктам опора/списывание без усилий) и нулевая r в Table 2 (стр. 6) с субъективным благополучием (WB)",42,part1,2_fulltext_02.md,False
+R1959,-2,"несмотря на заголовок, шкала UGPT измеряет конструктивное учебное использование ChatGPT, а не зависимость (плюс нет наших коррелятов и нулевых r)",43,part1,2_fulltext_02.md,False
+R3133,-1,качественно-описательное исследование (анкета с % и открытыми ответами) без шкалы зависимости и корреляций,44,part1,2_fulltext_02.md,False
+R2872,-4,"есть GAI addiction (8 п.) и матрица r (Table 2), но нет наших коррелятов (измерена только творческая самоэффективность и креативное мышление)",45,part1,2_fulltext_02.md,False
+R1361,-4,"есть AI Dependency (5 п.) и матрица r (Table 4), но нет наших коррелятов (только частота, цели письма и этико-информационные опасения)",46,part1,2_fulltext_02.md,False
+R4858,-1,теоретическая статья (viewpoint paper) о рисках зависимости от ChatGPT без эмпирических данных,47,part1,2_fulltext_02.md,False
+R3386,-2,"разработка веб-портала ILMP и оценка юзабилити/обратной связи, без психометрической шкалы зависимости и корреляций",48,part1,2_fulltext_02.md,False
+R1822,-1,пререгистрация OSF без собранных и проанализированных данных,49,part1,2_fulltext_02.md,False
+R1737,-2,"бинарный опрос «да/нет» об учебном использовании ИИ и описательные %, без шкалы зависимости, коррелятов и корреляций",50,part1,2_fulltext_02.md,False
+R0462,-1,позиционная статья и библиометрический анализ корпусов без выборки людей и психометрических шкал,51,part1,2_fulltext_03.md,False
+R3818,-1,краткое теоретическое эссе без эмпирических данных,52,part1,2_fulltext_03.md,False
+R4501,-2,"измерены намерение/отношение по UTAUT-2 и цели использования ChatGPT, без шкалы зависимости и без наших коррелятов",53,part1,2_fulltext_03.md,False
+R3043,-4,"есть авторские шкалы зависимости от ИИ-инструментов и корреляции r (Tables 3.1-3.4), но нет наших коррелятов (только этическая осведомлённость)",54,part1,2_fulltext_03.md,False
+R3548,+,"N=504, PUCAI (6 п.) и нулевая r Пирсона в Table 1 (r=0.475***) с тревожной привязанностью (ECR)",55,part1,2_fulltext_03.md,False
+R1557,+,"N=478, AI Dependency (Morales-García, 5 п.) и нулевая r Пирсона в Table 1 (стр. 10, r=-0.24**) с учебной самоэффективностью (MSLQ)",56,part1,2_fulltext_03.md,False
+R0887,-4,"есть шкала зависимости (адапт. Hou et al.) и Fornell-Larcker, но нет наших коррелятов (измерена только AI-опосредованная самоэффективность, поток и креативность)",57,part1,2_fulltext_03.md,False
+R2169,-1,нарративный обзор на арабском языке без выборки и эмпирических данных,58,part1,2_fulltext_03.md,False
+R1815,-7,"в Методах заявлены N=300 и релевантные шкалы, но в Results отсутствуют какие-либо числа, таблицы или корреляции (только качественное изложение)",59,part1,2_fulltext_03.md,False
+R2984,+,"N=242, AIAS-11 v3.0/v4.0 и нулевые ρ Спирмена (стр. 14) с одиночеством (один пункт) и учебно-рабочим стрессом (один пункт)",60,part1,2_fulltext_03.md,False
+R2603,-4,"есть воспринимаемая зависимость от ИИ и r Пирсона, но измерена только учебная тревожность (ansiedad académica), а не общая тревожность или учебный стресс",61,part1,2_fulltext_03.md,False
+R0279,-2,в корреляционной матрице Table 2 только частота использования ИИ (нет количественной шкалы зависимости и нет наших коррелятов),62,part1,2_fulltext_03.md,False
+R3300,+,"CAIDS-20 и матрицы Пирсона в Study 2 (N=687: одиночество, BSMAS, привязанность ECR-M16) и Study 3 S2 (N=892: DASS-21 депрессия/тревожность/стресс, сон AIS, благополучие)",63,part1,2_fulltext_03.md,False
+R0977,-1,теоретико-публицистическое эссе без эмпирических данных,64,part1,2_fulltext_03.md,False
+R1298,+,"N=452, Problematic Use of GenAI (7 п., адапт. PIUQ) и нулевая r Пирсона в Table 1 (r=0.30**) с воспринимаемым учебным стрессом",65,part1,2_fulltext_03.md,False
+R1863,-4,"есть пункт о зависимости от ChatGPT (только % частоты), нет наших коррелятов и нет корреляционного анализа",66,part1,2_fulltext_03.md,False
+R0004,-5,"тезисы конференции (N=300): есть адаптация BFAS и учебный стресс, но приведён только многомерный β=0.188 без нулевой корреляции",67,part1,2_fulltext_03.md,False
+R1537,-2,"анализ ошибок перевода (MQM) и качественные интервью (N=45), без количественной шкалы зависимости и корреляций",68,part1,2_fulltext_03.md,False
+R1476,+,"N=1869, GAIDS (11 п., Goh et al.) и нулевая r Пирсона в Table 2 (r=0.338***) с академической прокрастинацией (APS-SF)",69,part1,2_fulltext_03.md,False
+R2744,-1,комментарий на препринт без собственных первичных данных и корреляций,70,part1,2_fulltext_03.md,False
+R3042,-4,"есть шкала AI Dependency и корреляции r (Table 8), но нет наших коррелятов (измерены только Deep Learning и Retention)",71,part1,2_fulltext_03.md,False
+R2786,+,"N=430, AI Dependence (Acosta-Enriquez, 5 п.) и латентная корреляция в Fornell-Larcker (Tabla II, стр. 7, r=-0.318) с учебной самоэффективностью",72,part1,2_fulltext_03.md,False
+R2447,-1,краткое обзорно-описательное эссе без первичного сбора данных и статистики,73,part1,2_fulltext_03.md,False
+R6005,-1,"качественное исследование (интервью, наблюдения, фокус-группы) без количественных шкал и корреляций",74,part1,2_fulltext_03.md,False
+R2637,+,"N=850, AI Dependency (4 п.) и латентная матрица в Table 4 (стр. 24, r=.062) с тревогой перед ИИ (AI Anxiety)",75,part1,2_fulltext_03.md,False
+R2676,-5,"есть авторская шкала Ketergantungan ChatGPT и уверенность в самоэффективности (N=56), но в Table 6 дана только множественная регрессия (без нулевых корреляций)",76,part1,2_fulltext_04.md,False
+R1122,+,"N=690, AI Dependency Scale (Zhang et al.) и нулевая r Пирсона в Table 2 (r=0.36***) с академической прокрастинацией",77,part1,2_fulltext_04.md,False
+R3459,-4,"предварительные данные PAUSI (N=33, только распределение по категориям риска); корреляты из плана ещё не измерялись",78,part1,2_fulltext_04.md,False
+R3185,-4,"есть адаптация DAI (N=180) и корреляции в Table 4, но измерена только академическая честность (Academic Integrity), наших коррелятов нет",79,part1,2_fulltext_04.md,False
+R1470,+,"N=622, GAI Dependency (5 п., адапт. Acosta-Enriquez) и нулевая r Пирсона в Table 3 (r=0.785**) с учебным стрессом",80,part1,2_fulltext_04.md,False
+R2898,+,"N=428, GenAI Dependence (5 п., Zhang et al.) и нулевые r в Table 1 с учебной самоэффективностью (r=-0.422**) и учебным стрессом (r=0.411**)",81,part1,2_fulltext_04.md,False
+R4876,+,"N=300, AI Dependency (6 п., адапт. Andreassen) и нулевые r в Table 2 с учебной самоэффективностью (r=-0.116*) и учебным стрессом (r=0.242**)",82,part1,2_fulltext_04.md,False
+R1427,+,"N=758, ChatGPT Dependency Scale (6 п., Ye et al.) и нулевые r в Table 9 (стр. 10) с социальной тревожностью (r=0.287**), общей самоэффективностью GSES (r=0.291**) и осознанностью MAAS (r=0.053)",83,part1,2_fulltext_04.md,False
+R1559,-1,пререгистрация OSF без собранных данных,84,part1,2_fulltext_04.md,False
+R3091,-4,"есть 15-пунктовая шкала GenAI Over-engagement (N=290), но только ANOVA по демографии/часам использования, наших коррелятов нет",85,part1,2_fulltext_04.md,False
+R1409,-4,"описательные % по пунктам функциональной/когнитивной зависимости (N=342), без наших коррелятов и корреляций",86,part1,2_fulltext_04.md,False
+R2827,-4,в Study 1 (N=142) есть шкала Tang et al. и r только с креативностью и критическим мышлением; Study 2-3 экспериментальные (без шкалы зависимости и нулевых r),87,part1,2_fulltext_04.md,False
+R0250,-5,"есть AIDep-22 (9 п.), PHQ-2 и учебная самоэффективность (N=207), но приведены только скорректированные пути SEM без нулевых корреляций",88,part1,2_fulltext_04.md,False
+R2858,+,"N=236, DAI (5 п.) и нулевые r Пирсона (стр. 135) с учебной самоэффективностью ASES (r=-0.235) и воспринимаемой социальной поддержкой MSPSS (r=-0.376)",89,part1,2_fulltext_04.md,False
+R2738,-4,"есть шкала Over-Reliance on AI (15 п., N=420) и корреляции r, но измерены только критическое мышление, креативность и учебные компетенции (наших коррелятов нет)",90,part1,2_fulltext_04.md,False
+R1478,-4,"есть AI Dependence Scale (18 п., N=1157) и Table 1, но измерены research anxiety (не общая тревожность), time pressure, критическое мышление и креативность (наших коррелятов нет)",91,part1,2_fulltext_04.md,False
+R4083,-4,"есть AI Dependence Scale (32 п., N=420), но изучены только поведенческо-экономические показатели и передача данных (наших коррелятов нет)",92,part1,2_fulltext_04.md,False
+R2311,-4,"есть Dependency on AI (N=100) и тепловая карта Fig. 1, но измерены только частота, отношение к ИИ и автономное обучение (наших коррелятов нет)",93,part1,2_fulltext_04.md,False
+R6033,-2,в отношении ИИ измерены только осведомлённость и объём использования (зависимость измерена только от смартфона - номофобия),94,part1,2_fulltext_04.md,False
+R1451,-5,"есть LLM-D12-DE (N=402), IAT-7 и ATAI Fear, но в Table 3 даны только многомерные регрессионные β (без матрицы нулевых корреляций)",95,part1,2_fulltext_04.md,False
+R3904,-2,"опрос о частоте использования ИИ и описательные диаграммы % (N=64), без психометрических шкал зависимости, наших коррелятов и корреляций",96,part1,2_fulltext_04.md,False
+R0918,+,"N=102, GAIDS (11 п., Goh et al.) и нулевая r Пирсона в Table 3 (стр. 12, r=-0.339***) с прокрастинацией при принятии решений (MDMQ)",97,part1,2_fulltext_04.md,False
+R0626,-1,пререгистрация OSF без собранных и проанализированных данных,98,part1,2_fulltext_04.md,False
+R1699,-1,пререгистрация OSF без собранных и проанализированных данных,99,part1,2_fulltext_04.md,False
+R0240,-1,исследовательская заявка (proposal) без собранных данных и результатов,100,part1,2_fulltext_04.md,False
+R1647,-4,"есть 1-п. самооценка и пункты зависимости от ИИ (N=290) и корреляции в Tables 2-3, но среди количественных переменных нет наших коррелятов",101,part1,2_fulltext_05.md,False
+R3866,-2,нет шкалы зависимости от ИИ (только бинарный статус пользователь/непользователь ИИ-компаньона и частота использования),102,part1,2_fulltext_05.md,False
+R3287,-4,"разработка и EFA опросника AAIUS с фактором AI Dependence (9 п.), внешние психологические корреляты не измерялись",103,part1,2_fulltext_05.md,False
+R4484,-2,анкета о частоте и мнениях об ИИ (N=91) без шкалы зависимости и коррелятов,104,part1,2_fulltext_05.md,False
+R3787,-3,"эмпирический анализ уязвимости программных пакетов («package dependencies») в LLM-репозиториях, не исследование людей",105,part1,2_fulltext_05.md,False
+R1953,?,"есть нулевая r=0.36 с учебным стрессом (Table 6, N=200), но авторский 18-п. инструмент в Методах/заголовках назван «level of AI usage», а в строках таблиц - «AI reliance», формулировки пунктов не приведены (неясно, зависимость ли это или объём использования)",106,part1,2_fulltext_05.md,False
+R3240,+,"N=302, Students' AI Dependency Questionnaire (33 п.) и нулевая r Пирсона в Table 3 (стр. 188, r=.35**) с учебной самоэффективностью (ASE)",107,part1,2_fulltext_05.md,False
+R2462,-5,"есть Japanese LLM-D12 (N=358), IAT-7 и ATAI Fear, но в Table 3 (стр. 22) даны только многомерные β одновременной регрессии без нулевых корреляций",108,part1,2_fulltext_05.md,False
+R0625,-1,пререгистрация OSF без собранных и проанализированных данных,109,part1,2_fulltext_05.md,False
+R2781,?,"N=502, GAD (9 п., Goh et al.) и r=0.345** в Table 4 с Reduced self-efficacy (rSE), но пункты rSE переписаны как падение уверенности в чтении/письме/переводе при отсутствии ГИИ (содержательно перекрывается с самой зависимостью)",110,part1,2_fulltext_05.md,False
+R4407,-4,"есть AI dependency (3 п., N=469) и матрица Fornell-Larcker, но нет наших коррелятов (измерены только педагогические навыки XXI века, грамотность и доверие к ИИ)",111,part1,2_fulltext_05.md,False
+R0512,?,"N=328, спорно и по мере зависимости (AI Reliance измеряет привычку/рабочую опору на ИИ, давалась и 29% непользователей), и по корреляту (AI-FoMO - профессиональный страх отстать от внедрения ИИ на работе, а не общий FoMO или страх самого ИИ; Fornell-Larcker r=0.391 в Table 7)",112,part1,2_fulltext_05.md,False
+R2309,-4,"есть GenAI dependence (5 п., N=412) и матрица Fornell-Larcker (Table 4), но измерены только критическое мышление и трудоустраиваемость (наших коррелятов нет)",113,part1,2_fulltext_05.md,False
+R2658,+,"N=1623, DAI (5 п., Zhang et al.) и нулевые r в Table 1 с тревожностью GAD-7 (r=0.32***), общей самоэффективностью GSES (r=-0.16***) и учебным стрессом (r=0.26***)",114,part1,2_fulltext_05.md,False
+R1560,-2,"нет количественной шкалы зависимости (только частота ChatGPT, делегирование задач письма и качественные темы интервью)",115,part1,2_fulltext_05.md,False
+R2437,-4,"адаптация и EFA/CFA индонезийской AI Dependency Scale (15 п., N=180), внешние корреляты не измерялись",116,part1,2_fulltext_05.md,False
+R1078,-4,"есть GAIDS (11 п., N=191), но изучены только Growth Mindset и целевые ориентации (плюс только HTMT и PLS-SEM β, без матрицы r)",117,part1,2_fulltext_05.md,False
+R0724,+,"N=981, ADS-9 craving и PCUS; в тепловой карте Table S17 (стр. 70) приведены BH-значимые ρ Спирмена с одиночеством (ULS-8), самооценкой (RSES), привязанностью (AAS) и экстраверсией (BFI-10)",118,part1,2_fulltext_05.md,False
+R2081,-3,"технико-экономический отчёт об инфраструктурной зависимости от облачных ИИ-провайдеров и сбоях, без выборки людей",119,part1,2_fulltext_05.md,False
+R6010,-7,"объект исследования - сама модель GPT-4 (тестирование эмоционального интеллекта на MSCEIT V.2.0), без выборки людей и шкалы зависимости от ИИ",120,part1,2_fulltext_05.md,False
+R2562,+,"N=492, DAI (5 п.) и нулевые r Пирсона в Tables 3-4 (стр. 137-138) с академической прокрастинацией EPA (r=0,022)",121,part1,2_fulltext_05.md,False
+R2697,+,"N=538, AICD-8 (8 п.) и нулевые r Пирсона в Table 2 (стр. 5) с проблемным использованием смартфона (MPATS, 4 подшкалы)",122,part1,2_fulltext_05.md,False
+R0416,+,"N=915, AI Dependence (10 п.) и латентная r в матрице Fornell-Larcker Table 3 (стр. 1961, r=0.524) с учебной самоэффективностью (2 из 10 пунктов SE упоминают задачи «без ИИ»)",123,part1,2_fulltext_05.md,False
+R3908,-1,теоретический очерк об общественной зависимости от ИИ без эмпирических данных,124,part1,2_fulltext_05.md,False
+R0536,-1,философско-эпистемологическая статья без эмпирических данных,125,part1,2_fulltext_05.md,False
+R2024,-4,"есть GADS (11 п., Goh et al., N=639), но нет наших коррелятов (когнитивная усталость, вовлечённость, критическое мышление) и нет матрицы r (только HTMT и PLS-SEM)",126,part1,2_fulltext_06.md,False
+R4442,-5,"есть 10-балльная оценка «ЖИ-ге тәуелділік» и «стресс деңгейі» (N=48), но даны только средние до/после в Табл. 1 (без нулевой корреляции для зависимости)",127,part1,2_fulltext_06.md,False
+R3582,-4,"есть авторский опросник AI Overreliance/Dependency (N=250), но нет наших коррелятов (только academic usage efficiency, креативность и аналитические способности)",128,part1,2_fulltext_06.md,False
+R2777,-4,"есть EDBI (3 п., N=1000) и матрица Fornell-Larcker Table 3, но нет наших коррелятов (ESN - потребность в эмоц. поддержке, не полученная соц. поддержка людей)",129,part1,2_fulltext_06.md,False
+R1230,-1,"в Limitations прямо указано, что результаты получены на синтетических данных до пререгистрации и сбора данных реальных людей (плюс нет наших коррелятов)",130,part1,2_fulltext_06.md,False
+R1429,-5,"есть безымянная шкала Generative AI Dependence и «mental health» (N=562), но даны только скорректированные пути SEM без матрицы нулевых корреляций",131,part1,2_fulltext_06.md,False
+R3368,-2,"нет шкалы зависимости от ИИ (6 факторов EFA: полезность, удержание навыков, взаимодействие, верификация) и нет наших коррелятов",132,part1,2_fulltext_06.md,False
+R0112,-4,"есть AIDQ (12 п., N=400) и Table 2, но измерена только диспозиция к критическому мышлению (наших коррелятов нет)",133,part1,2_fulltext_06.md,False
+R6026,-1,нарративный обзор без сбора и анализа эмпирических данных,134,part1,2_fulltext_06.md,False
+R0264,-4,"есть DAI (5 п., N=240), но нет наших коррелятов (только когнитивная нагрузка NASA-TLX и стили принятия решений) и нет матрицы r",135,part1,2_fulltext_06.md,False
+R0456,-2,"шкала AAIUS (24 п., N=402) измеряет частоту и сценарии учебного использования ИИ, а не зависимость/аддикцию/over-reliance",136,part1,2_fulltext_06.md,False
+R2719,-4,"есть адаптированные шкалы аддикции в совместном творчестве (N=813) и Fornell-Larcker, но нет наших коррелятов (Creative Self-Efficacy не является общей/учебной)",137,part1,2_fulltext_06.md,False
+R4323,-4,"есть AI Dependence (8 п., N=1108) и Table 1, но измерены только Work Self-Efficacy («at work», не общая/учебная) и вовлечённость в работу (наших коррелятов нет)",138,part1,2_fulltext_06.md,False
+R1626,-2,"описательные % причин обращения к ИИ и интервью (N=172), без шкалы зависимости, коррелятов и корреляций",139,part1,2_fulltext_06.md,False
+R4847,?,"N=469, в R4847.txt отсутствуют Табл. 1-4; по тексту AI Trust включает субшкалу fearing AI (страх перед ИИ), и без Табл. 1 нельзя проверить наличие отдельной нулевой r (плюс сходство N=469/Цинхай с R4407)",140,part1,2_fulltext_06.md,False
+R4956,-3,"библиометрический анализ методов ML/DL в наукометрических статьях («dependence» в другом смысле, без выборки людей)",141,part1,2_fulltext_06.md,False
+R1759,-4,"есть GADS (11 п., N=242) и Table 3, но измерены только социальная связанность (SCS-R, авторы отдельно отмечают отсутствие одиночества) и AI-эмпатия (наших коррелятов нет)",142,part1,2_fulltext_06.md,False
+R2758,+,"N=1589, AI-related affective dependence (5 п.) и нулевая r=0.166 (p<0.001) на тепловой карте Fig. 2 (стр. 5) с общей тревожностью (GAD-2)",143,part1,2_fulltext_06.md,False
+R2206,+,"N=373, DAI (5 п.) и нулевая r=.415 (p<0.001) в Table 3 (стр. 97) с тревогой перед ИИ (AIAS)",144,part1,2_fulltext_06.md,False
+R3681,-4,"есть TAIDS (5 п., N=1105) и Table 2, но измерены только неофобия, страх неудачи и сомнения в себе (SDS, не самооценка RSES и не самоэффективность)",145,part1,2_fulltext_06.md,False
+R4494,-1,нарративный/теоретический обзор об ИИ в здравоохранении без эмпирических данных,146,part1,2_fulltext_06.md,False
+R3794,-4,"есть AI dependence (Tang et al., 3 п.), но контроль self-efficacy измеряет рабочую компетентность («ability to do my job»), а не общую/учебную самоэффективность (наших коррелятов нет)",147,part1,2_fulltext_06.md,False
+R4165,-1,заявка (AMCIS 2025 ERF proposal) без сбора эмпирических данных,148,part1,2_fulltext_06.md,False
+R1278,-7,"явная LLM-фабрикация / paper mill (в тексте стр. 364 оставлено имя Gemini_Generated_Image_tdmx8xtdmx8xtdmx.png с абракадаброй на графиках Рис. 2, невыправленный LaTeX $, невозможная Табл. 2 и галлюцинированные ссылки); непригодно для включения",149,part1,2_fulltext_06.md,False
+R2900,-5,"есть AI delegation dependence (5 п.) и качество сна (T2 Sleep quality, N=642), но нет нулевой корреляции между ними (sleep quality отсутствует в матрицах Tables 5 и 9 и не тестировалось напрямую с зависимостью)",150,part1,2_fulltext_06.md,False
+R2882,,,151,part1,2_fulltext_07.md,False
+R3007,,,152,part1,2_fulltext_07.md,False
+R0621,,,153,part1,2_fulltext_07.md,False
+R1555,,,154,part1,2_fulltext_07.md,False
+R0492,,,155,part1,2_fulltext_07.md,False
+R6020,,,156,part1,2_fulltext_07.md,False
+R3052,,,157,part1,2_fulltext_07.md,False
+R6001,,,158,part1,2_fulltext_07.md,False
+R0212,,,159,part1,2_fulltext_07.md,False
+R0153,,,160,part1,2_fulltext_07.md,False
+R0889,,,161,part1,2_fulltext_07.md,False
+R1888,,,162,part1,2_fulltext_07.md,False
+R2412,,,163,part1,2_fulltext_07.md,False
+R0344,,,164,part1,2_fulltext_07.md,False
+R1719,,,165,part1,2_fulltext_07.md,False
+R4232,,,166,part1,2_fulltext_07.md,False
+R2542,,,167,part1,2_fulltext_07.md,False
+R0815,,,168,part1,2_fulltext_07.md,False
+R2608,,,169,part1,2_fulltext_07.md,False
+R2592,,,170,part1,2_fulltext_07.md,False
+R0278,,,171,part1,2_fulltext_07.md,False
+R0506,,,172,part1,2_fulltext_07.md,False
+R1650,,,173,part1,2_fulltext_07.md,False
+R0778,,,174,part1,2_fulltext_07.md,False
+R2864,,,175,part1,2_fulltext_07.md,False
+R0721,,,176,part1,2_fulltext_08.md,False
+R1373,,,177,part1,2_fulltext_08.md,False
+R1098,,,178,part1,2_fulltext_08.md,False
+R2945,,,179,part1,2_fulltext_08.md,False
+R0566,,,180,part1,2_fulltext_08.md,False
+R4748,,,181,part1,2_fulltext_08.md,False
+R0568,,,182,part1,2_fulltext_08.md,False
+R1498,,,183,part1,2_fulltext_08.md,False
+R4114,,,184,part1,2_fulltext_08.md,False
+R3439,,,185,part1,2_fulltext_08.md,False
+R1433,,,186,part1,2_fulltext_08.md,False
+R0727,,,187,part1,2_fulltext_08.md,False
+R3027,,,188,part1,2_fulltext_08.md,False
+R2325,,,189,part1,2_fulltext_08.md,False
+R2666,,,190,part1,2_fulltext_08.md,False
+R3882,,,191,part1,2_fulltext_08.md,False
+R2785,,,192,part1,2_fulltext_08.md,False
+R2202,,,193,part1,2_fulltext_08.md,False
+R0620,,,194,part1,2_fulltext_08.md,False
+R1550,,,195,part1,2_fulltext_08.md,False
+R0821,,,196,part1,2_fulltext_08.md,False
+R0285,,,197,part1,2_fulltext_08.md,False
+R2420,,,198,part1,2_fulltext_08.md,False
+R5208,,,199,part1,2_fulltext_08.md,False
+R3286,,,200,part1,2_fulltext_08.md,False
+R0919,,,201,part1,2_fulltext_09.md,False
+R2306,,,202,part1,2_fulltext_09.md,False
+R2847,,,203,part1,2_fulltext_09.md,False
+R3076,,,204,part1,2_fulltext_09.md,False
+R2972,,,205,part1,2_fulltext_09.md,False
+R0961,,,206,part1,2_fulltext_09.md,False
+R1938,,,207,part1,2_fulltext_09.md,False
+R1053,,,208,part1,2_fulltext_09.md,False
+R4377,,,209,part1,2_fulltext_09.md,False
+R3436,,,210,part1,2_fulltext_09.md,False
+R3269,,,211,part1,2_fulltext_09.md,False
+R2344,,,212,part1,2_fulltext_09.md,False
+R4736,,,213,part1,2_fulltext_09.md,False
+R2779,,,214,part1,2_fulltext_09.md,False
+R0824,,,215,part1,2_fulltext_09.md,False
+R3278,,,216,part1,2_fulltext_09.md,False
+R2571,,,217,part1,2_fulltext_09.md,False
+R2568,,,218,part1,2_fulltext_09.md,False
+R1990,,,219,part1,2_fulltext_09.md,False
+R1639,,,220,part1,2_fulltext_09.md,False
+R3871,,,221,part1,2_fulltext_09.md,False
+R1734,,,222,part1,2_fulltext_09.md,False
+R0690,,,223,part1,2_fulltext_09.md,False
+R2290,,,224,part1,2_fulltext_09.md,False
+R4033,,,225,part1,2_fulltext_09.md,False
+R1031,,,226,part1,2_fulltext_10.md,False
+R4677,,,227,part1,2_fulltext_10.md,False
+R0273,,,228,part1,2_fulltext_10.md,False
+R2549,,,229,part1,2_fulltext_10.md,False
+R3484,,,230,part1,2_fulltext_10.md,False
+R0883,,,231,part1,2_fulltext_10.md,False
+R1654,,,232,part1,2_fulltext_10.md,False
+R3145,,,233,part1,2_fulltext_10.md,False
+R1982,,,234,part1,2_fulltext_10.md,False
+R1304,,,235,part1,2_fulltext_10.md,False
+R0346,,,236,part1,2_fulltext_10.md,False
+R2861,,,237,part1,2_fulltext_10.md,False
+R4103,,,238,part1,2_fulltext_10.md,False
+R4948,,,239,part1,2_fulltext_10.md,False
+R0491,,,240,part1,2_fulltext_10.md,False
+R2301,,,241,part1,2_fulltext_10.md,False
+R0557,,,242,part1,2_fulltext_10.md,False
+R3514,,,243,part1,2_fulltext_10.md,False
+R4619,,,244,part1,2_fulltext_10.md,False
+R6018,,,245,part1,2_fulltext_10.md,False
+R3420,,,246,part1,2_fulltext_10.md,False
+R2593,,,247,part1,2_fulltext_10.md,False
+R1752,,,248,part1,2_fulltext_10.md,False
+R0332,,,249,part1,2_fulltext_10.md,False
+R1862,,,250,part1,2_fulltext_10.md,False
+R0093,,,251,part1,2_fulltext_11.md,False
+R3907,,,252,part1,2_fulltext_11.md,False
+R2124,,,253,part1,2_fulltext_11.md,False
+R4615,,,254,part1,2_fulltext_11.md,False
+R0528,,,255,part1,2_fulltext_11.md,False
+R4410,,,256,part1,2_fulltext_11.md,False
+R0254,,,257,part1,2_fulltext_11.md,False
+R2088,,,258,part1,2_fulltext_11.md,False
+R2647,,,259,part1,2_fulltext_11.md,False
+R2469,,,260,part1,2_fulltext_11.md,False
+R3795,,,261,part1,2_fulltext_11.md,False
+R2703,,,262,part1,2_fulltext_11.md,False
+R3081,,,263,part1,2_fulltext_11.md,False
+R0706,,,264,part1,2_fulltext_11.md,False
+R2459,,,265,part1,2_fulltext_11.md,False
+R1921,,,266,part1,2_fulltext_11.md,False
+R1674,,,267,part1,2_fulltext_11.md,False
+R2702,,,268,part1,2_fulltext_11.md,False
+R3089,,,269,part1,2_fulltext_11.md,False
+R6012,,,270,part1,2_fulltext_11.md,False
+R3886,,,271,part1,2_fulltext_11.md,False
+R0115,,,272,part1,2_fulltext_11.md,False
+R2574,,,273,part1,2_fulltext_11.md,False
+R3062,,,274,part1,2_fulltext_11.md,False
+R2446,,,275,part1,2_fulltext_11.md,False
+R2993,,,276,part1,2_fulltext_12.md,False
+R2874,,,277,part1,2_fulltext_12.md,False
+R6032,,,278,part1,2_fulltext_12.md,False
+R2911,,,279,part1,2_fulltext_12.md,False
+R6013,,,280,part1,2_fulltext_12.md,False
+R0384,,,281,part1,2_fulltext_12.md,False
+R0798,,,282,part1,2_fulltext_12.md,False
+R0786,,,283,part1,2_fulltext_12.md,False
+R0912,,,284,part1,2_fulltext_12.md,False
+R1026,,,285,part1,2_fulltext_12.md,False
+R1305,,,286,part1,2_fulltext_12.md,False
+R2400,,,287,part1,2_fulltext_12.md,False
+R0247,,,288,part1,2_fulltext_12.md,False
+R0696,,,289,part1,2_fulltext_12.md,False
+R3915,,,290,part1,2_fulltext_12.md,False
+R3482,,,291,part1,2_fulltext_12.md,False
+R0704,,,292,part1,2_fulltext_12.md,False
+R1980,,,293,part1,2_fulltext_12.md,False
+R0300,,,294,part1,2_fulltext_12.md,False
+R0624,,,295,part1,2_fulltext_12.md,False
+R0171,,,296,part1,2_fulltext_12.md,False
+R0793,,,297,part1,2_fulltext_12.md,False
+R0868,,,298,part1,2_fulltext_12.md,False
+R4209,,,299,part1,2_fulltext_12.md,False
+R3627,,,300,part1,2_fulltext_12.md,False
+R2870,,,301,part1,2_fulltext_13.md,False
+R0041,,,302,part1,2_fulltext_13.md,False
+R0091,,,303,part1,2_fulltext_13.md,False
+R2241,,,304,part1,2_fulltext_13.md,False
+R0989,,,305,part1,2_fulltext_13.md,False
+R1735,,,306,part1,2_fulltext_13.md,False
+R4424,,,307,part1,2_fulltext_13.md,False
+R4401,,,308,part1,2_fulltext_13.md,False
+R3060,,,309,part1,2_fulltext_13.md,False
+R4808,,,310,part1,2_fulltext_13.md,False
+R1816,,,311,part1,2_fulltext_13.md,False
+R2621,,,312,part1,2_fulltext_13.md,False
+R6021,,,313,part1,2_fulltext_13.md,False
+R0579,,,314,part1,2_fulltext_13.md,False
+R0692,,,315,part1,2_fulltext_13.md,False
+R3449,,,316,part1,2_fulltext_13.md,False
+R2771,,,317,part1,2_fulltext_13.md,False
+R3760,,,318,part1,2_fulltext_13.md,False
+R1964,,,319,part1,2_fulltext_13.md,False
+R0109,,,320,part1,2_fulltext_13.md,False
+R0691,,,321,part1,2_fulltext_13.md,False
+R1132,,,322,part1,2_fulltext_13.md,False
+R4703,,,323,part1,2_fulltext_13.md,False
+R2985,,,324,part1,2_fulltext_13.md,False
+R2650,,,325,part1,2_fulltext_13.md,False
+R0441,,,326,part1,2_fulltext_14.md,False
+R0776,,,327,part1,2_fulltext_14.md,False
+R1473,,,328,part1,2_fulltext_14.md,False
+R1060,,,329,part1,2_fulltext_14.md,False
+R1943,,,330,part1,2_fulltext_14.md,False
+R0953,,,331,part1,2_fulltext_14.md,False
+R1224,,,332,part1,2_fulltext_14.md,False
+R0038,,,333,part1,2_fulltext_14.md,False
+R4524,,,334,part1,2_fulltext_14.md,False
+R2073,,,335,part1,2_fulltext_14.md,False
+R1524,,,336,part1,2_fulltext_14.md,False
+R0165,,,337,part1,2_fulltext_14.md,False
+R2803,,,338,part1,2_fulltext_14.md,False
+R2227,,,339,part1,2_fulltext_14.md,False
+R4868,,,340,part1,2_fulltext_14.md,False
+R1593,,,341,part1,2_fulltext_14.md,False
+R0069,,,342,part1,2_fulltext_14.md,False
+R2604,,,343,part1,2_fulltext_14.md,False
+R1341,,,344,part1,2_fulltext_14.md,False
+R0511,,,345,part1,2_fulltext_14.md,False
+R0746,,,346,part1,2_fulltext_14.md,False
+R4067,,,347,part1,2_fulltext_14.md,False
+R2727,,,348,part1,2_fulltext_14.md,False
+R2373,,,349,part1,2_fulltext_14.md,False
+R2759,,,350,part1,2_fulltext_14.md,False
+R1225,,,351,part1,2_fulltext_15.md,False
+R6007,,,352,part1,2_fulltext_15.md,False
+R1950,,,353,part1,2_fulltext_15.md,False
+R1019,,,354,part1,2_fulltext_15.md,False
+R0931,,,355,part1,2_fulltext_15.md,False
+R2350,,,356,part1,2_fulltext_15.md,False
+R1906,,,357,part1,2_fulltext_15.md,False
+R6008,,,358,part1,2_fulltext_15.md,False
+R1360,,,359,part1,2_fulltext_15.md,False
+R0640,,,360,part1,2_fulltext_15.md,False
+R1757,,,361,part1,2_fulltext_15.md,False
+R0019,,,362,part1,2_fulltext_15.md,False
+R2737,,,363,part1,2_fulltext_15.md,False
+R1464,,,364,part1,2_fulltext_15.md,False
+R2881,,,365,part1,2_fulltext_15.md,False
+R4527,,,366,part1,2_fulltext_15.md,False
+R0823,,,367,part1,2_fulltext_15.md,False
+R0111,,,368,part1,2_fulltext_15.md,False
+R2934,,,369,part1,2_fulltext_15.md,False
+R3273,,,370,part1,2_fulltext_15.md,False
+R3265,,,371,part1,2_fulltext_15.md,False
+R0117,,,372,part1,2_fulltext_15.md,False
+R4864,,,373,part1,2_fulltext_15.md,False
+R0585,,,374,part1,2_fulltext_15.md,False
+R1337,,,375,part1,2_fulltext_15.md,False
+R4316,,,376,part1,2_fulltext_16.md,False
+R3772,,,377,part1,2_fulltext_16.md,False
+R1069,,,378,part1,2_fulltext_16.md,False
+R2991,,,379,part1,2_fulltext_16.md,False
+R3037,,,380,part1,2_fulltext_16.md,False
+R6023,,,381,part1,2_fulltext_16.md,False
+R2814,,,382,part1,2_fulltext_16.md,False
+R4097,,,383,part1,2_fulltext_16.md,False
+R2018,,,384,part1,2_fulltext_16.md,False
+R1787,,,385,part1,2_fulltext_16.md,False
+R3404,,,386,part1,2_fulltext_16.md,False
+R1796,,,387,part1,2_fulltext_16.md,False
+R0560,,,388,part1,2_fulltext_16.md,False
+R4169,,,389,part1,2_fulltext_16.md,False
+R1228,,,390,part1,2_fulltext_16.md,False
+R1841,,,391,part1,2_fulltext_16.md,False
+R1834,,,392,part1,2_fulltext_16.md,False
+R3751,,,393,part1,2_fulltext_16.md,False
+R6004,,,394,part1,2_fulltext_16.md,False
+R1437,,,395,part1,2_fulltext_16.md,False
+R3731,,,396,part1,2_fulltext_16.md,False
+R1347,,,397,part1,2_fulltext_16.md,False
+R0204,,,398,part1,2_fulltext_16.md,False
+R4586,,,399,part1,2_fulltext_16.md,False
+R3552,,,400,part1,2_fulltext_16.md,False
+R2089,,,401,part1,2_fulltext_17.md,False
+R3440,,,402,part1,2_fulltext_17.md,False
+R0979,,,403,part1,2_fulltext_17.md,False
+R0183,,,404,part1,2_fulltext_17.md,False
+R3963,,,405,part1,2_fulltext_17.md,False
+R1450,,,406,part1,2_fulltext_17.md,False
+R1486,,,407,part1,2_fulltext_17.md,False
+R3828,,,408,part1,2_fulltext_17.md,False
+R1130,,,409,part1,2_fulltext_17.md,False
+R2885,,,410,part1,2_fulltext_17.md,False
+R1885,,,411,part1,2_fulltext_17.md,False
+R6003,,,412,part1,2_fulltext_17.md,False
+R4399,,,413,part1,2_fulltext_17.md,False
+R0265,,,414,part1,2_fulltext_17.md,False
+R2374,,,415,part1,2_fulltext_17.md,False
+R2641,,,416,part1,2_fulltext_17.md,False
+R2504,,,417,part1,2_fulltext_17.md,False
+R0323,,,418,part1,2_fulltext_17.md,False
+R2096,,,419,part1,2_fulltext_17.md,False
+R0087,,,420,part1,2_fulltext_17.md,False
+R1426,,,421,part1,2_fulltext_17.md,False
+R2345,,,422,part1,2_fulltext_17.md,False
+R1503,,,423,part1,2_fulltext_17.md,False
+R0324,,,424,part1,2_fulltext_17.md,False
+R2801,,,425,part1,2_fulltext_17.md,False
+R3710,,,426,part1,2_fulltext_18.md,False
+R3880,,,427,part1,2_fulltext_18.md,False
+R1348,,,428,part1,2_fulltext_18.md,False
+R1277,,,429,part1,2_fulltext_18.md,False
+R4336,,,430,part1,2_fulltext_18.md,False
+R2661,,,431,part1,2_fulltext_18.md,False
+R1071,,,432,part1,2_fulltext_18.md,False
+R3164,,,433,part1,2_fulltext_18.md,False
+R0027,,,434,part1,2_fulltext_18.md,False
+R1512,,,435,part1,2_fulltext_18.md,False
+R2391,,,436,part1,2_fulltext_18.md,False
+R2361,,,437,part1,2_fulltext_18.md,False
+R4883,,,438,part1,2_fulltext_18.md,False
+R2209,,,439,part1,2_fulltext_18.md,False
+R3340,,,440,part1,2_fulltext_18.md,False
+R2518,,,441,part1,2_fulltext_18.md,False
+R4237,,,442,part1,2_fulltext_18.md,False
+R1414,,,443,part1,2_fulltext_18.md,False
+R0711,,,444,part1,2_fulltext_18.md,False
+R0907,,,445,part1,2_fulltext_18.md,False
+R1025,,,446,part1,2_fulltext_18.md,False
+R3377,,,447,part1,2_fulltext_18.md,False
+R2954,,,448,part1,2_fulltext_18.md,False
+R2887,,,449,part1,2_fulltext_18.md,False
+R1660,,,450,part1,2_fulltext_18.md,False
+R2247,,,451,part1,2_fulltext_19.md,False
+R0929,,,452,part1,2_fulltext_19.md,False
+R1702,,,453,part1,2_fulltext_19.md,False
+R6019,,,454,part1,2_fulltext_19.md,False
+R2683,,,455,part1,2_fulltext_19.md,False
+R0800,,,456,part1,2_fulltext_19.md,False
+R3941,,,457,part1,2_fulltext_19.md,False
+R0622,,,458,part1,2_fulltext_19.md,False
+R2346,,,459,part1,2_fulltext_19.md,False
+R1905,,,460,part1,2_fulltext_19.md,False
+R4322,,,461,part1,2_fulltext_19.md,False
+R3379,,,462,part1,2_fulltext_19.md,False
+R2285,,,463,part1,2_fulltext_19.md,False
+R4153,,,464,part1,2_fulltext_19.md,False
+R1790,,,465,part1,2_fulltext_19.md,False
+R0134,,,466,part1,2_fulltext_19.md,False
+R3253,,,467,part1,2_fulltext_19.md,False
+R2001,,,468,part1,2_fulltext_19.md,False
+R4361,,,469,part1,2_fulltext_19.md,False
+R1490,,,470,part1,2_fulltext_19.md,False
+R3485,,,471,part1,2_fulltext_19.md,False
+R1000,,,472,part1,2_fulltext_19.md,False
+R3175,,,473,part1,2_fulltext_19.md,False
+R0380,,,474,part1,2_fulltext_19.md,False
+R2320,,,475,part1,2_fulltext_19.md,False
+R3266,,,476,part1,2_fulltext_20.md,False
+R0474,,,477,part1,2_fulltext_20.md,False
+R1269,,,478,part1,2_fulltext_20.md,False
+R6015,,,479,part1,2_fulltext_20.md,False
+R0598,,,480,part1,2_fulltext_20.md,False
+R2503,,,481,part1,2_fulltext_20.md,False
+R2700,,,482,part1,2_fulltext_20.md,False
+R3196,,,483,part1,2_fulltext_20.md,False
+R2823,,,484,part1,2_fulltext_20.md,False
+R2408,,,485,part1,2_fulltext_20.md,False
+R1481,,,486,part1,2_fulltext_20.md,False
+R0455,,,487,part1,2_fulltext_20.md,False
+R2140,,,488,part1,2_fulltext_20.md,False
+R2330,,,489,part1,2_fulltext_20.md,False
+R1991,,,490,part1,2_fulltext_20.md,False
+R0277,,,491,part1,2_fulltext_20.md,False
+R0722,,,492,part1,2_fulltext_20.md,False
+R0318,,,493,part1,2_fulltext_20.md,False
+R4962,,,494,part1,2_fulltext_20.md,False
+R4519,,,495,part1,2_fulltext_20.md,False
+R1979,,,496,part1,2_fulltext_20.md,False
+R3002,,,497,part1,2_fulltext_20.md,False
+R2421,,,498,part1,2_fulltext_20.md,False
+R0653,,,499,part1,2_fulltext_20.md,False
+R0617,,,500,part1,2_fulltext_20.md,False
+R4730,,,501,part1,2_fulltext_21.md,False
+R4728,,,502,part1,2_fulltext_21.md,False
+R2711,,,503,part1,2_fulltext_21.md,False
+R1367,,,504,part1,2_fulltext_21.md,False
+R0770,,,505,part1,2_fulltext_21.md,False
+R3792,,,506,part1,2_fulltext_21.md,False
+R0781,,,507,part1,2_fulltext_21.md,False
+R0149,,,508,part1,2_fulltext_21.md,False
+R2906,,,509,part1,2_fulltext_21.md,False
+R0268,,,510,part1,2_fulltext_21.md,False
+R4435,,,511,part1,2_fulltext_21.md,False
+R4778,,,512,part1,2_fulltext_21.md,False
+R1241,,,513,part1,2_fulltext_21.md,False
+R1855,,,514,part1,2_fulltext_21.md,False
+R3654,,,515,part1,2_fulltext_21.md,False
+R2695,,,516,part1,2_fulltext_21.md,False
+R3948,,,517,part1,2_fulltext_21.md,False
+R2788,,,518,part1,2_fulltext_21.md,False
+R4427,,,519,part1,2_fulltext_21.md,False
+R2343,,,520,part1,2_fulltext_21.md,False
+R0397,,,521,part1,2_fulltext_21.md,False
+R4184,,,522,part1,2_fulltext_21.md,False
+R0307,,,523,part1,2_fulltext_21.md,False
+R2986,,,524,part1,2_fulltext_21.md,False
+R0619,,,525,part1,2_fulltext_21.md,False
+R1296,,,526,part1,2_fulltext_22.md,False
+R1012,,,527,part1,2_fulltext_22.md,False
+R0901,,,528,part1,2_fulltext_22.md,False
+R0219,,,529,part1,2_fulltext_22.md,False
+R2082,,,530,part1,2_fulltext_22.md,False
+R2782,,,531,part1,2_fulltext_22.md,False
+R1856,,,532,part1,2_fulltext_22.md,False
+R3299,,,533,part1,2_fulltext_22.md,False
+R3301,,,534,part1,2_fulltext_22.md,False
+R2687,,,535,part1,2_fulltext_22.md,False
+R1246,,,536,part1,2_fulltext_22.md,False
+R2164,,,537,part1,2_fulltext_22.md,False
+R2692,,,538,part1,2_fulltext_22.md,False
+R1399,,,539,part1,2_fulltext_22.md,False
+R3385,,,540,part1,2_fulltext_22.md,False
+R4785,,,541,part1,2_fulltext_22.md,False
+R3955,,,542,part1,2_fulltext_22.md,False
+R2894,,,543,part1,2_fulltext_22.md,False
+R0243,,,544,part1,2_fulltext_22.md,False
+R6028,,,545,part1,2_fulltext_22.md,False
+R4151,,,546,part1,2_fulltext_22.md,False
+R3550,,,547,part1,2_fulltext_22.md,False
+R1832,,,548,part1,2_fulltext_22.md,False
+R0417,,,549,part1,2_fulltext_22.md,False
+R2642,,,550,part1,2_fulltext_22.md,False
+R3107,,,551,part1,2_fulltext_23.md,False
+R3283,,,552,part1,2_fulltext_23.md,False
+R4365,,,553,part1,2_fulltext_23.md,False
+R2808,,,554,part1,2_fulltext_23.md,False
+R0232,,,555,part1,2_fulltext_23.md,False
+R0322,,,556,part1,2_fulltext_23.md,False
+R0482,,,557,part1,2_fulltext_23.md,False
+R2842,,,558,part1,2_fulltext_23.md,False
+R0930,,,559,part1,2_fulltext_23.md,False
+R0453,,,560,part1,2_fulltext_23.md,False
+R4716,,,561,part1,2_fulltext_23.md,False
+R6006,,,562,part1,2_fulltext_23.md,False
+R0210,,,563,part1,2_fulltext_23.md,False
+R2961,,,564,part1,2_fulltext_23.md,False
+R0028,,,565,part1,2_fulltext_23.md,False
+R3815,,,566,part1,2_fulltext_23.md,False
+R0801,,,567,part1,2_fulltext_23.md,False
+R2401,,,568,part1,2_fulltext_23.md,False
+R0810,,,569,part1,2_fulltext_23.md,False
+R0286,,,570,part1,2_fulltext_23.md,False
+R0995,,,571,part1,2_fulltext_23.md,False
+R2832,,,572,part1,2_fulltext_23.md,False
+R2935,,,573,part1,2_fulltext_23.md,False
+R3134,,,574,part1,2_fulltext_23.md,False
+R0014,,,575,part1,2_fulltext_23.md,False
+R0623,,,576,part1,2_fulltext_24.md,False
+R2863,,,577,part1,2_fulltext_24.md,False
+R2660,,,578,part1,2_fulltext_24.md,False
+R1165,,,579,part1,2_fulltext_24.md,False
+R2800,,,580,part1,2_fulltext_24.md,False
+R3072,,,581,part1,2_fulltext_24.md,False
+R1005,,,582,part1,2_fulltext_24.md,False
+R1300,,,583,part1,2_fulltext_24.md,False
+R2323,,,584,part1,2_fulltext_24.md,False
+R0984,,,585,part1,2_fulltext_24.md,False
+R0251,,,586,part1,2_fulltext_24.md,False
+R1912,,,587,part1,2_fulltext_24.md,False
+R0639,,,588,part1,2_fulltext_24.md,False
+R2198,,,589,part1,2_fulltext_24.md,False
+R6014,,,590,part1,2_fulltext_24.md,False
+R1893,,,591,part1,2_fulltext_24.md,False
+R0345,,,592,part1,2_fulltext_24.md,False
+R1762,,,593,part1,2_fulltext_24.md,False
+R1983,,,594,part1,2_fulltext_24.md,False
+R2048,,,595,part1,2_fulltext_24.md,False
+R1984,,,596,part1,2_fulltext_24.md,False
+R2825,,,597,part1,2_fulltext_24.md,False
+R1881,,,598,part1,2_fulltext_24.md,False
+R2956,,,599,part1,2_fulltext_24.md,False
+R4525,,,600,part1,2_fulltext_24.md,False
+R1120,,,601,part1,2_fulltext_25.md,False
+R3225,,,602,part1,2_fulltext_25.md,False
+R3009,,,603,part1,2_fulltext_25.md,False
+R1489,,,604,part1,2_fulltext_25.md,False
+R1960,,,605,part1,2_fulltext_25.md,False
+R2240,,,606,part1,2_fulltext_25.md,False
+R2512,,,607,part1,2_fulltext_25.md,False
+R4882,,,608,part1,2_fulltext_25.md,False
+R3913,,,609,part1,2_fulltext_25.md,False
+R3790,,,610,part1,2_fulltext_25.md,False
+R0092,,,611,part1,2_fulltext_25.md,False
+R0543,,,612,part1,2_fulltext_25.md,False
+R2506,,,613,part1,2_fulltext_25.md,False
+R2643,,,614,part1,2_fulltext_25.md,False
+R1201,,,615,part1,2_fulltext_25.md,False
+R1299,,,616,part1,2_fulltext_25.md,False
+R2269,,,617,part1,2_fulltext_25.md,False
+R0993,,,618,part1,2_fulltext_25.md,False
+R2025,,,619,part1,2_fulltext_25.md,False
+R2413,,,620,part1,2_fulltext_25.md,False
+R0309,,,621,part1,2_fulltext_25.md,False
+R3394,,,622,part1,2_fulltext_25.md,False
+R1812,,,623,part1,2_fulltext_25.md,False
+R3229,,,624,part1,2_fulltext_25.md,False
+R3466,,,625,part1,2_fulltext_25.md,False
+R1372,,,626,part1,2_fulltext_26.md,False
+R1986,,,627,part1,2_fulltext_26.md,False
+R2909,,,628,part1,2_fulltext_26.md,False
+R1767,,,629,part1,2_fulltext_26.md,False
+R3397,,,630,part1,2_fulltext_26.md,False
+R0461,,,631,part1,2_fulltext_26.md,False
+R7093,-5,"нет корреляции нулевого порядка: приведены только HTMT (табл. 5) и многомерные пути PLS-SEM (табл. 10), без r Пирсона/Спирмена или матрицы Форнелла-Ларкера",1,part2,6_fulltext_new_01.md,False
+R7252,+,"PPCS-6 (проблемное использование ИИ-компаньона, N = 3 134) × депрессия (CES-D 8, r = 0,08) и социальная тревожность (SIAS-6, r = 0,22) на тепловой карте (Fig. 1)",2,part2,6_fulltext_new_01.md,False
+R8263,-1,"неформальный качественный опрос без количественной шкалы и корреляционного анализа (N = 22, только тематические выдержки из ответов)",3,part2,6_fulltext_new_01.md,False
+R7270,+,"AIAS (подшкалы привязанности к ИИ, N = 306) × одиночество в близких отношениях (LIRS: Detachment, Emotional Hurt, Guilt; r = 0,158-0,379, p < 0,001 в табл. 4)",4,part2,6_fulltext_new_01.md,False
+R7011,-4,"оценивается академическое переиспользование ИИ (ICNA/CAS, N = 344), но отсутствуют наши корреляты (в модели только руминации, беспокойство и желательное мышление как субшкалы одного контекстуализированного опросника об ИИ)",5,part2,6_fulltext_new_01.md,False
+R8006,-4,"нет ни одного нашего коррелята: T1 AI over-reliance (N = 162) протестирована только с проектной креативной самоэффективностью, когнитивной гибкостью и вовлечённостью, без матрицы корреляций нулевого порядка",6,part2,6_fulltext_new_01.md,False
+R7574,+,"DIA (5 п., T1, N = 1 451) × генерализованная тревожность (GAD-7, T3: r = -0,105, p < 0,001 в табл. 3)",7,part2,6_fulltext_new_01.md,False
+R7175,?,"спорный статус коррелятов (N = 2 568, шкала DIA): приведены нулевые r для склонности к хикикомори/социальной изоляции (HQ-25, r = 0,378) и жизнестойкости (BRS, r = -0,135), которые напрямую не указаны в перечне (близки к одиночеству/соц. поддержке, но не тождественны им), а глобальная удовлетворённость жизнью дана лишь как ковариата в регрессии",8,part2,6_fulltext_new_01.md,False
+R7856,+,"AICSDS (N = 450) × одиночество (UCLA, r = 0,38), депрессия (r = 0,29), тревожность (r = 0,25) и стресс (r = 0,27) по DASS-21 (табл. III)",9,part2,6_fulltext_new_01.md,False
+R7703,-4,"есть шкала Cognitive Dependence (N = 1 428 / 1 003), но корреляции рассчитаны только с критическим мышлением, метапознанием, памятью и креативностью (нет наших психологических коррелятов)",10,part2,6_fulltext_new_01.md,False
+R7625,+,"AIAS и LLM-D12 (N = 497) × психологический дистресс (PHQ-4: r = 0,337 и r = 0,309, p < 0,001)",11,part2,6_fulltext_new_01.md,False
+R7037,-4,"есть подшкала AI Dependence в AAIUS (N = 89), но корреляция оценена только с воспринимаемой родительской поддержкой автономии (P-PASS), не входящей в перечень коррелятов",12,part2,6_fulltext_new_01.md,False
+R8376,-5,"в Методах упомянуты шкала привязанности ECR и клинические шкалы (PHQ-9, GAD-7, UCLA, RSE), но в Результатах приведены только β = -0,32 и r = 0,18 для интенсивности использования (без нулевых корреляций и таблиц для меры зависимости)",13,part2,6_fulltext_new_01.md,False
+R8106,?,"пограничный статус коррелятов (N = 964, 3 п. AI dependence): измерены тревога по поводу карьерного распределения после выпуска (r = 0,40; специфическая карьерная, а не общая тревожность) и воспринимаемая угроза рынку труда от ИИ / STARA (r = 0,33; когнитивная оценка вытеснения, а не аффективная тревога перед ИИ)",14,part2,6_fulltext_new_01.md,False
+R8017,-4,"есть 22-пунктовая шкала AID (N = 648), но оцениваются только критическое мышление, клиническое мышление (DTI) и ИИ-грамотность (нет наших коррелятов)",15,part2,6_fulltext_new_01.md,False
+R8094,-4,"есть шкала AI Dependence (3 п., N = 220), но в качестве коррелятов изучены лишь оценки вызова/препятствия при использовании ИИ, трансакционное лидерство и инновационное поведение на работе",16,part2,6_fulltext_new_01.md,False
+R7164,+,"AID (6 п., N = 1 012) × субшкалы самоэффективности академического письма (SAWSES: r = -0,36..-0,38) и учебная тревожность (AEQ: r = 0,46, p < 0,01 в табл. 2)",17,part2,6_fulltext_new_01.md,False
+R7419,-2,нет психометрической меры зависимости от ИИ (отбор по доле сгенерированного текста 80-100%; сравнение оценок 40 работ и описательные проценты без корреляций),18,part2,6_fulltext_new_01.md,False
+R7929,+,"DAI-5 (T1, N = 1 068) × учебная самоэффективность (MSLQ: T1 r = -0,170, T2 r = -0,259, p < 0,001 в табл. 8)",19,part2,6_fulltext_new_01.md,False
+R7182,-4,"валидация шкалы AI-COS (N = 1 123 в исследовании 2): корреляции рассчитаны только с другой шкалой зависимости от ИИ, метакогнитивным мониторингом и потребностью в познании (нет наших коррелятов)",20,part2,6_fulltext_new_01.md,False
+R7310,+,"EHARS (тревожная и избегающая привязанность к ИИ, N = 50) × психологическое благополучие (WHO-5: r = 0,04 и r = -0,09)",21,part2,6_fulltext_new_01.md,False
+R8092,-4,"есть шкала Academic Dependence (3 п., N = 524), но корреляции даны только с конструктами TAM/привычки/этической дезактивации (полезность, доверие, риски, интеграция, моральное отстранение; нет наших коррелятов)",22,part2,6_fulltext_new_01.md,False
+R7448,-4,факторная структура и надёжность 24-пунктовой шкалы зависимости от ИИ (N = 453) без измерения внешних психологических коррелятов,23,part2,6_fulltext_new_01.md,False
+R7821,-4,"измерена AI dependence (N = 200), но исследованы только GPA, саморегулируемое обучение, учебная вовлечённость и часы учёбы (нет наших коррелятов и нет матрицы нулевых корреляций для AI dependence)",24,part2,6_fulltext_new_01.md,False
+R1180,+,"DAI-5 (N = 448) × тревога перед ИИ (AIAS, r = 0,32) и психическое благополучие (WEMWBS, r = -0,30, p < 0,01 в табл. 2)",25,part2,6_fulltext_new_01.md,False
+R7587,-1,"пререгистрация лонгитюдного исследования (OSF, указано «Data does not yet exist»), эмпирических данных нет",26,part2,6_fulltext_new_02.md,False
+R7717,-4,"N=878, измерена LLM Dependence (18 п.), но из остальных переменных только AI tool usage, AI literacy, metacognitive awareness и critical thinking; ни одного нашего коррелята нет (кроме того, только PLS-SEM β)",27,part2,6_fulltext_new_02.md,False
+R7768,+,"N=815, академическая зависимость от ИИ (AAD, 6 п.) × академическая самоэффективность (ASE, 4 п.): Table 2 Pearson r=-0.325 (p<0.01)",28,part2,6_fulltext_new_02.md,False
+R7588,-1,"обзорная/теоретическая статья (Review Paper, SETI VIII) без собственной эмпирической выборки и статистических данных",29,part2,6_fulltext_new_02.md,False
+R8248,-5,"экспериментальное РКИ (N=3534): измерены attachment/separation distress/reliance и PHQ-GAD-4, WHO-5, UCLA-8, Lubben-6 (сведены в 2 фактора EFA), но приводятся лишь OLS-контрасты между экспериментальными группами; нулевых корреляций между зависимостью от ИИ и психокоррелятами нет",30,part2,6_fulltext_new_02.md,False
+R1346,+,"N=410 (Prolific), проблемное использование генИИ (PGAIUS, 6 п.) × прокрастинация отхода ко сну (BPS, 9 п.): Table 2 Pearson r=0.16 (p<0.01)",31,part2,6_fulltext_new_02.md,False
+R8265,+,"N=612, эмоциональная привязанность к ИИ-компаньону (EA, 5 п.) × одиночество (LON, UCLA 5 п.: Table 11 Pearson r=-0.248**, CFA r=-0.277) и субъективное благополучие (SWB, SWLS 5 п.: Table 11 Pearson r=0.311**, CFA r=0.355)",32,part2,6_fulltext_new_02.md,False
+R8035,-4,"N=952 (3 волны), функциональная зависимость от генИИ (9 п., Li et al.), но корреляты только любознательность (CAP) и доверие к ИИ (HAT); наших коррелятов нет",33,part2,6_fulltext_new_02.md,False
+R7739,-4,"N=380 (вьетнамская выборка), GenAIDS (12 п.), но анализируются только демография, курс, частота и цели использования ИИ (Bảng 4); психологические корреляты не измерялись",34,part2,6_fulltext_new_02.md,False
+R7862,-1,"концептуальная/методическая статья без собранных эмпирических данных (раздел 8 «Expected Findings», нет выборки и статистики)",35,part2,6_fulltext_new_02.md,False
+R7897,-4,"N=1461 (подростки), GenAID × контроль внимания (attentional control), физическая подготовленность и академическая успеваемость; наших коррелятов нет",36,part2,6_fulltext_new_02.md,False
+R7104,+,"N=350, когнитивная зависимость (8 п., α=.901) × самоэффективность (6 п., α=.870): Table 2 Pearson r=0.258 (p<.001); также однопунктовая Q7 × самоэффективность Spearman ρ=0.231 (p<.001)",37,part2,6_fulltext_new_02.md,False
+R7141,+,"N=450, проблемное использование генИИ (16 п.) × учебный стресс (12 п., Table 9 Pearson r=0.517, p<0.001) и позитивное психическое здоровье/благополучие (21 п., Table 13 Pearson r=-0.432, p<0.001)",38,part2,6_fulltext_new_02.md,False
+R7998,+,"n=600 (Перу), привязанность к чат-боту (ATT, 4 п.) и потеря контроля (CTL, 4 п.) × одиночество (UCLA-8: Table 5 латентная r=0.66 и r=0.74, p<.05) и благополучие (WHO-5: латентная r=-0.19 и r=-0.21, p<.05)",39,part2,6_fulltext_new_02.md,False
+R7627,-4,"N=300, GAID (11 п.), в регрессии проверялись только демография и параметры использования ИИ; психологических коррелятов нет",40,part2,6_fulltext_new_02.md,False
+R8068,-4,"N=299, аддикция к цифровым сервисам (ADS/AD) × perceived realism, flow, competence, autonomy, continuance intention; наших коррелятов нет",41,part2,6_fulltext_new_02.md,False
+R7067,-4,"N=525, зависимость от ИИ × воспринимаемое критическое мышление (r=-0.68); тревога без ИИ измерена как индикатор самой зависимости, наших коррелятов нет",42,part2,6_fulltext_new_02.md,False
+R7524,-4,"исследования 3 и 4 содержат GAIDS (11 п.) и BFI-2-XS, но в тексте и на рисунках (Fig. 2-5) даны корреляции лишь со шкалой критического мышления при использовании ИИ, без корреляций между GAIDS и Большой пятёркой",43,part2,6_fulltext_new_02.md,False
+R7665,-5,"n=2490 (JACSIS), PCUS (11 п.) + K6 дистресс, UCLA-3, Big Five, LSNS-6, но в основном тексте и на Fig. 2 даны только многомерные регрессии с 49 предикторами одновременно; нулевых корреляций нет (Table S4 в онлайн-приложении)",44,part2,6_fulltext_new_02.md,False
+R7541,+,"N=1546, AI Addiction Scale for Researchers (медианная дихотомия 781 vs 765) × учебный стресс (18.50±4.03 vs 13.10±3.84, p<0.001 → переводится в d/r; также одномерные OR=3.84 и OR=20.12 по терцилям 142/631, 230/436, 409/479); примечание: та же выборка, что и R1414, но другой коррелят (учебный стресс)",45,part2,6_fulltext_new_02.md,False
+R7551,-4,"N=416 (n=211 CFA), GenAI Reliance (3 п.) × автономное и эффективное использование генИИ в EFL (r=0.12 / латентная r=0.11); общая/учебная самоэффективность и иные наши корреляты не измерялись",46,part2,6_fulltext_new_02.md,False
+R7105,-6,"полный дубль #37 R7104 (побайтно совпадающий PDF, N=350, отличается только DOI в метаданных: ijpr вместо iij)",47,part2,6_fulltext_new_02.md,False
+R7377,-5,"N=820 (n=381), измерены эмоциональная и социотревожная зависимость + RSES, UCLA-LS-3, GAD-7, PHQ-9, но в основном тексте даны лишь многомерные β (Table 4) и ANCOVA F, тогда как матрица корреляций Спирмена ρ вынесена в недоступный Multimedia Appendix 2 (кроме того, опубликованная версия препринта R0993)",48,part2,6_fulltext_new_02.md,False
+R7243,+,"N=301 (магистерская диссертация), проблемное использование ChatGPT (9 п.) × социальная тревожность LSKÖ (Tablo 13 Pearson: тревога r=0.09, избегание r=0.15*) и одиночество UCLA (r=0.08)",49,part2,6_fulltext_new_02.md,False
+R8303,+,"N=380, DAI (5 п.) × академическая самоэффективность GASE: Table 7 Fornell-Larcker корреляция конструктов r=-0.367 (и однопредикторный путь Table 9 β=-0.367, p<0.001)",50,part2,6_fulltext_new_02.md,False
+R7012,,,51,part2,6_fulltext_new_03.md,False
+R8061,,,52,part2,6_fulltext_new_03.md,False
+R8185,,,53,part2,6_fulltext_new_03.md,False
+R7540,,,54,part2,6_fulltext_new_03.md,False
+R7953,,,55,part2,6_fulltext_new_03.md,False
+R7054,,,56,part2,6_fulltext_new_03.md,False
+R7203,,,57,part2,6_fulltext_new_03.md,False
+R7126,,,58,part2,6_fulltext_new_03.md,False
+R8292,,,59,part2,6_fulltext_new_03.md,False
+R7579,,,60,part2,6_fulltext_new_03.md,False
+R7094,,,61,part2,6_fulltext_new_03.md,False
+R8029,,,62,part2,6_fulltext_new_03.md,False
+R0497,,,63,part2,6_fulltext_new_03.md,False
+R7399,,,64,part2,6_fulltext_new_03.md,False
+R7224,,,65,part2,6_fulltext_new_03.md,False
+R8117,,,66,part2,6_fulltext_new_03.md,False
+R8322,,,67,part2,6_fulltext_new_03.md,False
+R8073,,,68,part2,6_fulltext_new_03.md,False
+R8071,,,69,part2,6_fulltext_new_03.md,False
+R7127,,,70,part2,6_fulltext_new_03.md,False
+R7566,,,71,part2,6_fulltext_new_03.md,False
+R7606,,,72,part2,6_fulltext_new_03.md,False
+R8049,,,73,part2,6_fulltext_new_03.md,False
+R8125,,,74,part2,6_fulltext_new_03.md,False
+R7855,,,75,part2,6_fulltext_new_03.md,False
+R7809,,,76,part2,6_fulltext_new_04.md,False
+R7553,,,77,part2,6_fulltext_new_04.md,False
+R8281,,,78,part2,6_fulltext_new_04.md,False
+R7523,,,79,part2,6_fulltext_new_04.md,False
+R7349,,,80,part2,6_fulltext_new_04.md,False
+R7802,,,81,part2,6_fulltext_new_04.md,False
+R7063,,,82,part2,6_fulltext_new_04.md,False
+R7288,,,83,part2,6_fulltext_new_04.md,False
+R7903,,,84,part2,6_fulltext_new_04.md,False
+R7171,,,85,part2,6_fulltext_new_04.md,False
+R7804,,,86,part2,6_fulltext_new_04.md,False
+R7786,,,87,part2,6_fulltext_new_04.md,False
+R8018,,,88,part2,6_fulltext_new_04.md,False
+R7069,,,89,part2,6_fulltext_new_04.md,False
+R7624,,,90,part2,6_fulltext_new_04.md,False
+R7507,,,91,part2,6_fulltext_new_04.md,False
+R8114,,,92,part2,6_fulltext_new_04.md,False
+R7415,,,93,part2,6_fulltext_new_04.md,False
+R7935,,,94,part2,6_fulltext_new_04.md,False
+R7188,,,95,part2,6_fulltext_new_04.md,False
+R7548,,,96,part2,6_fulltext_new_04.md,False
+R7354,,,97,part2,6_fulltext_new_04.md,False
+R8231,,,98,part2,6_fulltext_new_04.md,False
+R7496,,,99,part2,6_fulltext_new_04.md,False
+R7192,,,100,part2,6_fulltext_new_04.md,False
+R8166,,,101,part2,6_fulltext_new_05.md,False
+R7952,,,102,part2,6_fulltext_new_05.md,False
+R8003,,,103,part2,6_fulltext_new_05.md,False
+R8038,,,104,part2,6_fulltext_new_05.md,False
+R7156,,,105,part2,6_fulltext_new_05.md,False
+R8005,,,106,part2,6_fulltext_new_05.md,False
+R7964,,,107,part2,6_fulltext_new_05.md,False
+R8226,,,108,part2,6_fulltext_new_05.md,False
+R7360,,,109,part2,6_fulltext_new_05.md,False
+R7572,,,110,part2,6_fulltext_new_05.md,False
+R7915,,,111,part2,6_fulltext_new_05.md,False
+R8165,,,112,part2,6_fulltext_new_05.md,False
+R8429,,,113,part2,6_fulltext_new_05.md,False
+R8240,,,114,part2,6_fulltext_new_05.md,False
+R7747,,,115,part2,6_fulltext_new_05.md,False
+R7840,,,116,part2,6_fulltext_new_05.md,False
+R7392,,,117,part2,6_fulltext_new_05.md,False
+R7378,,,118,part2,6_fulltext_new_05.md,False
+R7922,,,119,part2,6_fulltext_new_05.md,False
+R8108,,,120,part2,6_fulltext_new_05.md,False
+R7026,,,121,part2,6_fulltext_new_05.md,False
+R8093,,,122,part2,6_fulltext_new_05.md,False
+R8001,,,123,part2,6_fulltext_new_05.md,False
+R7073,,,124,part2,6_fulltext_new_05.md,False
+R7060,,,125,part2,6_fulltext_new_05.md,False
+R7858,,,126,part2,6_fulltext_new_06.md,False
+R7251,,,127,part2,6_fulltext_new_06.md,False
+R8239,,,128,part2,6_fulltext_new_06.md,False
+R7509,,,129,part2,6_fulltext_new_06.md,False
+R7542,,,130,part2,6_fulltext_new_06.md,False
+R8070,,,131,part2,6_fulltext_new_06.md,False
+R7510,,,132,part2,6_fulltext_new_06.md,False
+R7404,,,133,part2,6_fulltext_new_06.md,False
+R7567,,,134,part2,6_fulltext_new_06.md,False
+R7981,,,135,part2,6_fulltext_new_06.md,False
+R7578,,,136,part2,6_fulltext_new_06.md,False
+R7269,,,137,part2,6_fulltext_new_06.md,False
+R7518,,,138,part2,6_fulltext_new_06.md,False
+R7745,,,139,part2,6_fulltext_new_06.md,False
+R7334,,,140,part2,6_fulltext_new_06.md,False
+R7367,,,141,part2,6_fulltext_new_06.md,False
+R7781,,,142,part2,6_fulltext_new_06.md,False
+R7726,,,143,part2,6_fulltext_new_06.md,False
+R7113,,,144,part2,6_fulltext_new_06.md,False

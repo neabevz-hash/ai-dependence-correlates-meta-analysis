@@ -233,7 +233,8 @@ for (cn in pooled$analysis[!is.na(pooled$k_samples) & pooled$k_samples >= MIN_K_
   posthoc[[cn]] <- tibble(correlate = cn, role = ifelse(cn %in% PRIMARY, "primary", "secondary"),
                           types = paste(levels(f$d$type), collapse = ", "),
                           k_by_type = paste(present$exposure_type, present$n, sep = "=", collapse = ", "),
-                          r_by_type = paste(sprintf("%s %.2f", levels(f$d$type), tanh(ct$beta)), collapse = "; "),
+                          r_by_type = paste(levels(f$d$type), ifelse(abs(tanh(ct$beta)) < 0.005, sprintf("%.3f", tanh(ct$beta)),
+                                                                     sprintf("%.2f", tanh(ct$beta))), collapse = "; "),
                           F = wt$Fstat, df_num = wt$df_num, df_denom = wt$df_denom, p = wt$p_val)
 }
 write_csv(bind_rows(posthoc), file.path(res_dir, "posthoc_type_tests.csv"))

@@ -1,0 +1,19 @@
+item,action,target,field,old,new,note
+Выписывание,set,E0160,value,0.15,−0.15,S068 Table 5 p. 20: minus glyph lost in text extraction
+П2,drop_effect,E0048,,,,S018 creative self-efficacy outside the construct dictionary; S018 keeps academic_stress
+П2,drop_sample,S061,,,,occupational self-efficacy only
+П2,drop_sample,S086,,,,task-domain self-efficacy only
+П2,drop_sample,S112,,,,work self-efficacy only (R4323)
+П2,drop_sample,S169,,,,creative self-efficacy only (R2872)
+ПТ-4,drop_sample,S066,,,,R2603 excluded at full text: baseline not identifiable
+ПТ-10,set,S148,report_ids,R1414,R1414; R7541,duplicate report of the same sample linked
+ПТ-8,set,S189,report_ids,R7269,R7269; R7270,identical preprint linked (for consistency with ПТ-10)
+А-2,set,S041,rob_1,unclear,no,unnamed universities; voluntary online link
+А-9,set,S174,rob_1,unclear,no,distribution in 5 universities without probability selection
+А-15,set,S004,rob_6,yes,unclear,only >10% missing and incomplete forms removed; no attention checks
+А-16,set,S005,rob_6,yes,unclear,only incomplete or erroneous forms removed; no attention checks
+Т-24,set,E0114,exposure_family,CAIDS,CAIDS12,12-item revision of CAIDS (R1518) typed T4
+Т-24,set,E0115,exposure_family,CAIDS,CAIDS12,12-item revision of CAIDS (R1518) typed T4
+Проверка знаков,drop_effect,E0750,,,,S230 (R8226): sign unreadable — the correlation table is cut off on the left in the PDF; removed by default (Claude's proposal 2026-12-18; R1 did not object)
+Проверка знаков,drop_effect,E0751,,,,S230 (R8226): sign unreadable (see E0750)
+Проверка знаков,drop_effect,E0752,,,,S230 (R8226): sign unreadable (see E0750)

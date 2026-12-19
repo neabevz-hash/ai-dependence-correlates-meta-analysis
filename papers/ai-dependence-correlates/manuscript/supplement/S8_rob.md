@@ -1,14 +1,14 @@
 # Supplementary File S8. Risk of bias (six items adapted from AXIS)
 
-Items (`forms/rob.md`; Downes et al., 2016): 1 sampling (probability or census); 2 response; 3 validated AI-dependence measure; 4 reliability of that measure in the sample; 5 validated correlate measures; 6 data-quality checks. Y yes, N no, U unclear. The reason for each N and U is in `forms/samples.csv` (`rob_notes`).
+Items (`forms/rob.md`; Downes et al., 2016): 1 sampling (probability or census); 2 response; 3 validated AI-dependence measure; 4 reliability of that measure in the sample; 5 validated correlate measures; 6 data-quality checks. Y yes, N no, U unclear. The reason for each N and U is in `forms/samples.csv` (`rob_notes`). Ratings per sample as a traffic-light plot: Supplementary Figs. S14–S16; summary: Fig. 5.
 
 | Sample | Study | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | S001 | Silla Jacob 2026 | N | U | N | U | Y | U |
 | S002 | Akinwale 2026 | U | U | Y | U | Y | U |
 | S003 | Antogop 2026 | Y | U | Y | U | Y | U |
-| S004 | Ashraf 2026 | N | U | N | U | Y | Y |
-| S005 | AYNACI 2026 | N | U | Y | Y | Y | Y |
+| S004 | Ashraf 2026 | N | U | N | U | Y | U |
+| S005 | Aynacı 2026 | N | U | Y | Y | Y | U |
 | S006 | AzZahra 2026 | N | U | Y | Y | Y | Y |
 | S007 | Barrios 2026 | N | U | Y | Y | Y | Y |
 | S008 | Beni 2026 | N | U | U | Y | Y | U |
@@ -21,11 +21,11 @@ Items (`forms/rob.md`; Downes et al., 2016): 1 sampling (probability or census);
 | S015 | Ching-Tsung 2026 | N | U | Y | Y | Y | U |
 | S016 | Demirhan 2026 | N | U | N | Y | Y | U |
 | S017 | Elsayed 2026 | N | U | Y | Y | N | U |
-| S018 | FAN 2026 | N | Y | Y | Y | Y | Y |
+| S018 | Fan 2026 | N | Y | Y | Y | Y | Y |
 | S019 | Fang 2026 | N | N | Y | U | Y | Y |
 | S020 | Flores 2026 | N | U | Y | U | Y | U |
 | S021 | Fu 2026 | N | U | Y | Y | Y | Y |
-| S022 | Galindo‐Domínguez 2026 | N | U | Y | Y | Y | U |
+| S022 | Galindo-Domínguez 2026 | N | U | Y | Y | Y | U |
 | S023 | Gondal 2026 | N | U | N | Y | N | U |
 | S024 | Guo 2026 | N | Y | Y | Y | Y | U |
 | S025 | Hafeez 2026 | N | U | Y | Y | Y | Y |
@@ -44,7 +44,7 @@ Items (`forms/rob.md`; Downes et al., 2016): 1 sampling (probability or census);
 | S038 | Korkmaz 2026 | N | U | Y | Y | Y | U |
 | S039 | Li 2026 | N | U | Y | Y | Y | Y |
 | S040 | Li 2026 | U | U | U | Y | N | Y |
-| S041 | Li 2026 | U | U | Y | Y | Y | Y |
+| S041 | Li 2026 | N | U | Y | Y | Y | Y |
 | S042 | Liu 2026 | N | U | Y | Y | Y | Y |
 | S043 | Liu 2026 | N | Y | Y | Y | Y | Y |
 | S044 | Liu 2026 | N | Y | Y | Y | Y | Y |
@@ -64,12 +64,10 @@ Items (`forms/rob.md`; Downes et al., 2016): 1 sampling (probability or census);
 | S058 | Seki 2026 | N | U | Y | Y | Y | U |
 | S059 | Shen 2026 | N | U | Y | Y | Y | Y |
 | S060 | Shumaila Afzal 2026 | N | U | N | Y | Y | Y |
-| S061 | Siddqiue 2026 | N | U | Y | Y | Y | Y |
 | S062 | Tan 2026 | N | U | Y | Y | N | U |
 | S063 | Totan 2026 | N | U | Y | Y | Y | Y |
 | S064 | Unión 2026 | N | U | Y | U | Y | U |
 | S065 | Uğuz 2026 | N | U | Y | Y | Y | Y |
-| S066 | Vibanco 2026 | U | U | N | U | N | U |
 | S067 | Viet 2026 | N | U | Y | Y | Y | U |
 | S068 | Waidyarathna 2026 | N | U | U | Y | N | U |
 | S069 | Wang 2026 | N | U | U | Y | U | Y |
@@ -89,11 +87,10 @@ Items (`forms/rob.md`; Downes et al., 2016): 1 sampling (probability or census);
 | S083 | Zhang 2026 | N | Y | Y | Y | Y | U |
 | S084 | Zhao 2026 | U | Y | Y | Y | Y | Y |
 | S085 | Zhu 2026 | N | U | Y | Y | Y | Y |
-| S086 | Zhu 2026 | U | U | Y | Y | Y | U |
 | S087 | Özbay 2026 | N | U | Y | Y | Y | Y |
 | S088 | Özsoy 2026 | N | U | Y | Y | Y | Y |
-| S089 | Аникин 2026 | U | U | Y | U | Y | U |
-| S090 | Чорномидз 2026 | N | U | Y | Y | N | U |
+| S089 | Anikin 2026 | U | U | Y | U | Y | U |
+| S090 | Chornomydz 2026 | N | U | Y | Y | N | U |
 | S091 | Jeyakumar Jenifer 2025 | N | U | Y | Y | Y | U |
 | S092 | Ahmad 2025 | N | Y | Y | Y | Y | U |
 | S093 | Arora 2025 | U | U | Y | U | Y | U |
@@ -101,10 +98,10 @@ Items (`forms/rob.md`; Downes et al., 2016): 1 sampling (probability or census);
 | S095 | Buniel 2025 | N | U | Y | Y | N | U |
 | S096 | Chen 2025 | N | Y | Y | Y | Y | Y |
 | S097 | Chen 2025 | N | Y | Y | Y | Y | Y |
-| S098 | Dr. Syeda Razia Bukhari, Sana Batool, Iqra Shahab, Rabia Jalil, Amna Arshad, Syeda Qareena Zahra, Sabahat Karim, Nimra Jamil, Naser Khan 2025 | U | U | Y | U | Y | U |
+| S098 | Bukhari 2025 | U | U | Y | U | Y | U |
 | S099 | Du 2025 | N | U | Y | Y | U | Y |
 | S100 | Estrada-Araoz 2025 | N | U | Y | U | Y | U |
-| S101 | Galindo‐Domínguez 2025 | N | U | Y | Y | Y | U |
+| S101 | Galindo-Domínguez 2025 | N | U | Y | Y | Y | U |
 | S102 | Heng 2025 | N | U | Y | Y | Y | Y |
 | S103 | Jia 2025 | U | Y | Y | Y | Y | Y |
 | S104 | Li 2025 | N | U | Y | Y | N | U |
@@ -112,10 +109,9 @@ Items (`forms/rob.md`; Downes et al., 2016): 1 sampling (probability or census);
 | S106 | Maral 2025 | N | U | Y | Y | Y | U |
 | S107 | Maral 2025 | N | U | Y | Y | Y | U |
 | S108 | Morales-García 2025 | N | U | Y | U | N | U |
-| S109 | Muhammad Qasim Arif,Nimra Munawar,Eza Rabab 2025 | N | U | Y | Y | Y | U |
+| S109 | Arif 2025 | N | U | Y | Y | Y | U |
 | S110 | Sanjaya 2025 | N | U | Y | Y | U | U |
 | S111 | Sun 2025 | N | U | Y | U | Y | Y |
-| S112 | Wen 2025 | N | Y | N | Y | Y | U |
 | S113 | Wu 2025 | U | U | Y | Y | U | U |
 | S114 | Wu 2025 | U | Y | Y | Y | Y | Y |
 | S115 | Yankouskaya 2025 | N | U | Y | Y | Y | Y |
@@ -131,5 +127,111 @@ Items (`forms/rob.md`; Downes et al., 2016): 1 sampling (probability or census);
 | S125 | Ignatowski 2026 | N | U | N | N | Y | U |
 | S126 | Goh 2025 | N | U | Y | U | Y | U |
 | S127 | Goh 2025 | N | U | Y | U | Y | Y |
+| S128 | Ahmed 2026 | N | U | N | N | N | Y |
+| S129 | Alvarado-Piña 2026 | N | Y | Y | Y | Y | U |
+| S130 | Arshad 2026 | N | U | Y | U | Y | U |
+| S131 | Bongso 2026 | N | U | Y | Y | Y | U |
+| S132 | Brailovskaia 2026 | N | N | N | Y | N | Y |
+| S133 | Carter 2026 | N | U | Y | Y | Y | U |
+| S134 | Chai 2026 | N | U | Y | Y | Y | Y |
+| S135 | Deng 2026 | N | Y | Y | Y | Y | Y |
+| S136 | Dezfouli 2026 | N | Y | N | Y | Y | Y |
+| S137 | Dursun 2026 | N | U | Y | Y | Y | U |
+| S138 | Elzeky 2026 | N | U | Y | U | Y | U |
+| S139 | Fan 2026 | N | Y | Y | Y | N | U |
+| S140 | Faqeha-tul-Jannat 2026 | N | U | N | U | Y | U |
+| S141 | Gökçearslan 2026 | N | U | Y | Y | Y | U |
+| S142 | Han 2026 | N | U | Y | Y | N | Y |
+| S143 | Hosoda-Urban 2026 | N | U | Y | Y | Y | Y |
+| S144 | Huang 2026 | U | U | N | U | N | U |
+| S145 | Kalimira 2026 | N | U | Y | Y | U | Y |
+| S146 | Kara 2026 | N | U | Y | Y | Y | Y |
+| S147 | Kırcaburun 2026 | N | U | Y | Y | Y | U |
+| S148 | Li 2026 | N | U | Y | Y | N | Y |
+| S149 | Li 2026 | N | U | Y | Y | Y | Y |
+| S150 | Maizel 2026 | N | U | Y | Y | Y | Y |
+| S151 | Ou 2026 | N | U | Y | U | Y | U |
+| S152 | Ou 2026 | N | U | Y | U | Y | U |
+| S153 | Plensamai 2026 | N | U | U | Y | Y | Y |
+| S154 | Qinjie 2026 | N | U | Y | Y | N | Y |
+| S155 | Rehman 2026 | N | U | Y | U | Y | U |
+| S156 | Sattar 2026 | N | Y | Y | Y | Y | U |
+| S157 | Segura 2026 | N | U | Y | U | Y | U |
+| S158 | Sharma 2026 | U | U | Y | U | Y | U |
+| S159 | Sonkurt 2026 | N | U | Y | U | Y | U |
+| S160 | Soomro 2026 | N | U | U | Y | Y | U |
+| S161 | Sun 2026 | N | Y | Y | Y | Y | U |
+| S162 | Wang 2026 | U | U | Y | Y | Y | U |
+| S163 | Wang 2026 | Y | Y | Y | Y | Y | Y |
+| S164 | Watanabe 2026 | N | Y | Y | Y | Y | Y |
+| S165 | Wu 2026 | N | U | Y | Y | Y | Y |
+| S166 | Wu 2026 | N | U | Y | Y | Y | Y |
+| S167 | Xu 2026 | U | U | U | Y | U | U |
+| S168 | Yang 2026 | N | U | N | U | Y | U |
+| S170 | Acosta-Enriquez 2025 | N | U | Y | Y | U | U |
+| S171 | Athar 2025 | N | U | Y | N | Y | U |
+| S172 | Bibi 2025 | N | U | U | U | Y | U |
+| S173 | Chen 2025 | N | Y | Y | Y | Y | U |
+| S174 | Elshaer 2025 | N | Y | Y | Y | Y | U |
+| S175 | Frenkenberg 2025 | N | U | Y | Y | Y | U |
+| S176 | Kim 2025 | U | U | Y | Y | Y | U |
+| S177 | Wei 2025 | U | Y | Y | Y | Y | Y |
+| S178 | Zhang 2025 | N | U | Y | Y | Y | U |
+| S179 | Chen 2024 | N | U | Y | Y | Y | Y |
+| S180 | Duong 2024 | N | U | Y | Y | Y | U |
+| S181 | Ali 2026 | N | U | Y | Y | Y | U |
+| S182 | Bae 2026 | N | U | Y | Y | Y | U |
+| S183 | Belkhammes 2026 | U | U | Y | Y | N | U |
+| S184 | Cao 2026 | N | U | Y | Y | Y | Y |
+| S185 | Chen 2026 | N | Y | N | Y | Y | Y |
+| S186 | Dai 2026 | N | U | Y | Y | Y | Y |
+| S187 | Dilsiz 2026 | N | U | Y | Y | Y | U |
+| S188 | Dover 2026 | N | U | N | Y | Y | Y |
+| S189 | Elsayed 2026 | U | U | Y | Y | Y | U |
+| S190 | González-Cabrera 2026 | N | Y | Y | Y | Y | N |
+| S191 | Indriani 2026 | N | Y | Y | Y | Y | Y |
+| S192 | Kuşcu 2026 | N | U | Y | Y | Y | U |
+| S193 | Kök 2026 | N | U | Y | U | Y | U |
+| S194 | Lau 2026 | N | U | Y | Y | Y | U |
+| S195 | Li 2026 | N | U | Y | Y | N | Y |
+| S196 | Li 2026 | N | U | Y | Y | Y | Y |
+| S197 | Li 2026 | N | Y | Y | Y | Y | Y |
+| S198 | Liu 2026 | N | U | N | Y | N | Y |
+| S199 | Liu 2026 | N | U | Y | Y | Y | Y |
+| S200 | Liu 2026 | N | U | Y | Y | Y | Y |
+| S201 | Lone 2026 | N | U | Y | Y | Y | U |
+| S202 | Long 2026 | N | U | Y | Y | Y | Y |
+| S203 | Marengo 2026 | N | U | Y | Y | Y | U |
+| S204 | Marengo 2026 | N | U | Y | Y | Y | U |
+| S205 | Miqdadi 2026 | N | Y | Y | Y | Y | U |
+| S206 | Plariza 2026 | U | U | Y | Y | Y | U |
+| S207 | Qu 2026 | N | U | Y | Y | Y | Y |
+| S208 | Rahmi 2026 | N | U | U | N | N | U |
+| S209 | Renanita 2026 | N | U | Y | U | Y | Y |
+| S210 | Shahina 2026 | N | U | Y | Y | Y | U |
+| S211 | Shaker 2026 | N | U | Y | U | Y | Y |
+| S212 | Suh 2026 | N | Y | Y | Y | Y | Y |
+| S213 | Suriano 2026 | N | U | N | Y | Y | U |
+| S214 | Sözen 2026 | N | U | Y | Y | Y | U |
+| S215 | Sözen 2026 | N | U | Y | Y | Y | N |
+| S216 | Tan 2026 | U | Y | Y | Y | Y | Y |
+| S217 | Tomimbang 2026 | Y | U | Y | U | Y | U |
+| S218 | Valenzuela 2026 | U | U | N | U | U | U |
+| S219 | Vásquez 2026 | N | U | Y | Y | N | U |
+| S220 | Wang 2026 | N | Y | Y | Y | Y | Y |
+| S221 | Wei 2026 | N | U | Y | Y | N | U |
+| S222 | Yamada 2026 | N | U | N | U | U | U |
+| S223 | Yang 2026 | N | U | Y | Y | Y | Y |
+| S224 | Yin 2026 | U | U | Y | Y | Y | Y |
+| S225 | Yin 2026 | N | U | Y | Y | Y | Y |
+| S226 | Zhang 2026 | N | U | Y | Y | Y | U |
+| S227 | Zheng 2026 | N | U | Y | Y | N | Y |
+| S228 | Zhu 2026 | N | Y | Y | Y | Y | U |
+| S229 | Gao 2026 | N | U | Y | Y | N | Y |
+| S230 | Habiba 2025 | N | U | Y | N | Y | U |
+| S231 | Kasturiratna 2025 | N | U | Y | Y | Y | U |
+| S232 | Kasturiratna 2025 | N | U | Y | Y | Y | U |
+| S233 | Shahzad 2025 | Y | Y | Y | Y | Y | U |
+| S234 | Aishy 2026 | N | U | N | U | N | U |
 
-Samples rated yes / no / unclear: item 1: 5 / 103 / 19; item 2: 19 / 2 / 106; item 3: 109 / 14 / 4; item 4: 101 / 2 / 24; item 5: 100 / 18 / 9; item 6: 63 / 0 / 64.
+Samples rated yes / no / unclear: item 1: 8 / 193 / 28; item 2: 39 / 3 / 187; item 3: 195 / 25 / 9; item 4: 181 / 6 / 42; item 5: 182 / 33 / 14; item 6: 103 / 2 / 124.

@@ -1,0 +1,4 @@
+sample_key,target,field,ai_value,r1_value,key_field
+ST227-1,E1,exposure_family,other: single ad hoc item C7f 'Feel dependent on GenAI for assignments',ADHOC_R9026_1,yes
+ST227-1,rob_6,rating,yes,unclear,no
+ST227-1,sample,attention_checks,yes,NR,no

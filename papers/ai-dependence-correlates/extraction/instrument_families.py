@@ -25,7 +25,7 @@ HERE = Path(__file__).resolve().parent
 FAMILIES = [
     ("DAI", "Dependence on AI scale (Morales-García et al., 2024), 5 items", "10.3389/feduc.2024.1323898",
      r"morales|\bDAI\b|\bDAIS\b|\bDIA\b|YZBÖ|dependencia hacia la inteligencia"),
-    ("AICD", "AI Chatbot Dependence Scale (Zhang, Yin et al., 2024), 8 items", "10.1089/cyber.2024.0240",
+    ("AICD", "AI Chatbot Dependence Scale (Zhang, Yin et al., 2025), 8 items", "10.1089/cyber.2024.0240",
      r"zhang,? x\.?,? yin|yin m|AICD|chatbot dependen|chatbot addiction scale|sohbet botlar"),
     ("GAIDS", "Generative AI Dependency Scale (Goh, Hartanto & Majeed, 2025), 11 items", "10.1016/j.chbr.2025.100845",
      r"goh|GAIDS|generative a\.?i\.? dependency scale|\bGAD\b"),
@@ -43,29 +43,38 @@ FAMILIES = [
      r"AIDep|wu et al\.? \(2026\)"),
     ("CAIDS", "Conversational AI Dependence Scale for Chinese college students (Chen et al., 2025)", "10.3389/fpsyg.2025.1621540",
      r"chen et al\.?,? 2025|CAIDS|1621540"),
+    # 12-item revision of CAIDS (R1518): typed apart from CAIDS-20 (R1-R2-R3 consensus, item Т-24, 2026-12-18)
+    ("CAIDS12", "Conversational AI Dependence Scale, 12-item revision (R1518)", "", r"(?!x)x"),
     ("CAID", "Conversational AI Dependence Scale, CAID (Li, Wang et al., 2026)", "10.1080/10447318.2026.2618563",
      r"\bCAID\b|li,? l\.?,? wang"),
-    ("LLMD12", "LLM Dependency scale, LLM-D12", "10.1016/j.ijinfomgt.2025.102888",
+    ("LLMD12", "LLM Dependency Scale, LLM-D12 (Yankouskaya et al., 2027), 12 items", "10.1145/3765895",
      r"LLM-D12|large language model dependency questionnaire|yankouskaya"),
-    ("YE_CHATGPT", "ChatGPT dependency (Ye et al., 2024)", "",
+    ("YE_CHATGPT", "ChatGPT dependency scale, study-specific", "",
      r"\bye,? j|ye et al"),
     ("AIDQ", "Artificial Intelligence Dependence Questionnaire, AIDQ (Akinwale et al., 2025)", "10.38140/ijspsy.v5i3.2106",
      r"akinwale|AIDQ"),
-    ("TANG3", "AI dependence, 3 items (Tang et al.)", "",
+    ("TANG3", "AI dependence, 3 items, study-specific", "",
      r"\btang\b"),
-    ("SIRVENT", "Affective dependence, craving items (Sirvent-Ruiz et al., 2022), adapted to AI", "",
+    ("SIRVENT", "Affective dependence, craving items (Sirvent-Ruiz et al., 2022), adapted to AI", "10.2147/PRBM.S385807",
      r"sirvent"),
     ("BERGEN_ADAPTED", "Bergen addiction scale adapted to AI (Andreassen et al., 2012), study-specific wording", "",
      r"andreassen|bergen|BSMAS"),
-    ("IAT_ADAPTED", "Internet Addiction Test adapted to AI (Young, 1998), study-specific wording", "",
+    ("IAT_ADAPTED", "Internet Addiction Test adapted to AI, study-specific wording", "",
      r"young,? k|young \(1998\)|internet addiction test|AIAT|CIAT"),
     ("CAPINDING", "Students' AI Dependency in 3R's Questionnaire (Capinding, 2024)", "10.18178/ijiet.2024.14.11.2184",
      r"capinding"),
+    # Psychiatry Research revision (2026-12-16): the AI Attachment Scale, used by several update-search reports
+    ("AIAS", "AI Attachment Scale (Kasturiratna and Hartanto, 2026), 15 items", "10.1016/j.chbr.2025.100912",
+     r"kasturiratna|ai attachment scale|skala kelekatan"),
+    # LLM Dependence Scale of Li, Zhang, Wang & Wu (2025), 18 items: the first-round family of R1478 (R1, 2026-12-17)
+    ("ADHOC_R1478_1", "LLM Dependence Scale, LDS (Li, Zhang, Wang & Wu, 2025), 18 items", "10.1016/j.ijinfomgt.2025.102888",
+     r"from assistance to reliance|li,? z\.?,? zhang,? z"),
 ]
 
 
 # Checked by hand (2026-10-17): mentions the rules put in the wrong family. Value "" = study-specific (ADHOC_*).
 OVERRIDES = {
+    ("R1518", 1): "CAIDS12",         # 12-item revision of CAIDS, typed T4 (consensus Т-24, 2026-12-18)
     ("R2459", 1): "BERGEN_ADAPTED",  # 24 items written for the study, adapted from Andreassen et al.
     ("R2320", 1): "",                # DAI-MH, 10 items built for the study
     ("R0345", 1): "",                # 15 items, three subscales, only based on the DAI
@@ -76,6 +85,12 @@ OVERRIDES = {
     ("R3627", 1): "",                # GenAIDS developed in this report (media system dependency)
     ("R4323", 1): "",                # 8 items adapted from the smartphone addiction scale SV (Kwon et al.)
     ("R1490", 1): "",                # problematic reliance, 4 items (Du et al., 2026), not Tang et al.
+    # revision (2026-12-16)
+    ("R7399", 1): "",                # emotional attachment items adapted from several measures, not the AIAS itself
+    ("R0727", 2): "",                # "Digital Attachment to AI Companions", adapted from the AIAS, items not printed
+    ("R7553", 1): "",                # 11 items selected from the LLM dependence scale of Li et al.
+    # first-round mentions keep the families R1 typed in October (the AIAS rule was added later)
+    ("R0027", 1): "", ("R0490", 1): "", ("R0344", 1): "",
 }
 
 

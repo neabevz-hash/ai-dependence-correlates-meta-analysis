@@ -1,0 +1,1399 @@
+sample_id,item,code,raw,packet,pilot
+S023,1,no,нет,part1,True
+S023,2,unclear,неясно,part1,True
+S023,3,no,нет,part1,True
+S023,4,yes,да,part1,True
+S023,5,no,нет,part1,True
+S023,6,no,нет,part1,True
+S013,1,no,нет,part1,True
+S013,2,unclear,неясно,part1,True
+S013,3,yes,да,part1,True
+S013,4,unclear,неясно,part1,True
+S013,5,yes,да,part1,True
+S013,6,no,нет,part1,True
+S077,1,no,нет,part1,False
+S077,2,unclear,неясно,part1,False
+S077,3,yes,да,part1,False
+S077,4,yes,да,part1,False
+S077,5,yes,да,part1,False
+S077,6,no,нет,part1,False
+S004,1,no,нет,part1,False
+S004,2,unclear,неясно,part1,False
+S004,3,no,нет,part1,False
+S004,4,unclear,неясно,part1,False
+S004,5,yes,да,part1,False
+S004,6,no,нет,part1,False
+S097,1,no,нет,part1,False
+S097,2,yes,да,part1,False
+S097,3,yes,да,part1,False
+S097,4,yes,да,part1,False
+S097,5,yes,да,part1,False
+S097,6,yes,да,part1,False
+S091,1,no,нет,part1,False
+S091,2,unclear,неясно,part1,False
+S091,3,yes,да,part1,False
+S091,4,unclear,неясно,part1,False
+S091,5,yes,да,part1,False
+S091,6,no,нет,part1,False
+S100,1,no,нет,part1,False
+S100,2,no,нет,part1,False
+S100,3,yes,да,part1,False
+S100,4,unclear,неясно,part1,False
+S100,5,yes,да,part1,False
+S100,6,no,нет,part1,False
+S086,1,unclear,неясно,part1,False
+S086,2,yes,да,part1,False
+S086,3,no,нет,part1,False
+S086,4,yes,да,part1,False
+S086,5,yes,да,part1,False
+S086,6,no,нет,part1,False
+S080,1,no,нет,part1,False
+S080,2,unclear,неясно,part1,False
+S080,3,yes,да,part1,False
+S080,4,yes,да,part1,False
+S080,5,yes,да,part1,False
+S080,6,unclear,неясно,part1,False
+S117,1,unclear,неясно,part1,False
+S117,2,yes,да,part1,False
+S117,3,no,нет,part1,False
+S117,4,yes,да,part1,False
+S117,5,yes,да,part1,False
+S117,6,no,нет,part1,False
+S046,1,no,нет,part1,False
+S046,2,unclear,неясно,part1,False
+S046,3,yes,да,part1,False
+S046,4,yes,да,part1,False
+S046,5,yes,да,part1,False
+S046,6,unclear,неясно,part1,False
+S098,1,no,нет,part1,False
+S098,2,unclear,неясно,part1,False
+S098,3,no,нет,part1,False
+S098,4,no,нет,part1,False
+S098,5,yes,да,part1,False
+S098,6,no,нет,part1,False
+S068,1,no,нет,part1,False
+S068,2,unclear,неясно,part1,False
+S068,3,no,нет,part1,False
+S068,4,yes,да,part1,False
+S068,5,no,нет,part1,False
+S068,6,no,нет,part1,False
+S109,1,no,нет,part1,False
+S109,2,unclear,неясно,part1,False
+S109,3,yes,да,part1,False
+S109,4,yes,да,part1,False
+S109,5,yes,да,part1,False
+S109,6,no,нет,part1,False
+S001,1,no,нет,part1,False
+S001,2,unclear,неясно,part1,False
+S001,3,no,нет,part1,False
+S001,4,no,нет,part1,False
+S001,5,yes,да,part1,False
+S001,6,no,нет,part1,False
+S126,1,no,нет,part1,False
+S126,2,unclear,неясно,part1,False
+S126,3,yes,да,part1,False
+S126,4,yes,да,part1,False
+S126,5,yes,да,part1,False
+S126,6,no,нет,part1,False
+S039,1,no,нет,part1,False
+S039,2,unclear,неясно,part1,False
+S039,3,yes,да,part1,False
+S039,4,yes,да,part1,False
+S039,5,yes,да,part1,False
+S039,6,yes,да,part1,False
+S053,1,no,нет,part1,False
+S053,2,yes,да,part1,False
+S053,3,no,нет,part1,False
+S053,4,yes,да,part1,False
+S053,5,yes,да,part1,False
+S053,6,yes,да,part1,False
+S021,1,no,нет,part1,False
+S021,2,unclear,неясно,part1,False
+S021,3,yes,да,part1,False
+S021,4,yes,да,part1,False
+S021,5,yes,да,part1,False
+S021,6,yes,да,part1,False
+S035,1,no,нет,part1,False
+S035,2,unclear,неясно,part1,False
+S035,3,yes,да,part1,False
+S035,4,no,нет,part1,False
+S035,5,yes,да,part1,False
+S035,6,no,нет,part1,False
+S005,1,no,нет,part1,False
+S005,2,unclear,неясно,part1,False
+S005,3,yes,да,part1,False
+S005,4,yes,да,part1,False
+S005,5,yes,да,part1,False
+S005,6,no,нет,part1,False
+S022,1,no,нет,part1,False
+S022,2,unclear,неясно,part1,False
+S022,3,yes,да,part1,False
+S022,4,yes,да,part1,False
+S022,5,yes,да,part1,False
+S022,6,no,нет,part1,False
+S012,1,no,нет,part1,False
+S012,2,unclear,неясно,part1,False
+S012,3,yes,да,part1,False
+S012,4,yes,да,part1,False
+S012,5,yes,да,part1,False
+S012,6,no,нет,part1,False
+S020,1,no,нет,part1,False
+S020,2,unclear,неясно,part1,False
+S020,3,yes,да,part1,False
+S020,4,unclear,неясно,part1,False
+S020,5,yes,да,part1,False
+S020,6,no,нет,part1,False
+S057,1,no,нет,part1,False
+S057,2,yes,да,part1,False
+S057,3,yes,да,part1,False
+S057,4,yes,да,part1,False
+S057,5,yes,да,part1,False
+S057,6,no,нет,part1,False
+S110,1,no,нет,part1,False
+S110,2,unclear,неясно,part1,False
+S110,3,yes,да,part1,False
+S110,4,yes,да,part1,False
+S110,5,yes,да,part1,False
+S110,6,no,нет,part1,False
+S090,1,no,нет,part1,False
+S090,2,unclear,неясно,part1,False
+S090,3,no,нет,part1,False
+S090,4,yes,да,part1,False
+S090,5,no,нет,part1,False
+S090,6,no,нет,part1,False
+S041,1,yes,да,part1,False
+S041,2,unclear,неясно,part1,False
+S041,3,yes,да,part1,False
+S041,4,yes,да,part1,False
+S041,5,yes,да,part1,False
+S041,6,yes,да,part1,False
+S028,1,yes,да,part1,False
+S028,2,unclear,неясно,part1,False
+S028,3,yes,да,part1,False
+S028,4,yes,да,part1,False
+S028,5,yes,да,part1,False
+S028,6,unclear,неясно,part1,False
+S078,1,no,нет,part1,False
+S078,2,unclear,неясно,part1,False
+S078,3,yes,да,part1,False
+S078,4,yes,да,part1,False
+S078,5,yes,да,part1,False
+S078,6,no,нет,part1,False
+S063,1,,,part1,False
+S063,2,,,part1,False
+S063,3,,,part1,False
+S063,4,,,part1,False
+S063,5,,,part1,False
+S063,6,,,part1,False
+S038,1,,,part1,False
+S038,2,,,part1,False
+S038,3,,,part1,False
+S038,4,,,part1,False
+S038,5,,,part1,False
+S038,6,,,part1,False
+S089,1,,,part1,False
+S089,2,,,part1,False
+S089,3,,,part1,False
+S089,4,,,part1,False
+S089,5,,,part1,False
+S089,6,,,part1,False
+S087,1,,,part1,False
+S087,2,,,part1,False
+S087,3,,,part1,False
+S087,4,,,part1,False
+S087,5,,,part1,False
+S087,6,,,part1,False
+S027,1,,,part1,False
+S027,2,,,part1,False
+S027,3,,,part1,False
+S027,4,,,part1,False
+S027,5,,,part1,False
+S027,6,,,part1,False
+S122,1,,,part1,False
+S122,2,,,part1,False
+S122,3,,,part1,False
+S122,4,,,part1,False
+S122,5,,,part1,False
+S122,6,,,part1,False
+S071,1,,,part1,False
+S071,2,,,part1,False
+S071,3,,,part1,False
+S071,4,,,part1,False
+S071,5,,,part1,False
+S071,6,,,part1,False
+S116,1,,,part1,False
+S116,2,,,part1,False
+S116,3,,,part1,False
+S116,4,,,part1,False
+S116,5,,,part1,False
+S116,6,,,part1,False
+S106,1,,,part1,False
+S106,2,,,part1,False
+S106,3,,,part1,False
+S106,4,,,part1,False
+S106,5,,,part1,False
+S106,6,,,part1,False
+S031,1,,,part1,False
+S031,2,,,part1,False
+S031,3,,,part1,False
+S031,4,,,part1,False
+S031,5,,,part1,False
+S031,6,,,part1,False
+S113,1,,,part1,False
+S113,2,,,part1,False
+S113,3,,,part1,False
+S113,4,,,part1,False
+S113,5,,,part1,False
+S113,6,,,part1,False
+S010,1,,,part1,False
+S010,2,,,part1,False
+S010,3,,,part1,False
+S010,4,,,part1,False
+S010,5,,,part1,False
+S010,6,,,part1,False
+S084,1,,,part1,False
+S084,2,,,part1,False
+S084,3,,,part1,False
+S084,4,,,part1,False
+S084,5,,,part1,False
+S084,6,,,part1,False
+S102,1,,,part1,False
+S102,2,,,part1,False
+S102,3,,,part1,False
+S102,4,,,part1,False
+S102,5,,,part1,False
+S102,6,,,part1,False
+S007,1,,,part1,False
+S007,2,,,part1,False
+S007,3,,,part1,False
+S007,4,,,part1,False
+S007,5,,,part1,False
+S007,6,,,part1,False
+S093,1,,,part1,False
+S093,2,,,part1,False
+S093,3,,,part1,False
+S093,4,,,part1,False
+S093,5,,,part1,False
+S093,6,,,part1,False
+S051,1,,,part1,False
+S051,2,,,part1,False
+S051,3,,,part1,False
+S051,4,,,part1,False
+S051,5,,,part1,False
+S051,6,,,part1,False
+S052,1,,,part1,False
+S052,2,,,part1,False
+S052,3,,,part1,False
+S052,4,,,part1,False
+S052,5,,,part1,False
+S052,6,,,part1,False
+S121,1,,,part1,False
+S121,2,,,part1,False
+S121,3,,,part1,False
+S121,4,,,part1,False
+S121,5,,,part1,False
+S121,6,,,part1,False
+S018,1,,,part1,False
+S018,2,,,part1,False
+S018,3,,,part1,False
+S018,4,,,part1,False
+S018,5,,,part1,False
+S018,6,,,part1,False
+S072,1,,,part1,False
+S072,2,,,part1,False
+S072,3,,,part1,False
+S072,4,,,part1,False
+S072,5,,,part1,False
+S072,6,,,part1,False
+S014,1,,,part1,False
+S014,2,,,part1,False
+S014,3,,,part1,False
+S014,4,,,part1,False
+S014,5,,,part1,False
+S014,6,,,part1,False
+S032,1,,,part1,False
+S032,2,,,part1,False
+S032,3,,,part1,False
+S032,4,,,part1,False
+S032,5,,,part1,False
+S032,6,,,part1,False
+S075,1,,,part1,False
+S075,2,,,part1,False
+S075,3,,,part1,False
+S075,4,,,part1,False
+S075,5,,,part1,False
+S075,6,,,part1,False
+S115,1,,,part1,False
+S115,2,,,part1,False
+S115,3,,,part1,False
+S115,4,,,part1,False
+S115,5,,,part1,False
+S115,6,,,part1,False
+S101,1,,,part1,False
+S101,2,,,part1,False
+S101,3,,,part1,False
+S101,4,,,part1,False
+S101,5,,,part1,False
+S101,6,,,part1,False
+S118,1,,,part1,False
+S118,2,,,part1,False
+S118,3,,,part1,False
+S118,4,,,part1,False
+S118,5,,,part1,False
+S118,6,,,part1,False
+S103,1,,,part1,False
+S103,2,,,part1,False
+S103,3,,,part1,False
+S103,4,,,part1,False
+S103,5,,,part1,False
+S103,6,,,part1,False
+S064,1,,,part1,False
+S064,2,,,part1,False
+S064,3,,,part1,False
+S064,4,,,part1,False
+S064,5,,,part1,False
+S064,6,,,part1,False
+S099,1,,,part1,False
+S099,2,,,part1,False
+S099,3,,,part1,False
+S099,4,,,part1,False
+S099,5,,,part1,False
+S099,6,,,part1,False
+S002,1,,,part1,False
+S002,2,,,part1,False
+S002,3,,,part1,False
+S002,4,,,part1,False
+S002,5,,,part1,False
+S002,6,,,part1,False
+S019,1,,,part1,False
+S019,2,,,part1,False
+S019,3,,,part1,False
+S019,4,,,part1,False
+S019,5,,,part1,False
+S019,6,,,part1,False
+S073,1,,,part1,False
+S073,2,,,part1,False
+S073,3,,,part1,False
+S073,4,,,part1,False
+S073,5,,,part1,False
+S073,6,,,part1,False
+S092,1,,,part1,False
+S092,2,,,part1,False
+S092,3,,,part1,False
+S092,4,,,part1,False
+S092,5,,,part1,False
+S092,6,,,part1,False
+S044,1,,,part1,False
+S044,2,,,part1,False
+S044,3,,,part1,False
+S044,4,,,part1,False
+S044,5,,,part1,False
+S044,6,,,part1,False
+S124,1,,,part1,False
+S124,2,,,part1,False
+S124,3,,,part1,False
+S124,4,,,part1,False
+S124,5,,,part1,False
+S124,6,,,part1,False
+S083,1,,,part1,False
+S083,2,,,part1,False
+S083,3,,,part1,False
+S083,4,,,part1,False
+S083,5,,,part1,False
+S083,6,,,part1,False
+S015,1,,,part1,False
+S015,2,,,part1,False
+S015,3,,,part1,False
+S015,4,,,part1,False
+S015,5,,,part1,False
+S015,6,,,part1,False
+S066,1,,,part1,False
+S066,2,,,part1,False
+S066,3,,,part1,False
+S066,4,,,part1,False
+S066,5,,,part1,False
+S066,6,,,part1,False
+S058,1,,,part1,False
+S058,2,,,part1,False
+S058,3,,,part1,False
+S058,4,,,part1,False
+S058,5,,,part1,False
+S058,6,,,part1,False
+S120,1,,,part1,False
+S120,2,,,part1,False
+S120,3,,,part1,False
+S120,4,,,part1,False
+S120,5,,,part1,False
+S120,6,,,part1,False
+S065,1,,,part1,False
+S065,2,,,part1,False
+S065,3,,,part1,False
+S065,4,,,part1,False
+S065,5,,,part1,False
+S065,6,,,part1,False
+S119,1,,,part1,False
+S119,2,,,part1,False
+S119,3,,,part1,False
+S119,4,,,part1,False
+S119,5,,,part1,False
+S119,6,,,part1,False
+S056,1,,,part1,False
+S056,2,,,part1,False
+S056,3,,,part1,False
+S056,4,,,part1,False
+S056,5,,,part1,False
+S056,6,,,part1,False
+S048,1,,,part1,False
+S048,2,,,part1,False
+S048,3,,,part1,False
+S048,4,,,part1,False
+S048,5,,,part1,False
+S048,6,,,part1,False
+S062,1,,,part1,False
+S062,2,,,part1,False
+S062,3,,,part1,False
+S062,4,,,part1,False
+S062,5,,,part1,False
+S062,6,,,part1,False
+S006,1,,,part1,False
+S006,2,,,part1,False
+S006,3,,,part1,False
+S006,4,,,part1,False
+S006,5,,,part1,False
+S006,6,,,part1,False
+S029,1,,,part1,False
+S029,2,,,part1,False
+S029,3,,,part1,False
+S029,4,,,part1,False
+S029,5,,,part1,False
+S029,6,,,part1,False
+S108,1,,,part1,False
+S108,2,,,part1,False
+S108,3,,,part1,False
+S108,4,,,part1,False
+S108,5,,,part1,False
+S108,6,,,part1,False
+S079,1,,,part1,False
+S079,2,,,part1,False
+S079,3,,,part1,False
+S079,4,,,part1,False
+S079,5,,,part1,False
+S079,6,,,part1,False
+S026,1,,,part1,False
+S026,2,,,part1,False
+S026,3,,,part1,False
+S026,4,,,part1,False
+S026,5,,,part1,False
+S026,6,,,part1,False
+S030,1,,,part1,False
+S030,2,,,part1,False
+S030,3,,,part1,False
+S030,4,,,part1,False
+S030,5,,,part1,False
+S030,6,,,part1,False
+S114,1,,,part1,False
+S114,2,,,part1,False
+S114,3,,,part1,False
+S114,4,,,part1,False
+S114,5,,,part1,False
+S114,6,,,part1,False
+S061,1,,,part1,False
+S061,2,,,part1,False
+S061,3,,,part1,False
+S061,4,,,part1,False
+S061,5,,,part1,False
+S061,6,,,part1,False
+S049,1,,,part1,False
+S049,2,,,part1,False
+S049,3,,,part1,False
+S049,4,,,part1,False
+S049,5,,,part1,False
+S049,6,,,part1,False
+S081,1,,,part1,False
+S081,2,,,part1,False
+S081,3,,,part1,False
+S081,4,,,part1,False
+S081,5,,,part1,False
+S081,6,,,part1,False
+S107,1,,,part1,False
+S107,2,,,part1,False
+S107,3,,,part1,False
+S107,4,,,part1,False
+S107,5,,,part1,False
+S107,6,,,part1,False
+S076,1,,,part1,False
+S076,2,,,part1,False
+S076,3,,,part1,False
+S076,4,,,part1,False
+S076,5,,,part1,False
+S076,6,,,part1,False
+S111,1,,,part1,False
+S111,2,,,part1,False
+S111,3,,,part1,False
+S111,4,,,part1,False
+S111,5,,,part1,False
+S111,6,,,part1,False
+S011,1,,,part1,False
+S011,2,,,part1,False
+S011,3,,,part1,False
+S011,4,,,part1,False
+S011,5,,,part1,False
+S011,6,,,part1,False
+S036,1,,,part1,False
+S036,2,,,part1,False
+S036,3,,,part1,False
+S036,4,,,part1,False
+S036,5,,,part1,False
+S036,6,,,part1,False
+S033,1,,,part1,False
+S033,2,,,part1,False
+S033,3,,,part1,False
+S033,4,,,part1,False
+S033,5,,,part1,False
+S033,6,,,part1,False
+S008,1,,,part1,False
+S008,2,,,part1,False
+S008,3,,,part1,False
+S008,4,,,part1,False
+S008,5,,,part1,False
+S008,6,,,part1,False
+S094,1,,,part1,False
+S094,2,,,part1,False
+S094,3,,,part1,False
+S094,4,,,part1,False
+S094,5,,,part1,False
+S094,6,,,part1,False
+S125,1,,,part1,False
+S125,2,,,part1,False
+S125,3,,,part1,False
+S125,4,,,part1,False
+S125,5,,,part1,False
+S125,6,,,part1,False
+S042,1,,,part1,False
+S042,2,,,part1,False
+S042,3,,,part1,False
+S042,4,,,part1,False
+S042,5,,,part1,False
+S042,6,,,part1,False
+S059,1,,,part1,False
+S059,2,,,part1,False
+S059,3,,,part1,False
+S059,4,,,part1,False
+S059,5,,,part1,False
+S059,6,,,part1,False
+S104,1,,,part1,False
+S104,2,,,part1,False
+S104,3,,,part1,False
+S104,4,,,part1,False
+S104,5,,,part1,False
+S104,6,,,part1,False
+S043,1,,,part1,False
+S043,2,,,part1,False
+S043,3,,,part1,False
+S043,4,,,part1,False
+S043,5,,,part1,False
+S043,6,,,part1,False
+S009,1,,,part1,False
+S009,2,,,part1,False
+S009,3,,,part1,False
+S009,4,,,part1,False
+S009,5,,,part1,False
+S009,6,,,part1,False
+S040,1,,,part1,False
+S040,2,,,part1,False
+S040,3,,,part1,False
+S040,4,,,part1,False
+S040,5,,,part1,False
+S040,6,,,part1,False
+S067,1,,,part1,False
+S067,2,,,part1,False
+S067,3,,,part1,False
+S067,4,,,part1,False
+S067,5,,,part1,False
+S067,6,,,part1,False
+S095,1,,,part1,False
+S095,2,,,part1,False
+S095,3,,,part1,False
+S095,4,,,part1,False
+S095,5,,,part1,False
+S095,6,,,part1,False
+S096,1,,,part1,False
+S096,2,,,part1,False
+S096,3,,,part1,False
+S096,4,,,part1,False
+S096,5,,,part1,False
+S096,6,,,part1,False
+S112,1,,,part1,False
+S112,2,,,part1,False
+S112,3,,,part1,False
+S112,4,,,part1,False
+S112,5,,,part1,False
+S112,6,,,part1,False
+S082,1,,,part1,False
+S082,2,,,part1,False
+S082,3,,,part1,False
+S082,4,,,part1,False
+S082,5,,,part1,False
+S082,6,,,part1,False
+S070,1,,,part1,False
+S070,2,,,part1,False
+S070,3,,,part1,False
+S070,4,,,part1,False
+S070,5,,,part1,False
+S070,6,,,part1,False
+S060,1,,,part1,False
+S060,2,,,part1,False
+S060,3,,,part1,False
+S060,4,,,part1,False
+S060,5,,,part1,False
+S060,6,,,part1,False
+S037,1,,,part1,False
+S037,2,,,part1,False
+S037,3,,,part1,False
+S037,4,,,part1,False
+S037,5,,,part1,False
+S037,6,,,part1,False
+S054,1,,,part1,False
+S054,2,,,part1,False
+S054,3,,,part1,False
+S054,4,,,part1,False
+S054,5,,,part1,False
+S054,6,,,part1,False
+S069,1,,,part1,False
+S069,2,,,part1,False
+S069,3,,,part1,False
+S069,4,,,part1,False
+S069,5,,,part1,False
+S069,6,,,part1,False
+S050,1,,,part1,False
+S050,2,,,part1,False
+S050,3,,,part1,False
+S050,4,,,part1,False
+S050,5,,,part1,False
+S050,6,,,part1,False
+S088,1,,,part1,False
+S088,2,,,part1,False
+S088,3,,,part1,False
+S088,4,,,part1,False
+S088,5,,,part1,False
+S088,6,,,part1,False
+S055,1,,,part1,False
+S055,2,,,part1,False
+S055,3,,,part1,False
+S055,4,,,part1,False
+S055,5,,,part1,False
+S055,6,,,part1,False
+S003,1,,,part1,False
+S003,2,,,part1,False
+S003,3,,,part1,False
+S003,4,,,part1,False
+S003,5,,,part1,False
+S003,6,,,part1,False
+S085,1,,,part1,False
+S085,2,,,part1,False
+S085,3,,,part1,False
+S085,4,,,part1,False
+S085,5,,,part1,False
+S085,6,,,part1,False
+S025,1,,,part1,False
+S025,2,,,part1,False
+S025,3,,,part1,False
+S025,4,,,part1,False
+S025,5,,,part1,False
+S025,6,,,part1,False
+S105,1,,,part1,False
+S105,2,,,part1,False
+S105,3,,,part1,False
+S105,4,,,part1,False
+S105,5,,,part1,False
+S105,6,,,part1,False
+S034,1,,,part1,False
+S034,2,,,part1,False
+S034,3,,,part1,False
+S034,4,,,part1,False
+S034,5,,,part1,False
+S034,6,,,part1,False
+S127,1,,,part1,False
+S127,2,,,part1,False
+S127,3,,,part1,False
+S127,4,,,part1,False
+S127,5,,,part1,False
+S127,6,,,part1,False
+S045,1,,,part1,False
+S045,2,,,part1,False
+S045,3,,,part1,False
+S045,4,,,part1,False
+S045,5,,,part1,False
+S045,6,,,part1,False
+S016,1,,,part1,False
+S016,2,,,part1,False
+S016,3,,,part1,False
+S016,4,,,part1,False
+S016,5,,,part1,False
+S016,6,,,part1,False
+S017,1,,,part1,False
+S017,2,,,part1,False
+S017,3,,,part1,False
+S017,4,,,part1,False
+S017,5,,,part1,False
+S017,6,,,part1,False
+S047,1,,,part1,False
+S047,2,,,part1,False
+S047,3,,,part1,False
+S047,4,,,part1,False
+S047,5,,,part1,False
+S047,6,,,part1,False
+S024,1,,,part1,False
+S024,2,,,part1,False
+S024,3,,,part1,False
+S024,4,,,part1,False
+S024,5,,,part1,False
+S024,6,,,part1,False
+S123,1,,,part1,False
+S123,2,,,part1,False
+S123,3,,,part1,False
+S123,4,,,part1,False
+S123,5,,,part1,False
+S123,6,,,part1,False
+S074,1,,,part1,False
+S074,2,,,part1,False
+S074,3,,,part1,False
+S074,4,,,part1,False
+S074,5,,,part1,False
+S074,6,,,part1,False
+S165,1,no,"нет (convenience/purposive выборка через онлайн-панель Credamo, с. 7)",part2,False
+S165,2,unclear,"неясно (открытая онлайн-рассылка без знаменателя приглашённых; отсев 105 анкет [10,3%] до N = 1022, с. 7–8)",part2,False
+S165,3,no,"нет (использована авторская модификация 3 пунктов «Zhang et al., 2025 & Authors» без отдельной опубликованной валидации именно этой версии, Table I, p. 19)",part2,False
+S165,4,yes,"да (α = .744, Table 1, p. 9)",part2,False
+S165,5,yes,"да (адаптация валидированной шкалы AI Anxiety Scale Wang & Wang, 2022; α = .849 и .789, Table 1, p. 9)",part2,False
+S165,6,yes,"да (два встроенных вопроса проверки внимания, с отсевом 105 неполных/непрошедших проверку, с. 7–8)",part2,False
+S160,1,no,"нет (невероятностная выборка в 3 регионах, non-probability sampling, PDF p. 5)",part2,False
+S160,2,unclear,"неясно (общее число приглашённых и доля отклика не указаны, сообщено только N = 420, PDF p. 5)",part2,False
+S160,3,yes,"да (DAI Morales-García et al., 2024, опубликованная валидация, PDF p. 2, 5)",part2,False
+S160,4,yes,"да (α = .90, Table I, PDF p. 5)",part2,False
+S160,5,yes,"да (PAS Bedewy & Gabriel, 2015, α = .88; WHO-5 Topp et al., 2015, α = .86; PHQ-4 Kroenke et al., 2009, α = .84, Table I, PDF p. 5)",part2,False
+S160,6,unclear,"неясно (упомянута проверка на выбросы/невозможные значения, PDF p. 5; проверки внимания или недобросовестности не описаны)",part2,False
+S220,1,unclear,"неясно (кластерная выборка студенческих групп, однако кластеры формировались из курсов преподавателей, согласившихся участвовать, p. 4)",part2,False
+S220,2,yes,"да (распределено 750 анкет, валидных 717 — эффективный отклик 95,6%, p. 4)",part2,False
+S220,3,unclear,"неясно (5-пунктовая шкала из Huang et al., 2024; в статье ссылка на панель-исследование без явной опубликованной факторной валидации, p. 5, CFA здесь: нагрузки 0.829–0.911)",part2,False
+S220,4,yes,"да (α = 0.94, p. 5)",part2,False
+S220,5,yes,"да (GSES Schwarzer & Jerusalem / Caikang et al., 2001, α = 0.93; BPS Kroese et al., 2014 / Ma et al., 2022, α = 0.92, p. 5)",part2,False
+S220,6,yes,"да (исключены 33 анкеты за однообразные ответы и время заполнения менее 3 минут, p. 4)",part2,False
+S180,1,no,"нет (целенаправленная онлайн-выборка через Google Forms, purposive sampling, p. 5)",part2,False
+S180,2,unclear,"неясно (общее число приглашённых и доля отклика не приведены, только итоговые N = 2602, p. 5)",part2,False
+S180,3,no,"нет (адаптированные/изменённые пункты по Hsiao et al., 2017 и Clements & Boyle, 2018; пункт CCU5 удалён по CITC, отдельной опубликованной валидации нет, p. 5)",part2,False
+S180,4,yes,"да (α = 0.880, Table 1, p. 6)",part2,False
+S180,5,yes,"да (короткая STAI Zsido et al., 2020, α = 0.873; PROMIS-6 Sleep Disturbance Full et al., 2019, α = 0.924, Table 1, p. 6)",part2,False
+S180,6,no,"нет (проверки внимания и отсев недобросовестных ответов не проводились/не указаны, p. 5)",part2,False
+S139,1,no,"нет (целенаправленная выборка в 3 вузах одной провинции, purposive sampling, p. 5)",part2,False
+S139,2,yes,"да (приглашено 421, ответили 367 [87,2%], валидных 320 [76,0%], p. 5)",part2,False
+S139,3,no,"нет (авторски адаптированные 3 пункта AID для ИИ-рисования на основе Zhang, Yin et al., 2025 без отдельной опубликованной валидации; CFA выполнен только в этой работе, pp. 4, 6, 10)",part2,False
+S139,4,yes,"да (α = 0.876, Table 3, p. 6)",part2,False
+S139,5,unclear,"неясно (шкала Creative Pressure из 4 пунктов адаптирована по Zhang, Yin et al., 2025 [α = 0.908], статус отдельной опубликованной валидации подшкалы неясен, pp. 3, 10)",part2,False
+S139,6,unclear,"неясно (указано удаление 47 недействительных анкет, но не уточнено, применялись ли проверки внимания/недобросовестности, p. 5)",part2,False
+S134,1,no,"нет (целенаправленная выборка сотрудников 7 компаний через рассылку HR и Credamo, p. 14)",part2,False
+S134,2,unclear,"неясно (открытая ссылка от HR без известного знаменателя приглашённых; удержание между T1 и T3 342/402 = 85,07%, p. 14)",part2,False
+S134,3,yes,"да (GenAID Scale разработана и валидирована в Study 2 данной опубликованной статьи: CITC n=233, EFA n=271, CFA n=269, ωt=0.91, ωh=0.78, pp. 10–11)",part2,False
+S134,4,yes,"да (α = 0.87 в Study 3, p. 15)",part2,False
+S134,5,yes,"да (MAAS-5, валидированная короткая IRT-версия MAAS, α = 0.92, p. 15)",part2,False
+S134,6,yes,"да (удалены 14 анкет с паттернными ответами или непрошедших пункты проверки внимания, p. 14)",part2,False
+S232,1,no,"нет (онлайн-набор через панель Prolific в США, Study 5, p. 11)",part2,False
+S232,2,unclear,"неясно (число приглашённых на Prolific и доля отклика не сообщаются, указано только N = 301, p. 11)",part2,False
+S232,3,yes,"да (AI Attachment Scale разработана и валидирована в Studies 1–4 этой же опубликованной статьи: EFA, CFA, инвариантность, тест-ретест, pp. 5–11)",part2,False
+S232,4,yes,"да (в Study 5: α = .95 для всей шкалы, подшкалы .87–.94, p. 12)",part2,False
+S232,5,yes,"да (все корреляты измерены валидированными шкалами: UCLA-8, SWLS, PANAS, SIAS-6, Rosenberg SES, ECR-SF, p. 12)",part2,False
+S232,6,no,"нет (проверки внимания и отсев недобросовестных ответов в Study 5 не описаны, pp. 11–12)",part2,False
+S166,1,no,"нет (платный онлайн-опрос на панели Naodao, p. 3)",part2,False
+S166,2,unclear,"неясно (указана только доля завершения 95,55% среди начавших опрос, без доли отклика от приглашённых, p. 3)",part2,False
+S166,3,yes,"да (Artificial Intelligence Chatbot Dependence Scale, Zhang et al., 2025, опубликованная валидация, p. 4, 10)",part2,False
+S166,4,yes,"да (α = 0.92, ω = 0.92, p. 4)",part2,False
+S166,5,yes,"да (MPATS, Xiong et al., 2012, валидированная китайская шкала, α = .93, p. 4)",part2,False
+S166,6,yes,"да (инструкционные проверки внимания с исключением 11 респондентов, плюс 6 за несогласованность скрининга, p. 3)",part2,False
+S176,1,unclear,неясно (процедура отбора выборки для Study 3 не приведена в выдержке R3703.txt),part2,False
+S176,2,unclear,неясно (число приглашённых и доля отклика не приведены в R3703.txt),part2,False
+S176,3,yes,"да (DAI, Morales et al. [20] = Morales-García et al., 2024, опубликованная валидированная шкала)",part2,False
+S176,4,yes,"да (α = .80, Tables 13–14)",part2,False
+S176,5,unclear,"неясно (адаптированные шкалы Kim [32], Lee [33], Fernie et al. [34]; α = .89–.94 в выборке, но сведения о корейской валидации отсутствуют в выдержке R3703.txt)",part2,False
+S176,6,unclear,неясно (проверки внимания и отсев недобросовестных ответов не упомянуты в выдержке R3703.txt),part2,False
+S233,1,yes,"да (стратифицированная случайная выборка по типу вуза и полу из списков групп, Section 3.3, p. 500)",part2,False
+S233,2,yes,"да (распределено 450 анкет, получено 380 полных — отклик 84,4%, p. 500)",part2,False
+S233,3,yes,"да (DAI, Morales-García et al., 2024, опубликованная факторная и надёжностная валидация, p. 500)",part2,False
+S233,4,yes,"да (α = .905, Table 6, PDF p. 17)",part2,False
+S233,5,yes,"да (GASE Nielsen et al., 2018 / van Zyl et al., 2022, α = .876; SRL-O Broadbent et al., 2023, α = .931, Table 3, p. 500 и Table 6, PDF p. 17–18)",part2,False
+S233,6,no,"нет (удалялись только неполные анкеты; проверки внимания/недобросовестности не указаны, p. 501)",part2,False
+S177,1,yes,"да (многоступенчатая стратифицированная систематическая случайная выборка по официальным спискам 68 музыкальных вузов в 7 регионах, с. 7)",part2,False
+S177,2,yes,"да (приглашено 680, ответили 641 [94,3%], валидных 624 из 66 вузов [91,8%], с. 7)",part2,False
+S177,3,unclear,"неясно (адаптирована для музыки по Morales-García et al., 2024 и J. Liu, 2025; отдельной опубликованной валидации музыкальной версии нет, CFA только здесь, Table 1–2, pp. 8–9)",part2,False
+S177,4,yes,"да (α = .82, CR = .85, Tables 1–2, pp. 8–9)",part2,False
+S177,5,yes,"да (ASE адаптирована по валидированной GASE Nielsen et al., 2018 / J. Liu, 2025; α = .88, CR = .86, Tables 1–2, pp. 8–9)",part2,False
+S177,6,yes,"да (CAPTCHA, проверка IP-дублей, временной фильтр <4 и >10 мин, 2 встроенных пункта проверки внимания и логические пары, с. 7)",part2,False
+S146,1,no,"нет (удобная выборка через социальные сети и Google Forms, convenience sampling, p. 4)",part2,False
+S146,2,unclear,"неясно (открытый онлайн-опрос без известного знаменателя приглашённых; 15 исключены по проверке внимания до N = 448, p. 4)",part2,False
+S146,3,yes,"да (DAI Morales-García et al., 2024; турецкая валидированная адаптация Savaş, 2024, p. 5)",part2,False
+S146,4,yes,"да (α = 0.85, ω = 0.86, p. 5 и Table 2, p. 6)",part2,False
+S146,5,yes,"да (AIAS Wang & Wang / Akkaya et al., 2021, α = 0.94; WEMWBS-7 Tennant / Demirtaş & Baytemir, 2019, α = 0.84, p. 5)",part2,False
+S146,6,yes,"да (включён пункт проверки внимания, 15 респондентов удалены, p. 4)",part2,False
+S226,1,no,"нет (удобная выборка через Wenjuanxing, явно указано в Limitations, p. 8)",part2,False
+S226,2,unclear,"неясно (число приглашённых и доля отклика не указаны, только итоговые N = 514, pp. 3, 5)",part2,False
+S226,3,no,"нет (4-пунктовая модификация 5-пунктовой DAI Morales-García et al., 2024 с удалением 1 пункта и сменой шкалы на согласие без отдельной опубликованной валидации, p. 4)",part2,False
+S226,4,yes,"да (α = 0.725, p. 4 и Table 2, p. 6)",part2,False
+S226,5,yes,"да (адаптация валидированной GASE van Zyl et al., 2022; CFA в исследовании CFI = 0.989, α = 0.807, p. 3)",part2,False
+S226,6,no,"нет (проверки внимания и отсев недобросовестных ответов не описаны, указано лишь отсутствие пропусков в Wenjuanxing, p. 5)",part2,False
+S149,1,no,"нет (онлайн-набор через Wenjuanxing, мессенджеры и преподавателей с вознаграждением 2 юаня, p. 4)",part2,False
+S149,2,unclear,"неясно (открытая онлайн-рассылка без знаменателя приглашённых; из 942 ответов 758 прошли проверки внимания [80,5%], p. 4)",part2,False
+S149,3,yes,"да (ChatGPT Dependency Scale, Ye et al., 2024: EFA и психометрическая валидация описаны в Section 3.2.5, p. 6)",part2,False
+S149,4,yes,"да (α = 0.837, Table 2, p. 7)",part2,False
+S149,5,yes,"да (GSE Schwarzer & Jerusalem / китайские валидации, α = 0.886; SIAS Mattick & Clarke, α = 0.948; MAAS Brown & Ryan / Chen et al., 2012, α = 0.961, pp. 4–7)",part2,False
+S149,6,yes,"да (три встроенных вопроса проверки внимания, исключены 184 из 942 анкет, p. 4)",part2,False
+S179,1,no,"нет (платный онлайн-опрос на панели Wenjuanxing со скринингом эмоционального опыта с ChatGPT, p. 7)",part2,False
+S179,2,unclear,"неясно (знаменатель приглашённых на панели неизвестен; из 567 собранных валидны 466 [82,2%]; сравнение ранних и поздних респондентов не выявило различий, p > .01, но неответившие напрямую не изучались, p. 7)",part2,False
+S179,3,no,"нет (9-пунктовая шкала Emotional Dependence адаптирована по Arntz 2005, Charlton 2002, Wang et al. 2015 без отдельной опубликованной факторной валидации, Table A1, p. 9)",part2,False
+S179,4,yes,"да (α = 0.97, CR = 0.98, Table A3, p. 11)",part2,False
+S179,5,yes,"да (Anxious attachment personality, 6 пунктов адаптированы по валидированным шкалам Lee, 2013 и Mende & Bolton, 2011; α = 0.92, CR = 0.94, Tables A1 и A3, pp. 9, 11)",part2,False
+S179,6,yes,"да (отсев анкет с одинаковыми ответами, проваливших ловушки внимания и слишком быстрым заполнением, с 567 до 466, p. 7)",part2,False
+S170,1,no,"нет (невероятностная удобная выборка, nonprobabilistic convenience sampling через email и WhatsApp, pp. 4, 6)",part2,False
+S170,2,unclear,"неясно (общее число приглашённых студентов и доля отклика не указаны, p. 6)",part2,False
+S170,3,yes,"да (пункты AID по Zhang et al., 2024; в данной опубликованной работе ASAIDAS валидирована на EFA n=338 и CFA n=338, pp. 5–6)",part2,False
+S170,4,yes,"да (α = 0.935, CR rho_c = 0.951, Table 3, p. 6)",part2,False
+S170,5,unclear,"неясно (AS и AST заимствованы из Zhang et al., 2024 внутри новой батареи ASAIDAS с удалением AST1 после CFA; отдельная валидация испаноязычных подшкал вне этого исследования не описана, α = 0.968 и 0.868, pp. 5–6)",part2,False
+S170,6,no,"нет (удалялись лишь пропуски и неполные анкеты; проверки внимания и отсев недобросовестных ответов не описаны, p. 6)",part2,False
+S206,1,unclear,"неясно (указано «selected within the grade-level strata» после скрининга опыта ИИ в одной школе, но не указано, был ли отбор вероятностным или удобным, p. 16)",part2,False
+S206,2,unclear,"неясно (общее число приглашённых/допущенных учеников и доля отклика не указаны, pp. 15–16)",part2,False
+S206,3,yes,"да (11-пунктовая мера Generative AI Dependency на основе валидированной шкалы Goh et al., 2025, адаптированной под английское письмо, pp. 15–16, 21)",part2,False
+S206,4,yes,"да (α = .887, p. 16)",part2,False
+S206,5,unclear,"неясно (указана «20-item English Writing Self-Efficacy measure» с экспертным обзором, однако конкретная исходная шкала и её валидация в тексте прямо не процитированы, pp. 15–16)",part2,False
+S206,6,no,"нет (проверки внимания и отсев недобросовестных ответов не сообщаются, pp. 15–16)",part2,False
+S145,1,no,"нет (явно указана удобная и целенаправленная выборка через рассылки, соцсети и кампус, convenience sampling, p. 9)",part2,False
+S145,2,unclear,"неясно (открытая мультиканальная рассылка без известного числа приглашённых; 965 валидных из 1017 отправленных [94,9%], p. 9)",part2,False
+S145,3,no,"нет (6 пунктов AID адаптированы авторами из разнородных работ по ИИ без отдельной опубликованной факторной валидации именно этой шкалы, pp. 9–10)",part2,False
+S145,4,yes,"да (α = 0.884, CR = 0.912, Table 4, p. 13)",part2,False
+S145,5,unclear,"неясно (4 адаптированных к ИИ-контексту пункта FoMO из предыдущих шкал без отдельной опубликованной валидации адаптации, α = 0.832, pp. 10, 12)",part2,False
+S145,6,yes,"да (пререгистрованный скрининг качества: проверки внимания/логики, однообразные ответы и околонулевая дисперсия, исключены 52 из 1017, pp. 9–10)",part2,False
+S188,1,no,"нет (квотный онлайн-набор через панель Qualtrics без вероятностного отбора, pp. 3–4)",part2,False
+S188,2,unclear,"неясно (онлайн-панель с квотой 4115 и фильтрацией до 3134 с опытом романтического ИИ; знаменатель приглашённых и доля отклика не указаны, pp. 3–4)",part2,False
+S188,3,no,"нет (шкала Problematic AI Use адаптирована из PPCS-6 Bőthe et al., 2021 без отдельной опубликованной психометрической валидации ИИ-версии, p. 4)",part2,False
+S188,4,yes,"да (α = .94, ω = .96, p. 4 и Table 1, p. 5)",part2,False
+S188,5,yes,"да (CES-D 8 Turvey et al., 1999, α = .85, ω = .88; SIAS-6 Peters et al., 2012, α = .88, ω = .90, Table 1, p. 5)",part2,False
+S188,6,yes,"да (проверки внимания, отсев straight-lining, reCAPTCHA и метаданные от ботов, p. 4)",part2,False
+S174,1,no,"нет (удобный опрос студентов в 5 саудовских университетах, вероятностная выборка не описана, p. 5)",part2,False
+S174,2,yes,"да (распределено 920 анкет, включено в анализ 750 — отклик 81,5%, p. 5)",part2,False
+S174,3,no,"нет (использована адаптация шкалы микроблогов MEUS Huo et al. [34] под LLM без отдельной опубликованной валидации LLM-версии, p. 5)",part2,False
+S174,4,yes,"да (W&HP α = 0.933, TM&P α = 0.965, SC α = 0.858, Table 1, p. 7)",part2,False
+S174,5,yes,"да (DASS-21 Lovibond & Lovibond [35], α = 0.960–0.971, pp. 5–7)",part2,False
+S174,6,no,"нет (исключались лишь неполные анкеты и нерегулярные пользователи LLM; проверки внимания и отсев недобросовестных ответов не описаны, p. 5)",part2,False
+S191,1,no,"нет (пропорциональная удобная выборка через общественную организацию среди студентов и молодых специалистов, proportionate convenience sampling, Section 2.3, p. 139 / PDF p. 2)",part2,False
+S191,2,yes,"да (распределено 1412 анкет, возвращено 1236, в анализ вошли 1200 — эффективный отклик 85,0%, Sections 2.3 и 3.1, pp. 139–140 / PDF pp. 2–3)",part2,False
+S191,3,no,"нет (6-пунктовая шкала эмоциональной привязанности к ИИ адаптирована по разнородным источникам [Kasturiratna & Hartanto 2025; Pitardi & Marriott 2021; Youn & Jin 2021] без отдельной опубликованной валидации этой адаптации; CFA выполнена в настоящем исследовании, pp. 139–141)",part2,False
+S191,4,yes,"да (α = 0.89, также ω и CR в диапазоне 0.84–0.91, Sections 3.2–3.3 и Table 2, pp. 140–141 / PDF pp. 3–4)",part2,False
+S191,5,yes,"да (Subjective loneliness — 8 пунктов из валидированной UCLA Loneliness Scale Version 3 [Russell, 1996]; α = 0.91, CFA CFI = 0.962, AVE ≥ 0.51, Sections 2.5, 3.2–3.3 и Table 2, pp. 139–141)",part2,False
+S191,6,yes,"да (проведён скрининг на полноту заполнения и проверки внимания с исключением 36 из 1236 анкет, Section 2.3, p. 139 / PDF p. 2)",part2,False
+S144,1,unclear,"неясно (тезисы постерного доклада: способ формирования выборки и процедура рекрутинга не описаны, p. 28)",part2,False
+S144,2,unclear,"неясно (общее число приглашённых и доля отклика не указаны; сообщено только «295 valid participants», p. 28)",part2,False
+S144,3,no,"нет (адаптированный авторский опросник на базе Internet Addiction Test и UCLA Loneliness Scale без опубликованной психометрической валидации, p. 28)",part2,False
+S144,4,unclear,"неясно (указано одно значение α = 0.90 без уточнения, относится ли оно к шкале AI Dependency, к Social Dissatisfaction или к общей батарее, p. 28)",part2,False
+S144,5,unclear,"неясно (адаптированные пункты из валидированной UCLA Loneliness Scale, однако состав пунктов и отдельная надёжность/валидность подшкалы в тезисах не раскрыты, p. 28)",part2,False
+S144,6,unclear,"неясно (упомянуты «295 valid participants», но наличие проверок внимания или критериев отсева недобросовестных ответов в тезисах не описано, p. 28)",part2,False
+S186,1,no,"нет (удобная онлайн-выборка через соцсети, преимущественно WeChat [83,8%], с концентрацией 74,8% респондентов в одной провинции Шаньдун, секция Participants and procedure)",part2,False
+S186,2,unclear,"неясно (открытая онлайн-ссылка без известного знаменателя приглашённых и числа просмотров; получено 1200 анкет, 1160 пользователей ГИИ, 1045 после отсева; процент отклика не вычислялся, секция Participants and procedure)",part2,False
+S186,3,no,"нет (из 7-пунктовой шкалы Jiang & Wang, 2026 в данной выборке удалены 2 пункта с нагрузкой 0.47; авторы прямо отмечают необходимость подтверждения полученной 5-пунктовой версии на независимой выборке, а библиография источника Jiang & Wang в XML не приведена, секции Measures и Limitations)",part2,False
+S186,4,yes,"да (α = 0.89, ω = 0.89, CR = 0.89, AVE = 0.61, Table 1, секция Measures)",part2,False
+S186,5,unclear,"неясно (сокращённые адаптированные под ГИИ шкалы: FOMO 3 п. [α = 0.89] и Impulsivity 2 п. [α = 0.78, отброшен обратный пункт; узкий охват конструкта] по Jiang & Wang, 2026; SRL 3 п. переформулированы из OSLQ Barnard et al., 2009 [α = 0.82]; CFA подтверждена в этой выборке, но независимой валидации 2–3-пунктовых форм недостаточно, секции Measures и Limitations)",part2,False
+S186,6,yes,"да (включённых пунктов проверки внимания не было, однако проведён систематический отсев 115 инвариантных/сверхбыстрых ответов [9,9%]: нулевой внутрииндивидуальный SD по 41 пункту и медиана времени < 2 с/пункт, секция Participants and procedure)",part2,False
+S193,1,no,"нет (удобная выборка доступных автору студентов программы ELT одного университета, convenience sampling, p. 11 / PDF p. 12)",part2,False
+S193,2,unclear,"неясно (общее число приглашённых студентов и процент отклика не приведены, указан только итоговый объём N = 201, pp. 11–12)",part2,False
+S193,3,yes,"да (DAI Morales-García et al., 2024; опубликованная валидированная турецкая адаптация Savaş, 2024, pp. 12, 22 / PDF pp. 13, 23)",part2,False
+S193,4,unclear,"неясно (коэффициенты внутренней согласованности α или ω в данной выборке N = 201 не приведены ни для одной шкалы, указана лишь ссылка на адаптацию Savaş, 2024, pp. 12–15)",part2,False
+S193,5,yes,"да (Academic Procrastination Scale – Short Form, McCloskey, 2011; турецкая валидированная версия Balkıs & Duru, 2022 [в тексте указано 2021], pp. 12, 20 / PDF pp. 13, 21)",part2,False
+S193,6,unclear,"неясно (указан скрининг пропусков и одномерных выбросов |z| ± 3.29, p. 13 / PDF p. 14; проверки внимания или отсев недобросовестных ответов не описаны)",part2,False
+S129,1,no,"нет (невероятностная удобная выборка студентов педагогических специальностей одного университета Эквадора, muestreo no probabilístico por conveniencia, p. 175 / PDF p. 5)",part2,False
+S129,2,yes,"да (из целевой совокупности 1229 студентов приняли участие 1101 — покрытие 89,6%, p. 175 / PDF p. 5)",part2,False
+S129,3,yes,"да (DIA Morales-García et al., 2024 имеет опубликованную психометрическую валидацию в испаноязычной университетской выборке [Перу], хотя в Discusión p. 188 отмечено отсутствие формальной локальной валидации на эквадорской популяции, pp. 176, 188 / PDF pp. 6, 18)",part2,False
+S129,4,yes,"да (ω = 0.80 в данной выборке, p. 176 / PDF p. 6)",part2,False
+S129,5,yes,"да (EAPESA Palenzuela, 1983, психометрически валидирована в эквадорской университетской выборке Regatto-Bonifaz et al., 2023; в данной выборке ω = 0.91, p. 175 / PDF p. 5)",part2,False
+S129,6,unclear,"неясно (упомянуто исключение анкет без согласия, неполных или с «несогласованными ответами» [respuestas inconsistentes], p. 175 / PDF p. 5, однако проверки внимания и конкретные правила/число исключённых не описаны)",part2,False
+S215,1,no,"нет (удобный платный онлайн-набор англоязычных студентов — регулярных пользователей ГИИ через платформу Prolific, Section 2.1, pp. 7–8)",part2,False
+S215,2,unclear,"неясно (открытый набор на Prolific без известного числа приглашённых; из 248 перешедших к исследованию полностью завершили опрос 207 [83,5%], отличия незавершивших не анализировались, Section 2.1, p. 8)",part2,False
+S215,3,unclear,"неясно (PGAIUS адаптирована Kırcaburun & Özdemir, 2026 по B. Hu et al., 2023; GAIDS — Liu et al., 2026 по Acosta-Enriquez et al., 2025; оба источника 2026 г. — эмпирические статьи, хотя в данной работе проведены CFA [AVE = 0.54 / 0.68, CR = 0.87 / 0.91] и оценка инвариантности, Sections 2.2, 3.2–3.3, pp. 9–10, 27–28)",part2,False
+S215,4,yes,"да (в англоязычной выборке: PGAIUS α = 0.88, ω = 0.88; GAIDS α = 0.92, ω = 0.92, Section 2.2, p. 9)",part2,False
+S215,5,yes,"да (Academic Anxiety Scale, Liu et al., 2026 по валидированной шкале Cassady [Finch et al., 2024]; в англоязычной выборке α = 0.86, ω = 0.86, AVE = 0.51, CR = 0.86, Section 2.2, pp. 10, 27)",part2,False
+S215,6,no,"нет (явно указано отсутствие пунктов проверки внимания и критерия исключения по скорости в англоязычной выборке; проверка 8 случаев с ≥15 одинаковыми ответами выполнена лишь post hoc в анализе чувствительности, Sections 2.1 и 3.4, pp. 8, 17, 24)",part2,False
+S183,1,unclear,"неясно (заявлена техника «random sampling», однако основа выборки, список вузов и механизм случайного отбора при онлайн-анкетировании не раскрыты, p. 44 / PDF p. 12)",part2,False
+S183,2,unclear,"неясно (общее число приглашённых студентов и доля отклика не указаны, приведено только 450 валидных анкет, p. 44 / PDF p. 12)",part2,False
+S183,3,no,"нет (авторский 16-пунктовый блок Problematic Generative AI Use разработан для данного исследования; проведены только экспертная оценка и EFA на этой же выборке без опубликованной внешней валидации, pp. 46–50 / PDF pp. 14–18)",part2,False
+S183,4,yes,"да (α = 0.915, Table 5, p. 49 / PDF p. 17)",part2,False
+S183,5,no,"нет (блоки Academic Stress [12 п.] и Mental Health [21 п.] сконструированы авторами для настоящего опросника без ссылки на валидированные психометрические шкалы; выполнена только EFA и α [0.915 и 0.782] в этой же выборке, pp. 46–50 / PDF pp. 14–18)",part2,False
+S183,6,unclear,"неясно (упомянуто удаление анкет с существенными пропусками, p. 44 / PDF p. 12; проверки внимания или отсев недобросовестных ответов не описаны)",part2,False
+S217,1,yes,"да (пропорциональная стратифицированная случайная выборка по официальным спискам классов из всех 30 параллелей 10-го класса школы [N популяции = 1302], p. 716 / PDF p. 3)",part2,False
+S217,2,unclear,"неясно (указан только целевой и итоговый объём N = 345 по формуле Словина; число отказов, замещений и доля согласий родителей несовершеннолетних учащихся не сообщаются, p. 716 / PDF p. 3)",part2,False
+S217,3,yes,"да (AIDep-22 Wu et al., 2026 — опубликованная разработка и валидация шкалы [Frontiers in Psychology 16: 1725393], хотя в филиппинской подростковой выборке факторная структура не проверялась, pp. 716, 722)",part2,False
+S217,4,unclear,"неясно (α = .951 указана только по результатам пилота на 79 учащихся другой школы [Banisilan NHS], а надёжность в основной выборке N = 345 не приведена, p. 716 / PDF p. 3)",part2,False
+S217,5,yes,"да (AMAS Hopko et al., 2003 — валидированная шкала тревожности по математике; пилотное α = .846, в основной выборке α не сообщено, pp. 716, 722)",part2,False
+S217,6,no,"нет (проверки внимания и отсев недобросовестных ответов не описаны; упомянуто лишь «data were checked, encoded, and analyzed», p. 716 / PDF p. 3)",part2,False
+S138,1,no,"нет (невероятностный добровольный онлайн-набор студентов одного факультета медсестринского дела через университетскую почту и официальные чаты WhatsApp/Telegram, Section 4.3, p. 3)",part2,False
+S138,2,unclear,"неясно (общая численность студентов факультета и знаменатель приглашённых не указаны, сообщено лишь N = 633 при расчётном минимуме 240/601, Sections 4.2–4.3, p. 3)",part2,False
+S138,3,yes,"да (ROCS-NS Elzeky & Shahine, 2025, Nurse Education in Practice 91: 104696 — опубликованная SEM-валидация шкалы [CR/CFI/S-CVI = 0.89, α = 0.94, ICC = 0.90], Sections 4.4 Tool II и References [23], pp. 3, 10)",part2,False
+S138,4,unclear,"неясно (в Section 4.4 Tool II приведены психометрические показатели ROCS-NS [α = 0.94] из публикации-разработки [23], тогда как отдельное значение α/ω для данной выборки N = 633 в тексте не приведено, в отличие от SDLI, PSI-20 и GASE; Supporting Table S1 в PDF не включена, pp. 3–4, 11)",part2,False
+S138,5,yes,"да (GASE 4-item Nielsen et al., 2018 с переводом/адаптацией по Beaton et al. и подтверждением CFA в этой выборке [CFI = 1.000, RMSEA = 0.000, α = 0.919], Section 4.4 Tool V, p. 4)",part2,False
+S138,6,no,"нет (проверки внимания и отсев недобросовестных ответов не описаны; использовались лишь обязательные поля против пропусков и проверка одномерных выбросов |z| > 3.29, Sections 4.3, 4.5, 5.1, pp. 3–4, 6)",part2,False
+S184,1,no,"нет (целенаправленная удобная выборка с квотным контролем по 4 регионам Китая, purposive convenience sampling with quota control, секция Sample and procedure)",part2,False
+S184,2,unclear,"неясно (открытый онлайн-опрос через преподавателей в Wenjuanxing без известного знаменателя приглашённых; из 1194 отправленных анкет в анализ вошли 1012 валидных [84,8%], секция Sample and procedure)",part2,False
+S184,3,no,"нет (адаптированная 6-пунктовая шкала Zhong et al., 2024 с расширением референта с ChatGPT на генеративный ИИ без отдельной внешней валидации этой адаптации, на что авторы прямо указывают в Limitations; CFA подтверждена в этой выборке [AVE = 0.528, CR = 0.870], секции Measures, Measurement model и Limitations)",part2,False
+S184,4,yes,"да (α = 0.868, CR = 0.870, секция Measures и Table 3)",part2,False
+S184,5,unclear,"неясно (SAWSES Mitchell et al., 2021 переведена авторами на китайский и прошла CFA только здесь [α = 0.928]; AEQ-AA Zhao & Cai, 2012 валидирована [α = 0.929], но инструкция переориентирована на академическое письмо; TES Gao et al., 2017 создана для школьников и перенесена на студентов [α = 0.937]; в Limitations авторы отмечают необходимость дальнейшей валидации всех этих адаптаций)",part2,False
+S184,6,yes,"да (исключены 182 из 1194 анкет со временем заполнения менее 3 минут или выбором одного и того же варианта ответа по всем пунктам, секция Sample and procedure)",part2,False
+S164,1,,,part2,False
+S164,2,,,part2,False
+S164,3,,,part2,False
+S164,4,,,part2,False
+S164,5,,,part2,False
+S164,6,,,part2,False
+S221,1,,,part2,False
+S221,2,,,part2,False
+S221,3,,,part2,False
+S221,4,,,part2,False
+S221,5,,,part2,False
+S221,6,,,part2,False
+S158,1,,,part2,False
+S158,2,,,part2,False
+S158,3,,,part2,False
+S158,4,,,part2,False
+S158,5,,,part2,False
+S158,6,,,part2,False
+S227,1,,,part2,False
+S227,2,,,part2,False
+S227,3,,,part2,False
+S227,4,,,part2,False
+S227,5,,,part2,False
+S227,6,,,part2,False
+S137,1,,,part2,False
+S137,2,,,part2,False
+S137,3,,,part2,False
+S137,4,,,part2,False
+S137,5,,,part2,False
+S137,6,,,part2,False
+S135,1,,,part2,False
+S135,2,,,part2,False
+S135,3,,,part2,False
+S135,4,,,part2,False
+S135,5,,,part2,False
+S135,6,,,part2,False
+S208,1,,,part2,False
+S208,2,,,part2,False
+S208,3,,,part2,False
+S208,4,,,part2,False
+S208,5,,,part2,False
+S208,6,,,part2,False
+S161,1,,,part2,False
+S161,2,,,part2,False
+S161,3,,,part2,False
+S161,4,,,part2,False
+S161,5,,,part2,False
+S161,6,,,part2,False
+S162,1,,,part2,False
+S162,2,,,part2,False
+S162,3,,,part2,False
+S162,4,,,part2,False
+S162,5,,,part2,False
+S162,6,,,part2,False
+S197,1,,,part2,False
+S197,2,,,part2,False
+S197,3,,,part2,False
+S197,4,,,part2,False
+S197,5,,,part2,False
+S197,6,,,part2,False
+S210,1,,,part2,False
+S210,2,,,part2,False
+S210,3,,,part2,False
+S210,4,,,part2,False
+S210,5,,,part2,False
+S210,6,,,part2,False
+S143,1,,,part2,False
+S143,2,,,part2,False
+S143,3,,,part2,False
+S143,4,,,part2,False
+S143,5,,,part2,False
+S143,6,,,part2,False
+S167,1,,,part2,False
+S167,2,,,part2,False
+S167,3,,,part2,False
+S167,4,,,part2,False
+S167,5,,,part2,False
+S167,6,,,part2,False
+S199,1,,,part2,False
+S199,2,,,part2,False
+S199,3,,,part2,False
+S199,4,,,part2,False
+S199,5,,,part2,False
+S199,6,,,part2,False
+S189,1,,,part2,False
+S189,2,,,part2,False
+S189,3,,,part2,False
+S189,4,,,part2,False
+S189,5,,,part2,False
+S189,6,,,part2,False
+S205,1,,,part2,False
+S205,2,,,part2,False
+S205,3,,,part2,False
+S205,4,,,part2,False
+S205,5,,,part2,False
+S205,6,,,part2,False
+S130,1,,,part2,False
+S130,2,,,part2,False
+S130,3,,,part2,False
+S130,4,,,part2,False
+S130,5,,,part2,False
+S130,6,,,part2,False
+S175,1,,,part2,False
+S175,2,,,part2,False
+S175,3,,,part2,False
+S175,4,,,part2,False
+S175,5,,,part2,False
+S175,6,,,part2,False
+S178,1,,,part2,False
+S178,2,,,part2,False
+S178,3,,,part2,False
+S178,4,,,part2,False
+S178,5,,,part2,False
+S178,6,,,part2,False
+S151,1,,,part2,False
+S151,2,,,part2,False
+S151,3,,,part2,False
+S151,4,,,part2,False
+S151,5,,,part2,False
+S151,6,,,part2,False
+S207,1,,,part2,False
+S207,2,,,part2,False
+S207,3,,,part2,False
+S207,4,,,part2,False
+S207,5,,,part2,False
+S207,6,,,part2,False
+S222,1,,,part2,False
+S222,2,,,part2,False
+S222,3,,,part2,False
+S222,4,,,part2,False
+S222,5,,,part2,False
+S222,6,,,part2,False
+S216,1,,,part2,False
+S216,2,,,part2,False
+S216,3,,,part2,False
+S216,4,,,part2,False
+S216,5,,,part2,False
+S216,6,,,part2,False
+S194,1,,,part2,False
+S194,2,,,part2,False
+S194,3,,,part2,False
+S194,4,,,part2,False
+S194,5,,,part2,False
+S194,6,,,part2,False
+S212,1,,,part2,False
+S212,2,,,part2,False
+S212,3,,,part2,False
+S212,4,,,part2,False
+S212,5,,,part2,False
+S212,6,,,part2,False
+S152,1,,,part2,False
+S152,2,,,part2,False
+S152,3,,,part2,False
+S152,4,,,part2,False
+S152,5,,,part2,False
+S152,6,,,part2,False
+S172,1,,,part2,False
+S172,2,,,part2,False
+S172,3,,,part2,False
+S172,4,,,part2,False
+S172,5,,,part2,False
+S172,6,,,part2,False
+S133,1,,,part2,False
+S133,2,,,part2,False
+S133,3,,,part2,False
+S133,4,,,part2,False
+S133,5,,,part2,False
+S133,6,,,part2,False
+S228,1,,,part2,False
+S228,2,,,part2,False
+S228,3,,,part2,False
+S228,4,,,part2,False
+S228,5,,,part2,False
+S228,6,,,part2,False
+S157,1,,,part2,False
+S157,2,,,part2,False
+S157,3,,,part2,False
+S157,4,,,part2,False
+S157,5,,,part2,False
+S157,6,,,part2,False
+S225,1,,,part2,False
+S225,2,,,part2,False
+S225,3,,,part2,False
+S225,4,,,part2,False
+S225,5,,,part2,False
+S225,6,,,part2,False
+S201,1,,,part2,False
+S201,2,,,part2,False
+S201,3,,,part2,False
+S201,4,,,part2,False
+S201,5,,,part2,False
+S201,6,,,part2,False
+S203,1,,,part2,False
+S203,2,,,part2,False
+S203,3,,,part2,False
+S203,4,,,part2,False
+S203,5,,,part2,False
+S203,6,,,part2,False
+S155,1,,,part2,False
+S155,2,,,part2,False
+S155,3,,,part2,False
+S155,4,,,part2,False
+S155,5,,,part2,False
+S155,6,,,part2,False
+S141,1,,,part2,False
+S141,2,,,part2,False
+S141,3,,,part2,False
+S141,4,,,part2,False
+S141,5,,,part2,False
+S141,6,,,part2,False
+S196,1,,,part2,False
+S196,2,,,part2,False
+S196,3,,,part2,False
+S196,4,,,part2,False
+S196,5,,,part2,False
+S196,6,,,part2,False
+S218,1,,,part2,False
+S218,2,,,part2,False
+S218,3,,,part2,False
+S218,4,,,part2,False
+S218,5,,,part2,False
+S218,6,,,part2,False
+S219,1,,,part2,False
+S219,2,,,part2,False
+S219,3,,,part2,False
+S219,4,,,part2,False
+S219,5,,,part2,False
+S219,6,,,part2,False
+S229,1,,,part2,False
+S229,2,,,part2,False
+S229,3,,,part2,False
+S229,4,,,part2,False
+S229,5,,,part2,False
+S229,6,,,part2,False
+S195,1,,,part2,False
+S195,2,,,part2,False
+S195,3,,,part2,False
+S195,4,,,part2,False
+S195,5,,,part2,False
+S195,6,,,part2,False
+S198,1,,,part2,False
+S198,2,,,part2,False
+S198,3,,,part2,False
+S198,4,,,part2,False
+S198,5,,,part2,False
+S198,6,,,part2,False
+S202,1,,,part2,False
+S202,2,,,part2,False
+S202,3,,,part2,False
+S202,4,,,part2,False
+S202,5,,,part2,False
+S202,6,,,part2,False
+S171,1,,,part2,False
+S171,2,,,part2,False
+S171,3,,,part2,False
+S171,4,,,part2,False
+S171,5,,,part2,False
+S171,6,,,part2,False
+S168,1,,,part2,False
+S168,2,,,part2,False
+S168,3,,,part2,False
+S168,4,,,part2,False
+S168,5,,,part2,False
+S168,6,,,part2,False
+S132,1,,,part2,False
+S132,2,,,part2,False
+S132,3,,,part2,False
+S132,4,,,part2,False
+S132,5,,,part2,False
+S132,6,,,part2,False
+S150,1,,,part2,False
+S150,2,,,part2,False
+S150,3,,,part2,False
+S150,4,,,part2,False
+S150,5,,,part2,False
+S150,6,,,part2,False
+S185,1,,,part2,False
+S185,2,,,part2,False
+S185,3,,,part2,False
+S185,4,,,part2,False
+S185,5,,,part2,False
+S185,6,,,part2,False
+S182,1,,,part2,False
+S182,2,,,part2,False
+S182,3,,,part2,False
+S182,4,,,part2,False
+S182,5,,,part2,False
+S182,6,,,part2,False
+S156,1,,,part2,False
+S156,2,,,part2,False
+S156,3,,,part2,False
+S156,4,,,part2,False
+S156,5,,,part2,False
+S156,6,,,part2,False
+S223,1,,,part2,False
+S223,2,,,part2,False
+S223,3,,,part2,False
+S223,4,,,part2,False
+S223,5,,,part2,False
+S223,6,,,part2,False
+S147,1,,,part2,False
+S147,2,,,part2,False
+S147,3,,,part2,False
+S147,4,,,part2,False
+S147,5,,,part2,False
+S147,6,,,part2,False
+S224,1,,,part2,False
+S224,2,,,part2,False
+S224,3,,,part2,False
+S224,4,,,part2,False
+S224,5,,,part2,False
+S224,6,,,part2,False
+S231,1,,,part2,False
+S231,2,,,part2,False
+S231,3,,,part2,False
+S231,4,,,part2,False
+S231,5,,,part2,False
+S231,6,,,part2,False
+S187,1,,,part2,False
+S187,2,,,part2,False
+S187,3,,,part2,False
+S187,4,,,part2,False
+S187,5,,,part2,False
+S187,6,,,part2,False
+S204,1,,,part2,False
+S204,2,,,part2,False
+S204,3,,,part2,False
+S204,4,,,part2,False
+S204,5,,,part2,False
+S204,6,,,part2,False
+S128,1,,,part2,False
+S128,2,,,part2,False
+S128,3,,,part2,False
+S128,4,,,part2,False
+S128,5,,,part2,False
+S128,6,,,part2,False
+S200,1,,,part2,False
+S200,2,,,part2,False
+S200,3,,,part2,False
+S200,4,,,part2,False
+S200,5,,,part2,False
+S200,6,,,part2,False
+S153,1,,,part2,False
+S153,2,,,part2,False
+S153,3,,,part2,False
+S153,4,,,part2,False
+S153,5,,,part2,False
+S153,6,,,part2,False
+S163,1,,,part2,False
+S163,2,,,part2,False
+S163,3,,,part2,False
+S163,4,,,part2,False
+S163,5,,,part2,False
+S163,6,,,part2,False
+S154,1,,,part2,False
+S154,2,,,part2,False
+S154,3,,,part2,False
+S154,4,,,part2,False
+S154,5,,,part2,False
+S154,6,,,part2,False
+S192,1,,,part2,False
+S192,2,,,part2,False
+S192,3,,,part2,False
+S192,4,,,part2,False
+S192,5,,,part2,False
+S192,6,,,part2,False
+S140,1,,,part2,False
+S140,2,,,part2,False
+S140,3,,,part2,False
+S140,4,,,part2,False
+S140,5,,,part2,False
+S140,6,,,part2,False
+S214,1,,,part2,False
+S214,2,,,part2,False
+S214,3,,,part2,False
+S214,4,,,part2,False
+S214,5,,,part2,False
+S214,6,,,part2,False
+S159,1,,,part2,False
+S159,2,,,part2,False
+S159,3,,,part2,False
+S159,4,,,part2,False
+S159,5,,,part2,False
+S159,6,,,part2,False
+S173,1,,,part2,False
+S173,2,,,part2,False
+S173,3,,,part2,False
+S173,4,,,part2,False
+S173,5,,,part2,False
+S173,6,,,part2,False
+S169,1,,,part2,False
+S169,2,,,part2,False
+S169,3,,,part2,False
+S169,4,,,part2,False
+S169,5,,,part2,False
+S169,6,,,part2,False
+S136,1,,,part2,False
+S136,2,,,part2,False
+S136,3,,,part2,False
+S136,4,,,part2,False
+S136,5,,,part2,False
+S136,6,,,part2,False
+S148,1,,,part2,False
+S148,2,,,part2,False
+S148,3,,,part2,False
+S148,4,,,part2,False
+S148,5,,,part2,False
+S148,6,,,part2,False
+S213,1,,,part2,False
+S213,2,,,part2,False
+S213,3,,,part2,False
+S213,4,,,part2,False
+S213,5,,,part2,False
+S213,6,,,part2,False
+S211,1,,,part2,False
+S211,2,,,part2,False
+S211,3,,,part2,False
+S211,4,,,part2,False
+S211,5,,,part2,False
+S211,6,,,part2,False
+S181,1,,,part2,False
+S181,2,,,part2,False
+S181,3,,,part2,False
+S181,4,,,part2,False
+S181,5,,,part2,False
+S181,6,,,part2,False
+S230,1,,,part2,False
+S230,2,,,part2,False
+S230,3,,,part2,False
+S230,4,,,part2,False
+S230,5,,,part2,False
+S230,6,,,part2,False
+S142,1,,,part2,False
+S142,2,,,part2,False
+S142,3,,,part2,False
+S142,4,,,part2,False
+S142,5,,,part2,False
+S142,6,,,part2,False
+S209,1,,,part2,False
+S209,2,,,part2,False
+S209,3,,,part2,False
+S209,4,,,part2,False
+S209,5,,,part2,False
+S209,6,,,part2,False
+S131,1,,,part2,False
+S131,2,,,part2,False
+S131,3,,,part2,False
+S131,4,,,part2,False
+S131,5,,,part2,False
+S131,6,,,part2,False
+S190,1,,,part2,False
+S190,2,,,part2,False
+S190,3,,,part2,False
+S190,4,,,part2,False
+S190,5,,,part2,False
+S190,6,,,part2,False

@@ -1,0 +1,16 @@
+pubmed: 433 records
+europepmc: 366 records
+openalex: 4259 records
+openalex_non_en: 105 records
+s2: 2646 records
+crossref: 1395 records
+datacite: 2103 records
+openaire: FAILED HTTPStatusError("Client error '405 Method Not Allowed' for url 'https://api.openaire.eu/graph/v1/researchProducts?search=%22AI+dependence%22+OR+%22AI+dependency%22+OR+%22AI+addiction%22+OR+%22artificial+intelligence+dependence%22+OR+%22artificial+intelligence+addiction%22&type=publication&pageSize=100&cursor=%2A'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/405")
+core: 411 records
+citations: 840 records
+pubmed_att: 13 records
+europepmc_att: 15 records
+openalex_att: 111 records
+s2_att: 54 records
+scopus: FAILED HTTPStatusError("Client error '403 Forbidden' for url 'https://api.elsevier.com/content/search/scopus?query=TITLE-ABS-KEY%28%22AI+addiction%22+OR+%22AI+dependence%22+OR+%22AI+dependency%22+OR+%22dependence+on+AI%22+OR+%22dependency+on+AI%22+OR+%22addiction+to+AI%22+OR+%22problematic+AI+use%22+OR+%22problematic+use+of+AI%22+OR+%22excessive+AI+use%22+OR+%22excessive+use+of+AI%22+OR+%22compulsive+AI+use%22+OR+%22compulsive+use+of+AI%22+OR+%22addictive+AI+use%22+OR+%22addictive+use+of+AI%22+OR+%22AI+use+disorder%22+OR+%22problematic+AI+usage%22+OR+%22excessive+AI+usage%22+OR+%22compulsive+AI+usage%22+OR+%22addictive+AI+usage%22+OR+%22artificial+intelligence+addiction%22+OR+%22artificial+intelligence+dependence%22+OR+%22artificial+intelligence+dependency%22+OR+%22dependence+on+artificial+intelligence%22+OR+%22dependency+on+artificial+intelligence%22+OR+%22addiction+to+artificial+intelligence%22+OR+%22problematic+artificial+intelligence+use%22+OR+%22problematic+use+of+artificial+intelligence%22+OR+%22excessive+artificial+intelligence+use%22+OR+%22excessive+use+of+artificial+intelligence%22+OR+%22compulsive+artificial+intelligence+use%22%29&count=25&cursor=%2A&view=STANDARD'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403")
+eric: 84 records

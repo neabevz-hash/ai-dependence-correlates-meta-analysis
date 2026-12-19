@@ -9,7 +9,10 @@ S5_excluded.md      - reports excluded at full text (database search and citatio
 S6_samples.md       - characteristics of the included samples and the reports of each study
 S7_effects.md       - every extracted zero-order association (forms/effects.csv)
 S8_rob.md           - risk of bias (six AXIS-based items) per sample
-S9_analyses.md      - pooled r by scale type, moderators, sensitivity analyses, leave-one-study-out, small-study effects
+S9_analyses.md      - pooled tables, pooled r by scale type, moderators (BH), sensitivity, leave-one-study-out,
+                      small-study effects, without the DAI, within-sample pairs, retrieval route
+S10_agreement.md    - second and third human coders: agreement, consensus changes, sign check
+Revision sections (update search, consensus, new analyses): supplement_revision.py.
 Template: papers/misophonia-prevalence/manuscript/make_supplement.py.
 
 Run: .venv/Scripts/python.exe -I papers/ai-dependence-correlates/manuscript/make_supplement.py
@@ -33,6 +36,7 @@ sys.path.insert(0, str(HERE))
 from make_tables import LABEL, TYPE  # noqa: E402
 sys.path.insert(0, str(PAPER / "extraction"))
 from finalize import AUTHOR_FIX  # noqa: E402
+import supplement_revision as SR  # noqa: E402
 
 REASON_TEXT = {"no_eligible_correlate": "no correlate from the dictionary", "E5_design": "design (review, qualitative, other)",
                "E1_no_dependence_measure": "no measure of AI dependence", "E4_no_zero_order": "no zero-order association",
@@ -126,40 +130,57 @@ def s1() -> str:
           "in the set.",
           f"- New records: {fmt(ch['new_unique_records'])}; with an AI term within 60 characters of a dependence term in the "
           f"title or abstract: {ch['new_with_condition_term_in_title_or_abstract']} (assessed at full text); included: 0."]
+    L += SR.s1_revision(SOURCES)
     return "\n".join(L) + "\n"
 
 
 def s2() -> str:
     inst = list(csv.DictReader((PAPER / "extraction" / "instruments.csv").open(encoding="utf-8")))
     ment = list(csv.DictReader((PAPER / "extraction" / "instrument_mentions.csv").open(encoding="utf-8")))
-    drafts = {d["conv_id"]: d["codes"] for d in jl(PAPER / "extraction" / "llm" / "types_2026-10-17.jsonl")}
+    use = {u["exposure_family"]: u for u in csv.DictReader((RES / "revision" / "instrument_use.csv").open(encoding="utf-8"))}
+    samples = {x["sample_id"]: x for x in csv.DictReader((PAPER / "forms" / "samples.csv").open(encoding="utf-8"))}
+    reports = defaultdict(set)
+    for e in csv.DictReader((PAPER / "forms" / "effects.csv").open(encoding="utf-8")):
+        for rid in re.findall(r"R\d{4}", samples[e["sample_id"]]["report_ids"]):
+            reports[e["exposure_family"]].add(rid)
+    drafts = {}
+    for f in sorted((PAPER / "extraction" / "llm").glob("types_*.jsonl")):
+        drafts.update({d["conv_id"]: d["codes"] for d in jl(f)})
     sys.path.insert(0, str(PAPER / "extraction"))
     from instrument_families import FAMILIES
     label = {f: (lab, doi) for f, lab, doi, _ in FAMILIES}
-    by_fam = defaultdict(list)
-    for m in ment:
-        by_fam[m["family"]].append(m)
+    mname = {}
+    for m_ in ment:
+        mname.setdefault(m_["family"], m_["name"])
     parts = defaultdict(list)
     for r in inst:
         parts[r["family"]].append(r)
+    star = lambda r: "*" if "consensus" in r["decided_by"] else ""  # noqa: E731
+    used = [f for f in parts if f in use]
     L = ["# Supplementary File S2. AI-dependence instruments and their types", "",
          "Type by item content (protocol §13): T1 addiction-type (behavioural-addiction components), T2 functional "
          "dependence (reliance on AI for tasks and thinking), T3 emotional dependence (emotional support, attachment-like "
-         "bond), T4 mixed or unclear. The AI drafted a type for every total score and subscale; the reviewer decided each "
-         f"(changed from the draft: {sum(1 for r in inst if r['type'] != r['draft'])} of {len(inst)} scores). "
-         "Study-specific instruments are listed as ADHOC_<report>.", "",
-         "| Family | Instrument | Development paper | Reports | Evidence | Total score | Subscales (type) |",
-         "| --- | --- | --- | --- | --- | --- | --- |"]
-    order = sorted(parts, key=lambda f: (f.startswith("ADHOC_"), -len(by_fam[f]), f))
-    for f in order:
+         "bond), T4 mixed or unclear. The AI drafted a type for every total score and subscale; R1 decided each. R2 and R3 "
+         "independently typed the 112 families identified when their work began; scores whose type changed after the "
+         "three-way discussion are marked * (28 changes, all listed in Supplement S10); the 12-item CAIDS revision, typed apart "
+         "in the discussion, is also marked. "
+         "Study-specific instruments are listed as ADHOC_<report>. The normative-regard subscale of the AI Attachment Scale "
+         "(politeness toward AI) was not extracted.", "",
+         f"## Families used in the included samples ({len(used)})", "",
+         "| Family | Instrument | Development paper | Samples | Effects | Reports | Evidence | Total score | Subscales (type) |",
+         "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+    for f in sorted(used, key=lambda f: (f.startswith("ADHOC_"), -int(use[f]["samples"]), f)):
         rows = parts[f]
         tot = next(r for r in rows if r["part"] == "total")
-        subs = "; ".join(f"{cell(r['part'])} ({r['type']})" for r in rows if r["part"] != "total") or "none"
-        lab, doi = label.get(f, (cell(by_fam[f][0]["name"]) if by_fam[f] else "", ""))
-        L.append(f"| {f} | {cell(lab)} | {doi or 'NA'} | {', '.join(m['rec_id'] for m in by_fam[f])} | "
-                 f"{drafts.get(f, {}).get('evidence', 'NR')} | {tot['type']} | {subs} |")
-    c = Counter(r["type"] for r in inst if r["part"] == "total")
-    L += ["", "Total scores by type: " + "; ".join(f"{TYPE[t]}: {c[t]}" for t in ("T1", "T2", "T3", "T4")) + "."]
+        subs = "; ".join(f"{cell(r['part'])} ({r['type']}{star(r)})" for r in rows if r["part"] != "total") or "none"
+        lab, doi = label.get(f, (mname.get(f) or f"study-specific ({f.split('_')[1]})", ""))
+        L.append(f"| {f} | {cell(lab)} | {doi or '—'} | {use[f]['samples']} | {use[f]['effects_extracted']} | "
+                 f"{', '.join(sorted(reports[f]))} | {drafts.get(f, {}).get('evidence', 'NR')} | {tot['type']}{star(tot)} | {subs} |")
+    c = Counter(next(r for r in parts[f] if r["part"] == "total")["type"] for f in used)
+    other = sorted(f for f in parts if f not in use)
+    L += ["", "Total scores of the families used, by type: " + "; ".join(f"{TYPE[t]}: {c[t]}" for t in ("T1", "T2", "T3", "T4")) + ".",
+          "", f"Typed but not used in the included samples ({len(other)} families: reports later excluded, or no correlate from "
+          "the dictionary with this instrument): " + ", ".join(other) + "."]
     return "\n".join(L) + "\n"
 
 
@@ -193,7 +214,23 @@ def s4() -> str:
         ("Instrument types (drafts)", "extraction/instrument_types.py (system prompt in the script)", PAPER / "extraction/llm/types_2026-10-17.jsonl"),
         ("Extraction and risk-of-bias drafts", "extraction/extract_prompt.md (tag ai-dependence-extraction-prompt-v1.0)",
          PAPER / "extraction/draft/extract_2026-10-17.jsonl"),
-    ]
+    ] + [(f"Revision: {task}", prompt, PAPER / path) for task, prompt, path in (
+        ("title and abstract, update search, pass 1", "screening/llm_screener_prompt.md (same)", "screening/llm/2026-12-14-update_opus.jsonl"),
+        ("title and abstract, update search, pass 2", "screening/llm_screener_prompt.md (same)", "screening/llm/2026-12-14-update_sonnet.jsonl"),
+        ("full-text proposals, reports obtained for the revision", "fulltext/ft_prompt.md (same)", "fulltext/llm/ft_revision_2026-12-15.jsonl"),
+        ("full-text proposals, reports obtained for the revision (2)", "fulltext/ft_prompt.md (same)", "fulltext/llm/ft_revision_2026-12-15b.jsonl"),
+        ("full-text proposals, update search", "fulltext/ft_prompt.md (same)", "fulltext/llm/ft_update_2026-12-15.jsonl"),
+        ("full-text proposals, update search (2)", "fulltext/ft_prompt.md (same)", "fulltext/llm/ft_update_2026-12-16b.jsonl"),
+        ("full-text proposals, update search (3)", "fulltext/ft_prompt.md (same)", "fulltext/llm/ft_update_2026-12-16c.jsonl"),
+        ("full-text proposals, update search (4)", "fulltext/ft_prompt.md (same)", "fulltext/llm/ft_update_2026-12-16d.jsonl"),
+        ("full-text proposals, author replies", "fulltext/ft_prompt.md (same)", "fulltext/llm/ft_replies_2026-12-16.jsonl"),
+        ("full-text proposals, rule O1", "fulltext/ft_prompt.md (same)", "fulltext/llm/ft_o1_2026-12-18.jsonl"),
+        ("full-text proposals, rule O1 (update search)", "fulltext/ft_prompt.md (same)", "fulltext/llm/ft_o1u_2026-12-18.jsonl"),
+        ("full-text proposals, citation searching", "fulltext/ft_prompt.md (same)", "fulltext/llm/ft_chase_2026-12-18.jsonl"),
+        ("instruments of the added reports", "extraction/instr_prompt.md (same)", "extraction/llm/instr_revision_2026-12-16.jsonl"),
+        ("instrument types (drafts)", "extraction/instrument_types.py (same)", "extraction/llm/types_revision_2026-12-16.jsonl"),
+        ("extraction and risk-of-bias drafts", "extraction/extract_prompt.md (same)", "extraction/draft/extract_revision_2026-12-16.jsonl"),
+        ("extraction, citation searching", "extraction/extract_prompt.md (same)", "extraction/draft/extract_revision2_2026-12-18.jsonl"))]
     a = cal["ai_rule_full_text_unless_both_exclude"]
     L = ["# Supplementary File S4. Use of an AI assistant", "",
          "Claude Opus 5.5 (`claude-opus-5-5`) and, for the second screening pass, Claude Sonnet 5.5 (`claude-sonnet-5-5`), "
@@ -204,7 +241,7 @@ def s4() -> str:
          "| Task | Prompt | Items | Run (UTC) | System prompt SHA-256 (first 16) | Claude Code | Models used |",
          "| --- | --- | --- | --- | --- | --- | --- |"]
     L += [run_row(*r) for r in runs if r[2].exists()]
-    L += ["", "## Agreement with the reviewer", "",
+    L += ["", "## Agreement with R1", "",
           f"- Title and abstract, blind calibration sample (n = {cal['n_calibration']}, labels hidden from R1): the rule "
           f"\"full text unless both passes exclude\" had sensitivity {a['sensitivity']:.2f} (95% CI {a['sensitivity_ci'][0]:.2f}–"
           f"{a['sensitivity_ci'][1]:.2f}), specificity {a['specificity']:.2f} ({a['specificity_ci'][0]:.2f}–"
@@ -224,23 +261,19 @@ def s4() -> str:
           f"- Supporting quotes found verbatim in the source by script: {qc['effects']['found_verbatim']} of "
           f"{qc['effects']['quotes_checked']} for effects and {qc['key_fields']['found_verbatim']} of "
           f"{qc['key_fields']['quotes_checked']} for key sample fields (`extraction/quote_check.py`)."]
+    qr = json.loads((PAPER / "extraction" / "decisions_revision" / "quote_check.json").read_text(encoding="utf-8"))
+    L += ["", "## Studies added in the revision", "",
+          "- Extraction: R1 verified every drafted value of the added samples (106 corrections in about 8,763 values: nine "
+          "correlation values, five of them involving the sign; 21 correlations added and 19 removed); the sample from "
+          "citation searching was verified separately (`extraction/verify_revision2/`).",
+          f"- Supporting quotes found verbatim: {qr['effects']['found_verbatim']} of {qr['effects']['quotes_checked']} for effects "
+          f"and {qr['key_fields']['found_verbatim']} of {qr['key_fields']['quotes_checked']} for key sample fields.",
+          "- Agreement of the second and third human coders with R1, and the changes after discussion: Supplement S10."]
     return "\n".join(L) + "\n"
 
 
 def s5() -> str:
-    recs = records()
-    L = ["# Supplementary File S5. Reports excluded at full text", ""]
-    for part, name in (("Database search", "ft_R1.csv"), ("Citation searching", "ft_R1_chase.csv")):
-        ft = [r for r in csv.DictReader((PAPER / "fulltext" / "decisions" / name).open(encoding="utf-8-sig"))
-              if r["decision"] == "not_eligible"]
-        L += [f"## {part}", "", f"{len(ft)} reports, with the primary reason (PRISMA 2020).", "",
-              "| Record | First author | Year | Title | DOI | Reason |", "| --- | --- | --- | --- | --- | --- |"]
-        for r in sorted(ft, key=lambda x: (x["reason"], x["rec_id"])):
-            u = recs.get(r["rec_id"], {})
-            L.append(f"| {r['rec_id']} | {cell(u.get('first_author'))} | {u.get('year') or ''} | {cell(u.get('title'))} | "
-                     f"{u.get('doi') or ''} | {REASON_TEXT.get(r['reason'], r['reason'])} |")
-        L.append("")
-    return "\n".join(L)
+    return SR.s5_revision(records())
 
 
 def s6() -> str:
@@ -304,7 +337,8 @@ def s8() -> str:
     L = ["# Supplementary File S8. Risk of bias (six items adapted from AXIS)", "",
          "Items (`forms/rob.md`; Downes et al., 2016): 1 sampling (probability or census); 2 response; 3 validated "
          "AI-dependence measure; 4 reliability of that measure in the sample; 5 validated correlate measures; 6 data-quality "
-         "checks. Y yes, N no, U unclear. The reason for each N and U is in `forms/samples.csv` (`rob_notes`).", "",
+         "checks. Y yes, N no, U unclear. The reason for each N and U is in `forms/samples.csv` (`rob_notes`). Ratings per sample as a "
+         f"traffic-light plot: Supplementary Figs. S{8 + n_funnel()}–S{10 + n_funnel()}; summary: Fig. 5.", "",
          "| Sample | Study | 1 | 2 | 3 | 4 | 5 | 6 |", "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     for x in s:
         L.append("| " + " | ".join([x["sample_id"], cell(f"{x['first_author']} {x['year']}")] +
@@ -316,10 +350,7 @@ def s8() -> str:
 
 
 def f2(x) -> str:
-    try:
-        return f"{float(x):.2f}".replace("-", "−")
-    except (TypeError, ValueError):
-        return "–"
+    return SR.f2(x)
 
 
 def p3(x) -> str:
@@ -334,10 +365,21 @@ def rows(name: str) -> list[dict]:
     return list(csv.DictReader((RES / name).open(encoding="utf-8")))
 
 
+def n_funnel() -> int:
+    """Funnel plots exist for the primary correlates with an Egger-type test (k >= 10); Supplementary Figs. S1-S7 are
+    the forest plots, then the funnel plots, then the AXIS traffic-light plot (build_pr_revision.py)."""
+    return sum(1 for r in rows("publication_bias.csv") if r["egger_p"] not in ("", "NA"))
+
+
 def s9() -> str:
+    tables = (HERE / "tables.md").read_text(encoding="utf-8")
+    t91 = tables[tables.index("**Table S9.1."):tables.index("**Table S9.2.")].strip()
+    t92 = tables[tables.index("**Table S9.2."):].strip()
     L = ["# Supplementary File S9. Additional analyses", "",
          "CHE model on Fisher's z with CR2 inference unless stated; r back-transformed. k, independent samples.", "",
-         "## S9.1. Pooled r by type of AI-dependence scale (all correlates with k ≥ 3 in a type)", "",
+         "## S9.1. Pooled correlations, all correlates", "", t91, "",
+         "## S9.2. Primary correlates by type of scale", "", t92, "",
+         "## S9.2a. Pooled r by type of AI-dependence scale (all correlates with k ≥ 3 in a type)", "",
          "| Correlate | Type | k | r (95% CI) | 95% PI |", "| --- | --- | --- | --- | --- |"]
     for r in rows("by_type.csv"):
         if r["r"] not in ("", "NA"):
@@ -346,19 +388,26 @@ def s9() -> str:
     L += ["", "Post hoc contrast including T4 (D6): " + "; ".join(
         f"{LABEL.get(r['correlate'], r['correlate'])}: {r['r_by_type'].replace('-', '−')}, F({float(r['df_num']):.0f}, "
         f"{float(r['df_denom']):.1f}) = {float(r['F']):.2f}, p {p3(r['p'])}" for r in rows("posthoc_type_tests.csv")) + ".",
-          "", "## S9.2. Moderators (primary correlates with k ≥ 10; HTZ Wald tests)", "",
-          "| Correlate | Moderator | k | F | df (num, denom) | p | Levels or slope |", "| --- | --- | --- | --- | --- | --- | --- |"]
-    for r in rows("moderators.csv"):
-        if r["F"] not in ("", "NA"):
-            L.append(f"| {LABEL.get(r['correlate'], r['correlate'])} | {r['moderator']} | {r['k_samples']} | "
-                     f"{float(r['F']):.2f} | {float(r['df_num']):.0f}, {float(r['df_denom']):.1f} | {p3(r['p'])} | {cell(r['note'])} |")
+          "", "## S9.2b. Exploratory moderators (primary correlates with k ≥ 10; HTZ Wald tests; Benjamini–Hochberg)", "",
+          "| Correlate | Moderator | k | F | df (num, denom) | p | BH p | Levels or slope |",
+          "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+    for r in rows("revision/moderators_bh.csv"):
+        flag = "†" if r["df_denom_below_4"] == "TRUE" else ""
+        mod = {"ai_type": "AI system", "pct_female": "% women", "peer_reviewed": "peer-reviewed report", "rob_1": "AXIS item 1",
+               "rob_3": "AXIS item 3", "rob_6": "AXIS item 6", "year": "publication year", "latent": "latent correlation",
+               "age": "mean age"}.get(r["moderator"], r["moderator"])
+        note = cell(r["note"]).replace("FALSE / TRUE", "no / yes").replace("slope (z per unit)", "slope (Fisher's z per unit)")
+        L.append(f"| {LABEL.get(r['correlate'], r['correlate'])} | {mod} | {r['k_samples']} | {float(r['F']):.2f} | "
+                 f"{float(r['df_num']):.0f}, {float(r['df_denom']):.1f}{flag} | {p3(r['p'])} | {p3(r['p_bh'])} | {note} |")
+    L += ["", "†, fewer than four denominator degrees of freedom: unreliable (Tipton, 2015)."]
     L += ["", "Pooled r per level: `analysis/results/moderator_levels.csv`. Moderators with fewer than two levels of two or "
               "more samples were not tested (`moderators.csv`).", "",
           "## S9.3. Sensitivity analyses (primary correlates)", "",
           "| Correlate | Analysis | k | r (95% CI) |", "| --- | --- | --- | --- |"]
     for r in rows("sensitivity.csv"):
         est = f"{f2(r['r'])} ({f2(r['ci.lb'])} to {f2(r['ci.ub'])})" if r["r"] not in ("", "NA") else cell(r["note"])
-        L.append(f"| {LABEL.get(r['correlate'], r['correlate'])} | {r['analysis']} | {r['k_samples']} | {est} |")
+        name = r["analysis"].replace("peer-reviewed reports only", "journal articles only")   # the filter is `journal`
+        L.append(f"| {LABEL.get(r['correlate'], r['correlate'])} | {name} | {r['k_samples']} | {est} |")
     loo = defaultdict(list)
     for r in rows("leave_one_study_out.csv"):
         if r["r"] not in ("", "NA"):
@@ -377,7 +426,8 @@ def s9() -> str:
                      f"{f2(r['selection_r'])} | {p3(r['selection_lrt_p'])} |")
     L += ["", "Egger-type test: standard error of z as a moderator in the CHE model, CR2 (Rodgers and Pustejovsky, 2021). "
               "PET-PEESE and the three-parameter selection model (one-sided cut-point p = 0.025; weightr) on one effect per "
-              "sample (z averaged within sample). Funnel plots: Supplementary Figs. S8–S10."]
+              f"sample (z averaged within sample). Funnel plots: Supplementary Figs. S8–S{7 + n_funnel()}."]
+    L += SR.s9_revision(LABEL)
     return "\n".join(L) + "\n"
 
 
@@ -386,7 +436,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     for name, fn in [("S1_search.md", s1), ("S2_scales.md", s2), ("S3_deviations.md", s3), ("S4_ai.md", s4),
                      ("S5_excluded.md", s5), ("S6_samples.md", s6), ("S7_effects.md", s7), ("S8_rob.md", s8),
-                     ("S9_analyses.md", s9)]:
+                     ("S9_analyses.md", s9), ("S10_agreement.md", SR.s10)]:
         (OUT / name).write_text(fn(), encoding="utf-8", newline="\n")
         print("wrote", OUT / name)
 

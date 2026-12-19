@@ -52,6 +52,17 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R0087",
+  "study_id": "ST124",
+  "main": "R0087",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R0111",
   "study_id": "ST002",
   "main": "R0111",
@@ -63,9 +74,31 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R0171",
+  "study_id": "ST125",
+  "main": "R0171",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R0204",
   "study_id": "ST003",
   "main": "R0204",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R0232",
+  "study_id": "ST126",
+  "main": "R0232",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -140,6 +173,28 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R0384",
+  "study_id": "ST127",
+  "main": "R0384",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R0397",
+  "study_id": "ST128",
+  "main": "R0397",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R0416",
   "study_id": "ST010",
   "main": "R0416",
@@ -154,6 +209,28 @@
   "job_id": "R0417",
   "study_id": "ST011",
   "main": "R0417",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R0441",
+  "study_id": "ST129",
+  "main": "R0441",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R0455",
+  "study_id": "ST130",
+  "main": "R0455",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -217,6 +294,61 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R0585",
+  "study_id": "ST131",
+  "main": "R0585",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R0598",
+  "study_id": "ST132",
+  "main": "R0598",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R0653",
+  "study_id": "ST133",
+  "main": "R0653",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R0692",
+  "study_id": "ST134",
+  "main": "R0692",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R0721",
+  "study_id": "ST135",
+  "main": "R0721",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R0722",
   "study_id": "ST018",
   "main": "R0722",
@@ -231,6 +363,17 @@
   "job_id": "R0724",
   "study_id": "ST019",
   "main": "R0724",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R0727",
+  "study_id": "ST136",
+  "main": "R0727",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -294,9 +437,31 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R0907",
+  "study_id": "ST137",
+  "main": "R0907",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R0918",
   "study_id": "ST025",
   "main": "R0918",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R0929",
+  "study_id": "ST138",
+  "main": "R0929",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -338,9 +503,31 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R0993",
+  "study_id": "ST139",
+  "main": "R0993",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R1000",
   "study_id": "ST029",
   "main": "R1000",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R1012",
+  "study_id": "ST140",
+  "main": "R1012",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -415,6 +602,28 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R1165",
+  "study_id": "ST141",
+  "main": "R1165",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R1180",
+  "study_id": "ST142",
+  "main": "R1180",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R1201",
   "study_id": "ST035",
   "main": "R1201",
@@ -437,6 +646,17 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R1278",
+  "study_id": "ST143",
+  "main": "R1278",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R1298",
   "study_id": "ST037",
   "main": "R1298",
@@ -451,6 +671,39 @@
   "job_id": "R1299",
   "study_id": "ST038",
   "main": "R1299",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R1346",
+  "study_id": "ST144",
+  "main": "R1346",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R1414",
+  "study_id": "ST145",
+  "main": "R1414",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R1427",
+  "study_id": "ST146",
+  "main": "R1427",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -580,9 +833,42 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R1557",
+  "study_id": "ST147",
+  "main": "R1557",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R1862",
+  "study_id": "ST148",
+  "main": "R1862",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R1912",
   "study_id": "ST050",
   "main": "R1912",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R1938",
+  "study_id": "ST149",
+  "main": "R1938",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -616,6 +902,28 @@
   "job_id": "R1991",
   "study_id": "ST053",
   "main": "R1991",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R1996",
+  "study_id": "ST150",
+  "main": "R1996",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R2073",
+  "study_id": "ST151",
+  "main": "R2073",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -668,9 +976,42 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R2209",
+  "study_id": "ST152",
+  "main": "R2209",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R2240",
+  "study_id": "ST153",
+  "main": "R2240",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R2241",
   "study_id": "ST058",
   "main": "R2241",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R2285",
+  "study_id": "ST154",
+  "main": "R2285",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -704,6 +1045,39 @@
   "job_id": "R2325",
   "study_id": "ST061",
   "main": "R2325",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R2373",
+  "study_id": "ST155",
+  "main": "R2373",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R2374",
+  "study_id": "ST156",
+  "main": "R2374",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R2413",
+  "study_id": "ST157",
+  "main": "R2413",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -811,9 +1185,64 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R2643",
+  "study_id": "ST158",
+  "main": "R2643",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R2647",
+  "study_id": "ST159",
+  "main": "R2647",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R2658",
   "study_id": "ST071",
   "main": "R2658",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R2660",
+  "study_id": "ST160",
+  "main": "R2660",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R2692",
+  "study_id": "ST161",
+  "main": "R2692",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R2697",
+  "study_id": "ST162",
+  "main": "R2697",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -835,9 +1264,31 @@
   ]
  },
  {
+  "job_id": "R2727",
+  "study_id": "ST163",
+  "main": "R2727",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R2758",
   "study_id": "ST073",
   "main": "R2758",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R2759",
+  "study_id": "ST164",
+  "main": "R2759",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -915,6 +1366,17 @@
   "job_id": "R2863",
   "study_id": "ST080",
   "main": "R2863",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R2872",
+  "study_id": "ST165",
+  "main": "R2872",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -1044,6 +1506,17 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R3060",
+  "study_id": "ST166",
+  "main": "R3060",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R3076",
   "study_id": "ST092",
   "main": "R3076",
@@ -1066,9 +1539,31 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R3175",
+  "study_id": "ST167",
+  "main": "R3175",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R3196",
   "study_id": "ST094",
   "main": "R3196",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R3240",
+  "study_id": "ST168",
+  "main": "R3240",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -1099,6 +1594,17 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R3301",
+  "study_id": "ST169",
+  "main": "R3301",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R3377",
   "study_id": "ST097",
   "main": "R3377",
@@ -1121,9 +1627,31 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R3404",
+  "study_id": "ST170",
+  "main": "R3404",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R3420",
   "study_id": "ST099",
   "main": "R3420",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R3454",
+  "study_id": "ST171",
+  "main": "R3454",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -1168,6 +1696,17 @@
   "job_id": "R3627",
   "study_id": "ST102",
   "main": "R3627",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R3703",
+  "study_id": "ST172",
+  "main": "R3703",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -1253,6 +1792,17 @@
   "possible_overlap": []
  },
  {
+  "job_id": "R4322",
+  "study_id": "ST173",
+  "main": "R4322",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
   "job_id": "R4323",
   "study_id": "ST110",
   "main": "R4323",
@@ -1278,6 +1828,39 @@
   "job_id": "R4365",
   "study_id": "ST113",
   "main": "R4365",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R4410",
+  "study_id": "ST174",
+  "main": "R4410",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R4536",
+  "study_id": "ST175",
+  "main": "R4536",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R4558",
+  "study_id": "ST176",
+  "main": "R4558",
   "attached": [],
   "listed_only": [],
   "link_reason": "",
@@ -1360,6 +1943,567 @@
   "link_reason": "",
   "samples": "Extract every eligible sample in the main report.",
   "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7054",
+  "study_id": "ST177",
+  "main": "R7054",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7113",
+  "study_id": "ST178",
+  "main": "R7113",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7141",
+  "study_id": "ST179",
+  "main": "R7141",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7164",
+  "study_id": "ST180",
+  "main": "R7164",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7188",
+  "study_id": "ST181",
+  "main": "R7188",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7224",
+  "study_id": "ST182",
+  "main": "R7224",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7243",
+  "study_id": "ST183",
+  "main": "R7243",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7252",
+  "study_id": "ST184",
+  "main": "R7252",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7269",
+  "study_id": "ST185",
+  "main": "R7269",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "AI Attachment Scale (Kasturiratna & Hartanto): extract the total score and the Emotional Closeness and Social Substitution subscales; do not extract the Normative Regard subscale (an attitude, not reliance; R1's decision of 2026-12-16). Prefer observed zero-order correlations (supplements) to latent ones (deviations.md D4).",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7334",
+  "study_id": "ST186",
+  "main": "R7334",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7399",
+  "study_id": "ST187",
+  "main": "R7399",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7507",
+  "study_id": "ST188",
+  "main": "R7507",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7509",
+  "study_id": "ST189",
+  "main": "R7509",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7523",
+  "study_id": "ST190",
+  "main": "R7523",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7540",
+  "study_id": "ST191",
+  "main": "R7540",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7542",
+  "study_id": "ST192",
+  "main": "R7542",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7553",
+  "study_id": "ST193",
+  "main": "R7553",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7567",
+  "study_id": "ST194",
+  "main": "R7567",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7572",
+  "study_id": "ST195",
+  "main": "R7572",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7574",
+  "study_id": "ST196",
+  "main": "R7574",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7578",
+  "study_id": "ST197",
+  "main": "R7578",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7579",
+  "study_id": "ST198",
+  "main": "R7579",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7606",
+  "study_id": "ST199",
+  "main": "R7606",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7625",
+  "study_id": "ST200",
+  "main": "R7625",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "AI Attachment Scale (Kasturiratna & Hartanto): extract the total score and the Emotional Closeness and Social Substitution subscales; do not extract the Normative Regard subscale (an attitude, not reliance; R1's decision of 2026-12-16). Prefer observed zero-order correlations (supplements) to latent ones (deviations.md D4).",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7745",
+  "study_id": "ST201",
+  "main": "R7745",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7768",
+  "study_id": "ST202",
+  "main": "R7768",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7781",
+  "study_id": "ST203",
+  "main": "R7781",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7802",
+  "study_id": "ST204",
+  "main": "R7802",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "AI Attachment Scale (Kasturiratna & Hartanto): extract the total score and the Emotional Closeness and Social Substitution subscales; do not extract the Normative Regard subscale (an attitude, not reliance; R1's decision of 2026-12-16). Prefer observed zero-order correlations (supplements) to latent ones (deviations.md D4).",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7855",
+  "study_id": "ST205",
+  "main": "R7855",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "AI Attachment Scale (Kasturiratna & Hartanto): extract the total score and the Emotional Closeness and Social Substitution subscales; do not extract the Normative Regard subscale (an attitude, not reliance; R1's decision of 2026-12-16). Prefer observed zero-order correlations (supplements) to latent ones (deviations.md D4).",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7858",
+  "study_id": "ST206",
+  "main": "R7858",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7903",
+  "study_id": "ST207",
+  "main": "R7903",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7915",
+  "study_id": "ST208",
+  "main": "R7915",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7922",
+  "study_id": "ST209",
+  "main": "R7922",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7929",
+  "study_id": "ST210",
+  "main": "R7929",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7953",
+  "study_id": "ST211",
+  "main": "R7953",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7981",
+  "study_id": "ST212",
+  "main": "R7981",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R7998",
+  "study_id": "ST213",
+  "main": "R7998",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8003",
+  "study_id": "ST214",
+  "main": "R8003",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8018",
+  "study_id": "ST215",
+  "main": "R8018",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8049",
+  "study_id": "ST216",
+  "main": "R8049",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8061",
+  "study_id": "ST217",
+  "main": "R8061",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8070",
+  "study_id": "ST218",
+  "main": "R8070",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8073",
+  "study_id": "ST219",
+  "main": "R8073",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8093",
+  "study_id": "ST220",
+  "main": "R8093",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8106",
+  "study_id": "ST221",
+  "main": "R8106",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8114",
+  "study_id": "ST222",
+  "main": "R8114",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8166",
+  "study_id": "ST223",
+  "main": "R8166",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8226",
+  "study_id": "ST224",
+  "main": "R8226",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8240",
+  "study_id": "ST225",
+  "main": "R8240",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "AI Attachment Scale (Kasturiratna & Hartanto): extract the total score and the Emotional Closeness and Social Substitution subscales; do not extract the Normative Regard subscale (an attitude, not reliance; R1's decision of 2026-12-16). Prefer observed zero-order correlations (supplements) to latent ones (deviations.md D4).",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R8303",
+  "study_id": "ST226",
+  "main": "R8303",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "",
+  "possible_overlap": []
+ },
+ {
+  "job_id": "R9026",
+  "study_id": "ST227",
+  "main": "R9026",
+  "attached": [],
+  "listed_only": [],
+  "link_reason": "",
+  "samples": "Extract every eligible sample in the main report.",
+  "job_notes": "Found by citation searching for the revision (2026-12-18). R1's full-text note: a single item (C7f, 'Feel dependent on GenAI for assignments') meets I1 as in R4825/S120; procrastination item B5b; Spearman rho in Table 4 Panel A.",
   "possible_overlap": []
  }
 ]

@@ -1,0 +1,6 @@
+{"conv_id": "R8073", "at": "2026-12-16T18:18:29+00:00", "error": "failed after 3 attempts: claude error: You've hit your session limit \u00b7 resets 1:40am (Asia/Bishkek)"}
+{"conv_id": "R4558", "at": "2026-12-16T18:18:59+00:00", "error": "failed after 3 attempts: claude error: You've hit your session limit \u00b7 resets 1:40am (Asia/Bishkek)"}
+{"conv_id": "R0441", "at": "2026-12-16T18:19:24+00:00", "error": "failed after 3 attempts: claude error: You've hit your session limit \u00b7 resets 1:40am (Asia/Bishkek)"}
+{"conv_id": "R1996", "at": "2026-12-17T04:26:40+00:00", "error": "failed after 3 attempts: timeout after 2400s"}
+{"conv_id": "R3703", "at": "2026-12-17T04:26:40+00:00", "error": "failed after 3 attempts: timeout after 2400s"}
+{"conv_id": "R7929", "at": "2026-12-17T04:26:40+00:00", "error": "failed after 3 attempts: timeout after 2400s"}

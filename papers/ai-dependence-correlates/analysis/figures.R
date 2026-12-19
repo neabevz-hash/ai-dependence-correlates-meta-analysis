@@ -29,9 +29,11 @@ LABEL <- c(depression = "Depression", anxiety = "Anxiety", stress = "Stress", lo
            problematic_smartphone_use = "Problematic smartphone use", attachment_avoidance = "Attachment avoidance",
            boredom = "Boredom proneness", mindfulness = "Mindfulness")
 lab <- function(x) ifelse(x %in% names(LABEL), LABEL[x], x)
+# numbers as in the tables: a limit such as -0.002 must not print as -0.00 (reviewer 4, item 15); true minus sign
+num2 <- function(v) gsub("-", "\u2212", ifelse(v != 0 & abs(v) < 0.005, sprintf("%.3f", v), sprintf("%.2f", v)))
 save3 <- function(p, name, w, h) {
   ggsave(file.path(fig_dir, paste0(name, ".png")), p, width = w, height = h, dpi = 300, bg = "white")
-  ggsave(file.path(fig_dir, paste0(name, ".pdf")), p, width = w, height = h)
+  ggsave(file.path(fig_dir, paste0(name, ".pdf")), p, width = w, height = h, device = cairo_pdf)
   ggsave(file.path(fig_dir, paste0(name, ".tiff")), p, width = w, height = h, dpi = 1000, bg = "white",
          compression = "lzw")
 }
@@ -49,9 +51,9 @@ p2 <- ggplot(pooled, aes(y = name)) +
   geom_errorbarh(aes(xmin = pi.lb, xmax = pi.ub), height = 0, linewidth = 0.3, colour = "grey60") +
   geom_errorbarh(aes(xmin = ci.lb, xmax = ci.ub), height = 0.25, linewidth = 0.5) +
   geom_point(aes(x = r), shape = 15, size = 1.8) +
-  geom_text(aes(x = 1.02, label = sprintf("%.2f [%.2f, %.2f]", r, ci.lb, ci.ub)), hjust = 0, size = 2.4) +
+  geom_text(aes(x = 1.02, label = sprintf("%s [%s, %s]", num2(r), num2(ci.lb), num2(ci.ub))), hjust = 0, size = 2.4) +
   facet_grid(group ~ ., scales = "free_y", space = "free_y") +
-  scale_x_continuous(limits = c(-1, 1.45), breaks = seq(-1, 1, 0.5)) +
+  scale_x_continuous(limits = c(-1, 1.45), breaks = seq(-1, 1, 0.5), labels = function(x) gsub("-", "\u2212", format(x))) +
   labs(x = "Correlation with AI dependence, r (95% CI; grey: 95% prediction interval)", y = NULL) +
   theme_bw(base_size = 8) +
   theme(panel.grid.minor = element_blank(), panel.grid.major.y = element_blank(),
@@ -59,7 +61,13 @@ p2 <- ggplot(pooled, aes(y = name)) +
 save3(p2, "fig2_pooled", 6.5, 6)
 
 # Figure 3 ---------------------------------------------------------------------------------------------------------
-eff <- read_csv(file.path(paper, "forms", "effects.csv"), col_types = cols(.default = "c"))
+# the same correlations as the pooled models: analysed samples, without later waves and non-convertible statistics
+# (audit A6: the map had counted two later-wave-only samples)
+analysed <- read_csv(file.path(res, "revision", "analysed_samples.csv"), col_types = cols(.default = "c"))$sample_id
+set_aside <- c(read_csv(file.path(res, "later_waves.csv"), col_types = cols(.default = "c"))$effect_id,
+               read_csv(file.path(res, "effects_not_usable.csv"), col_types = cols(.default = "c"))$effect_id)
+eff <- read_csv(file.path(paper, "forms", "effects.csv"), col_types = cols(.default = "c")) |>
+  filter(sample_id %in% analysed, !effect_id %in% set_aside)
 map <- eff |> distinct(sample_id, exposure_type, correlate_construct) |>
   count(correlate_construct, exposure_type, name = "samples")
 tot <- eff |> distinct(sample_id, correlate_construct) |> count(correlate_construct, name = "all")
